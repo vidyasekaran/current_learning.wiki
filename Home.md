@@ -4,6 +4,31 @@ Currently doing
 Reference - Mastering microservices with Java 9 Book.
             Microservices Deployment Cookbook.
 
+Mastering microservices with Java 9 Book - completed the below task
+
+1. create a geolocation springboot project in /home/vidguru/workspace/geolocation
+2. created a runnable jar 
+3. build it and run root@guru:/home/vidguru/workspace/geolocation# mvn clean package spring-boot:run
+4. post some message
+
+root@guru:/home/vidguru/workspace/geolocation# curl -H "Content-Type:application/json" -X POST -d '{"timestamp":1468203975,"userId":"f1196aac-470e-11e6-beb8-9e71128cae77","latitude":41.803488,"longitude":-88.144040}' http://localhost:8080/geolocation
+
+5. find - it spits whatever posted
+
+root@guru:/home/vidguru/workspace/geolocation#  curl -H "Content-Type:application/json" -X GET  http://localhost:8080/geolocation
+
+
+
+
+
+6. dockerized it by writing dockerfile (/home/vidguru/workspace/geolocation/Dockerfile)
+7. build it docker build -t packt/geolocation .
+8. run it docker run -p 8080:8080 packt/geolocation
+
+Need to start from Page 127 to push it to docker and run in AWS.
+
+Pushing	your	image	to	Docker	Hub
+
 2. Udemy  -AWS Solution ARchitect course.
 Reference - AWS Certified Solutions Architect Study Guide_ Associate SAA-C01 Exam.
 
