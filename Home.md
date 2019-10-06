@@ -25,6 +25,16 @@ root@guru:/home/vidguru/workspace/geolocation#  curl -H "Content-Type:applicatio
 7. build it docker build -t packt/geolocation .
 8. run it docker run -p 8080:8080 packt/geolocation
 
+9. created a repository (https://hub.docker.com/) and pushed it to 
+docker hub docker push vidguru/geolocation
+
+10. Created kubernetes login (https://console.cloud.google.com/home/dashboard?project=cosmic-dialect-255107&pli=1)
+
+
+11. Installed minkube 
+
+root@guru:/home/vidguru/workspace/geolocation# curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.12.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
+
 Need to start from Page 127 to push it to docker and run in AWS.
 
 Pushing	your	image	to	Docker	Hub
