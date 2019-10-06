@@ -17,10 +17,6 @@ root@guru:/home/vidguru/workspace/geolocation# curl -H "Content-Type:application
 
 root@guru:/home/vidguru/workspace/geolocation#  curl -H "Content-Type:application/json" -X GET  http://localhost:8080/geolocation
 
-
-
-
-
 6. dockerized it by writing dockerfile (/home/vidguru/workspace/geolocation/Dockerfile)
 7. build it docker build -t packt/geolocation .
 8. run it docker run -p 8080:8080 packt/geolocation
@@ -30,8 +26,7 @@ docker hub docker push vidguru/geolocation
 
 10. Created kubernetes login (https://console.cloud.google.com/home/dashboard?project=cosmic-dialect-255107&pli=1)
 
-
-11. Installed minkube 
+11. continue from Page 239 "Setting up Kubernetes cluster using Docker"
 
 root@guru:/home/vidguru/workspace/geolocation# curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.12.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 
