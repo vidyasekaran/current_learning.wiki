@@ -30,8 +30,9 @@ docker hub docker push vidguru/geolocation
 
 root@guru:/home/vidguru/workspace/geolocation# curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.12.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 
-Deploy springboot app in AWS
+Deploy springboot app in AWS (28 mins video)
 https://www.youtube.com/watch?v=2oXVYxIPs88
+https://github.com/in28minutes/deploy-spring-microservices-to-aws-ecs-fargate
 
 Need to start from Page 127 to push it to docker and run in AWS.
 
