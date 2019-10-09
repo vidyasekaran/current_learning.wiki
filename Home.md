@@ -56,8 +56,11 @@ Chapter 7: Application Monitoring Using Spring Boot Actuator�
 
 also from Mastering WebService with java 9
 
-1. Chap 7 - OAuth - Securing Microservices
-2. Chap 9 - Best Practices and Common Principles.
-3. Chap 10 - Troubleshooting Guide
-4. Chap 8 - Consuming Services Using a Microservice Web Application
+0. Chap 4 Implementing a Microservice 
+1. Chap 5 Deployment and Testing
+2. Chap 6 Reactive Microservices
+3. Chap 7 - OAuth - Securing Microservices
+4. Chap 9 - Best Practices and Common Principles.
+5. Chap 10 - Troubleshooting Guide
+6. Chap 8 - Consuming Services Using a Microservice Web Application
 
