@@ -45,4 +45,19 @@ Reference - AWS Certified Solutions Architect Study Guide_ Associate SAA-C01 Exa
 https://www.shaileshjha.com/step-by-step-how-to-install-docker-in-windows/
 
 
+Learn below from Full Stack AngularJS for java developer
+
+-- Chapter 3: Creating SPA
+-- Chapter 4: Securing Your RESTful API Using Spring Security
+ -- Chapter 5: Consuming Secured RESTful Services Using AngularJS
+and app monitoring 
+Chapter 7: Application Monitoring Using Spring Boot Actuator�
+
+
+also from Mastering WebService with java 9
+
+1. Chap 7 - OAuth - Securing Microservices
+2. Chap 9 - Best Practices and Common Principles.
+3. Chap 10 - Troubleshooting Guide
+4. Chap 8 - Consuming Services Using a Microservice Web Application
 
