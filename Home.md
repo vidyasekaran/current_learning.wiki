@@ -64,3 +64,5 @@ also from Mastering WebService with java 9
 5. Chap 10 - Troubleshooting Guide
 6. Chap 8 - Consuming Services Using a Microservice Web Application
 
+
+Reading angular from ng angular 5 page 75
