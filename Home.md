@@ -69,5 +69,12 @@ Reading angular from ng angular 5 page 75
 
 Create docker image
 
+Prospringboot2
 Deploy docker in 
 https://www.youtube.com/watch?v=9K3OEhm2lR0&feature=share
+
+
+
+CHAPTER 8
+Security with Spring Boot reading page 247
+
