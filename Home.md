@@ -68,7 +68,6 @@ also from Mastering WebService with java 9
 Reading angular from ng angular 5 page 75
 
 Create docker image
-https://youtu.be/Sf3-16eJNII
 
 Deploy docker in 
 https://www.youtube.com/watch?v=9K3OEhm2lR0&feature=share
