@@ -78,7 +78,7 @@ https://www.youtube.com/watch?v=9K3OEhm2lR0&feature=share
 CHAPTER 8
 Security with Spring Boot reading page 247 present in microservices folder
 
-Spring boot spring security watched YouTube link by jet brains
+Spring boot spring security watched YouTube link by  javabrains.io
 
 https://youtu.be/PhG5p_yv0zs (Basic) - read
 https://youtu.be/iyXne7dIn7U    ( in memory user auth) learning
