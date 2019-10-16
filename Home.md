@@ -83,5 +83,8 @@ Spring boot spring security watched YouTube link by  javabrains.io
 https://youtu.be/PhG5p_yv0zs (Basic) - read
 https://youtu.be/iyXne7dIn7U    ( in memory user auth) learning
 
-Authorisation in spring security
+Authorisation in spring security read
 https://youtu.be/payxWrmF_0k
+
+Authentication, authorisation,principal,role ,granted authorities
+https://youtu.be/I0poT4UxFxE
