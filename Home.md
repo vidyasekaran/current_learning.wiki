@@ -106,3 +106,6 @@ https://youtu.be/1dgUXNVQS5o
 
 Kubernetes in 5 mins
 https://youtu.be/PH-2FfFD2PU
+
+Kubernetes in 8 mins
+https://youtu.be/2vMEQ5zs1ko
