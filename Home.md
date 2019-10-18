@@ -88,3 +88,13 @@ https://youtu.be/payxWrmF_0k
 
 Authentication, authorisation,principal,role ,granted authorities
 https://youtu.be/I0poT4UxFxE
+
+
+Docker swarm - orchestrates docker container running in master slave architecture 
+https://youtu.be/bU2NNFJ-UXA (Raghav pal)
+
+Docker in Tamil fundas
+——————————————————————-
+https://youtu.be/4IeAA0oIMhU ( what is docker)
+https://youtu.be/IpBz4rW06G8 ( run web app in docker)
+
