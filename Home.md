@@ -103,3 +103,6 @@ https://rominirani.com/docker-tutorial-series-a7e6ff90a023
 
 Docker swarm or kubernetes or mesos pick your framework start from (25:52)
 https://youtu.be/1dgUXNVQS5o
+
+Kubernetes in 5 mins
+https://youtu.be/PH-2FfFD2PU
