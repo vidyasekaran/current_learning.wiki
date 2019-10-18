@@ -100,3 +100,6 @@ https://youtu.be/IpBz4rW06G8 ( run web app in docker)
 
 Docker tutorial series by /rominirani
 https://rominirani.com/docker-tutorial-series-a7e6ff90a023
+
+Docker swarm or kubernetes or mesos pick your framework
+https://youtu.be/1dgUXNVQS5o
