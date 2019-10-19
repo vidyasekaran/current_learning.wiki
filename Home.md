@@ -132,6 +132,19 @@ https://tutorials.ubuntu.com/tutorial/install-a-local-kubernetes-with-microk8s#1
 microk8's not added on path refer https://itnext.io/a-local-kubernetes-with-microk8s-33ee31d1eed9
 so exec like this : root@guru:/snap/bin# ./microk8s.enable dashboard dns
 
-Deploy springboot microservices in google cloud kubernetes engine : https://youtu.be/jSYxW_c3M_E
+Deploy springboot microservices in google cloud kubernetes engine : https://youtu.be/jSYxW_c3M_E (getting error while building docker image)
+
 Google Cloud Platform : https://console.cloud.google.com/kubernetes
-Spring boot app used was : https://github.com/TechPrimers/k8s-spring-boot-example
+Spring boot app used was : https://github.com/TechPrimers/k8s-spring-boot-excd spring-boot-lazy-init-example/ample
+
+In google Cloud Shell
+cd /home/vidguru1008
+vidguru1008@cloudshell:~$ git clone https://github.com/TechPrimers/spring-boot-lazy-init-example.git
+vidguru1008@cloudshell:~$cd spring-boot-lazy-init-example/
+vidguru1008@cloudshell:~$java -jar spring-boot-lazy-init-example-0.0.1-SNAPSHOT.jar
+
+in cloud shell click on Web preview and hit > https://8080-dot-9327069-dot-devshell.appspot.com/lazy to see > "hello youtube"
+
+Now  Create a docker instance using maven plugin called jib maven plugin
+
+vidguru1008@cloudshell:~$./mvnw com.google.cloud.tools.:jib-maven-plugin:build -Dimage=grc.io/$GOOGLE_CLOUD_PROJECT/spring-boot-example:v1
