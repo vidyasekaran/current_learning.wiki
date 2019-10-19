@@ -127,3 +127,4 @@ https://ubuntu.com/kubernetes/install
 
 then go ahead follow this to learn kubernetes in single machine
 https://tutorials.ubuntu.com/tutorial/install-a-local-kubernetes-with-microk8s#1
+https://itnext.io/a-local-kubernetes-with-microk8s-33ee31d1eed9
