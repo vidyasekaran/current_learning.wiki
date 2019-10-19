@@ -109,3 +109,7 @@ https://youtu.be/PH-2FfFD2PU
 
 Kubernetes in 8 mins
 https://youtu.be/2vMEQ5zs1ko
+
+
+Installing kubernetes in ubuntu
+https://youtu.be/oyBwkkRn7XM
