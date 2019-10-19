@@ -132,6 +132,6 @@ https://tutorials.ubuntu.com/tutorial/install-a-local-kubernetes-with-microk8s#1
 microk8's not added on path refer https://itnext.io/a-local-kubernetes-with-microk8s-33ee31d1eed9
 so exec like this : root@guru:/snap/bin# ./microk8s.enable dashboard dns
 
-
-Deploy springboot microservices in google cloud kubernetes engine
-https://youtu.be/jSYxW_c3M_E
+Deploy springboot microservices in google cloud kubernetes engine : https://youtu.be/jSYxW_c3M_E
+Google Cloud Platform : https://console.cloud.google.com/kubernetes
+Spring boot app used was : https://github.com/TechPrimers/k8s-spring-boot-example
