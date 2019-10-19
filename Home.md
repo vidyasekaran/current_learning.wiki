@@ -148,3 +148,6 @@ in cloud shell click on Web preview and hit > https://8080-dot-9327069-dot-devsh
 Now  Create a docker instance using maven plugin called jib maven plugin
 
 vidguru1008@cloudshell:~$./mvnw com.google.cloud.tools.:jib-maven-plugin:build -Dimage=grc.io/$GOOGLE_CLOUD_PROJECT/spring-boot-example:v1
+
+Kubernetes step by step
+https://medium.com/javarevisited/kubernetes-step-by-step-with-spring-boot-docker-gke-35e9481f6d5f
