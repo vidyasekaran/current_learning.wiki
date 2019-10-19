@@ -112,4 +112,18 @@ https://youtu.be/2vMEQ5zs1ko
 
 
 Installing kubernetes in ubuntu
-https://youtu.be/oyBwkkRn7XM
+https://www.youtube.com/watch?v=tbocjZHw0I8
+
+following this links 
+https://www.learnitguide.net/2018/08/install-and-configure-kubernetes-cluster.html
+
+1. https://www.learnitguide.net/2018/08/what-is-kubernetes-learn-kubernetes.html
+2. https://www.learnitguide.net/2018/08/create-kubernetes-deployment-services.html
+3. https://www.learnitguide.net/2018/08/install-and-configure-kubernetes-cluster.html (yet to do- its multinode cluster).
+
+
+Kubernetes Installation
+https://ubuntu.com/kubernetes/install
+
+then go ahead follow this to learn kubernetes in single machine
+https://tutorials.ubuntu.com/tutorial/install-a-local-kubernetes-with-microk8s#1
