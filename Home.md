@@ -175,3 +175,13 @@ For a longer and more complete tutorial of Kubernetes, see bit.ly/k8s-lab where 
 
 deploy angular app in kubernetes
 https://blog.mayadata.io/openebs/steps-to-deploy-angular-application-on-kubernetes
+
+
+Deploy docker plugin in VScode and run angular project in docker also push docker image to docker hub
+https://youtu.be/etA5xiX5TCA
+
+Push angular docker image to kubernetes dashboard
+https://youtu.be/je5WRKxOkWQ
+
+
+
