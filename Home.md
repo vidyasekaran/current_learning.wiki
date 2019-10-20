@@ -171,3 +171,7 @@ Next Steps
 Java on Google Cloud Platform: https://cloud.google.com/java/
 For Java examples: https://cloud.google.com/java/samples
 For a longer and more complete tutorial of Kubernetes, see bit.ly/k8s-lab where it'll take you through deploying a full-stack application.
+
+
+deploy angular app in kubernetes
+https://blog.mayadata.io/openebs/steps-to-deploy-angular-application-on-kubernetes
