@@ -152,6 +152,14 @@ vidguru1008@cloudshell:~$./mvnw com.google.cloud.tools.:jib-maven-plugin:build -
 Kubernetes step by step
 https://medium.com/javarevisited/kubernetes-step-by-step-with-spring-boot-docker-gke-35e9481f6d5f
 
-
 Working from local machine to Google kubernetes engine
 https://developer.okta.com/blog/2019/04/01/spring-boot-microservices-with-kubernetes
+
+******************Deploy SpringBoot microservices in GKE ************** - Works fine except 1 minior jib version correct
+
+https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes/index.html#0
+
+you will need to add jib version change this in Step 5 to this
+./mvnw -DskipTests com.google.cloud.tools:jib-maven-plugin:1.7.0:build  -Dimage=gcr.io/$GOOGLE_CLOUD_PROJECT/hello-java:v1
+
+Need to start from Step 6
