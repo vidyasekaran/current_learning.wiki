@@ -162,4 +162,12 @@ https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes/inde
 you will need to add jib version change this in Step 5 to this
 ./mvnw -DskipTests com.google.cloud.tools:jib-maven-plugin:1.7.0:build  -Dimage=gcr.io/$GOOGLE_CLOUD_PROJECT/hello-java:v1
 
-Need to start from Step 6
+Rollout an upgrade not working - but completed the steps
+
+**************************************************
+
+Next Steps 
+
+Java on Google Cloud Platform: https://cloud.google.com/java/
+For Java examples: https://cloud.google.com/java/samples
+For a longer and more complete tutorial of Kubernetes, see bit.ly/k8s-lab where it'll take you through deploying a full-stack application.
