@@ -75,8 +75,19 @@ https://www.youtube.com/watch?v=9K3OEhm2lR0&feature=share
 
 
 
-CHAPTER 8
+CHAPTER 8 
 Security with Spring Boot reading page 247 present in microservices folder
+**********************
+
+Pro spring boot chapter 8 - SECURITY WITH SPRING BOOT - 
+
+read and understood below stuff
+
+Chapter 8: Security with Spring Boot........ 219
+Spring security with jdbc oauth2 completed.
+
+*************************
+
 
 Spring boot spring security watched YouTube link by  javabrains.io
 
