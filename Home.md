@@ -207,3 +207,6 @@ https://www.youtube.com/watch?v=S7NVloq0EBc
 
 Kubernetes quick read
 https://dzone.com/articles/kubernetes-in-10-minutes-a-complete-guide-to-look
+
+ECOMMERCE TECHNOLOGY
+https://www.bigcommerce.com/blog/saas-vs-paas-vs-iaas/#the-three-types-of-cloud-computing-service-models-explained
