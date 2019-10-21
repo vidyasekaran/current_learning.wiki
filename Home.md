@@ -204,3 +204,6 @@ https://www.youtube.com/watch?v=etA5xiX5TCA
 
 Install docker in windows
 https://www.youtube.com/watch?v=S7NVloq0EBc
+
+Kubernetes quick read
+https://dzone.com/articles/kubernetes-in-10-minutes-a-complete-guide-to-look
