@@ -210,3 +210,9 @@ https://dzone.com/articles/kubernetes-in-10-minutes-a-complete-guide-to-look
 
 ECOMMERCE TECHNOLOGY
 https://www.bigcommerce.com/blog/saas-vs-paas-vs-iaas/#the-three-types-of-cloud-computing-service-models-explained
+
+Advanced ms hunter book read 50% of below topics
+■Chapter 2: HTTP API Design
+Chapter 3 deployments
+
+
