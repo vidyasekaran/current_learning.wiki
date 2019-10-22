@@ -215,4 +215,9 @@ Advanced ms hunter book read 50% of below topics
 ■Chapter 2: HTTP API Design
 Chapter 3 deployments
 
+Microservices Deployment Cookbook Book
+Need to read chap 4. Deploying Microservices on Kubernetes
+
+
+
 
