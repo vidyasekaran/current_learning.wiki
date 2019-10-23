@@ -234,4 +234,6 @@ https://youtu.be/wjqBxJX35fU
 11. Admin process should be able to run adhocly.
 12. Process model scale out via process model.
 
-
+Spring cloud config example
+https://dzone.com/articles/using-spring-config-server
+https://github.com/chuchip/servercloudconfig.git
