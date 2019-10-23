@@ -218,6 +218,9 @@ Chapter 3 deployments
 Microservices Deployment Cookbook Book
 Need to read chap 4. Deploying Microservices on Kubernetes
 
+12 factor 28 mins
+https://youtu.be/wjqBxJX35fU
+
 
 
 
