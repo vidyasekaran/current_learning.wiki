@@ -232,5 +232,6 @@ https://youtu.be/wjqBxJX35fU
 9. Dev prod parity - maintain similar state of Dev prod env.
 10. Log consider logs as event streams.
 11. Admin process should be able to run adhocly.
+12. Process model scale out via process model.
 
 
