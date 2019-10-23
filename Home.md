@@ -221,6 +221,16 @@ Need to read chap 4. Deploying Microservices on Kubernetes
 12 factor 28 mins
 https://youtu.be/wjqBxJX35fU
 
-
+1. Backing service - no distinction between local sand remote service, should be able to attach and detract service at will.
+2. Build, deploy,run - have separate stages.
+3. Config - should externalise config spring cloud config helps.
+4. Codebase - have single code base.
+5. Dependencies - isolate dependencies.
+6. Disposability- process to start and be killed gracefully.
+7. Process - Execute the app as one or more stateless processes.
+8. Port binding - expose service via port binding.
+9. Dev prod parity - maintain similar state of Dev prod env.
+10. Log consider logs as event streams.
+11. Admin process should be able to run adhocly.
 
 
