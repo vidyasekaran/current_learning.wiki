@@ -239,3 +239,8 @@ https://dzone.com/articles/using-spring-config-server
 https://github.com/chuchip/servercloudconfig.git
 
 Reading mastering ms chap 2 ddd and Chap 3 implementing a microservices
+
+For restful best practices
+
+https://www.packtpub.com/application­development/restful­java­pa
+tterns­and­best­practices
