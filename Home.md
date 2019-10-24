@@ -238,7 +238,7 @@ Spring cloud config example
 https://dzone.com/articles/using-spring-config-server
 https://github.com/chuchip/servercloudconfig.git
 
-Reading mastering ms chap 2 ddd and Chap 3 implementing a microservices
+Reading mastering ms chap 2 ddd and Chap 3 implementing a microservices , chap 4 an 5
 
 For restful best practices
 
