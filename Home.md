@@ -244,3 +244,9 @@ For restful best practices
 
 https://www.packtpub.com/application­development/restful­java­pa
 tterns­and­best­practices
+
+Read Jpa
+
+https://vladmihalcea.com/the-best-way-to-map-a-onetomany-association-with-jpa-and-hibernate/
+
+
