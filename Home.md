@@ -249,4 +249,9 @@ Read Jpa
 
 https://vladmihalcea.com/the-best-way-to-map-a-onetomany-association-with-jpa-and-hibernate/
 
+Also glanced
+
+Pro JPA 2 in Java EE 8
+
+
 
