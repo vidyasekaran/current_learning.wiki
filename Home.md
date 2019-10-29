@@ -253,5 +253,12 @@ Also glanced
 
 Pro JPA 2 in Java EE 8
 
+Ms arch pattern book deals with - describes the symptoms of monolithic hell, which occurs when a
+monolithic application outgrows its architecture, and advises on how to escape
+by adopting the microservice architecture. It also provides an overview of the
+microservice architecture pattern language which is the organizing theme for
+most of the book.
+
+
 
 
