@@ -281,7 +281,11 @@ Chapter 10: Spring Boot Actuator.
 
 Chapter 11: Packaging
 
-Using docker
+11-1 Create an Executable Archive
+11-2 Create a WAR for Deployment
+11-4 Using Docker
+
+Reading Google cloud platform
 
 
 
