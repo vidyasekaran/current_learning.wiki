@@ -286,6 +286,11 @@ Chapter 11: Packaging
 11-4 Using Docker
 
 Reading Google cloud platform
+Start from page 138
+
+GKE, App Engine, and Cloud
+Functions
+
 
 
 
