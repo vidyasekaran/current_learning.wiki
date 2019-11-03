@@ -295,6 +295,10 @@ Deploy springboot in docker compose
 
 https://thepracticaldeveloper.com/2017/12/11/dockerize-spring-boot/
 
+Practise lots of samples in
+
+https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes/index.html?index=..%2F..index#11
+
 
 
 
