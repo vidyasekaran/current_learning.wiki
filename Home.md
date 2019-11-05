@@ -299,6 +299,12 @@ Practise lots of samples in
 
 https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes/index.html?index=..%2F..index#11
 
+——————————————-
+
+https://stackoverflow.com/questions/29490418/iterating-and-filtering-two-lists-using-java-8
+
+———————————————-
+
 
 
 
