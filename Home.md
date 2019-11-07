@@ -344,9 +344,27 @@ https://dzone.com/articles/how-to-compare-list-objects-in-java-7-vs-java-8-1
 
 Iterate the platespecimen result from plate specimen and pass list of test names to predicate method and collect to list.
 
+1. Use below to iterate 2 arraylist 
 
 Java 8 Streams: Find Items From One List Based On Values From Another List
 https://www.baeldung.com/java-streams-find-list-items
 
+2. Write a predicate to remove - see 2nd arg (https://dzone.com/articles/how-to-compare-list-objects-in-java-7-vs-java-8-1) Refer https://howtodoinjava.com/java/collections/arraylist/arraylist-removeif/
 
+public static Predicate < Employee > isSalaryMoreThan(Integer salary) {
+        return p - > p.getSalary() > salary;
+    }
+
+public static List < Employee > filterAndGetEmployees(List < Employee > employees, Predicate < Employee > predicate) {
+        return employees.stream().filter(predicate)
+            .collect(Collectors. < Employee > toList());
+    }
+}
+—————-
+
+List<Employee> salaryMoreThan300 = EmployeePredicates.filterAndGetEmployees(employeeList,
+  EmployeePredicates.isSalaryMoreThan(300));
+  salaryMoreThan300.forEach(e -> System.out.println(e.getName()));
+
+————-
 
