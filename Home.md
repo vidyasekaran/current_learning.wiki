@@ -335,6 +335,9 @@ https://codelabs.developers.google.com/?cat=Maps+Platform
 Java 13 features 
 https://dzone.com/articles/81-new-features-and-apis-in-jdk-13
 
+Comparing 2 array list using java
+https://www.geeksforgeeks.org/find-common-elements-in-two-arraylists-in-java/
+
 
 
 
