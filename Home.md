@@ -338,6 +338,11 @@ https://dzone.com/articles/81-new-features-and-apis-in-jdk-13
 Comparing 2 array list using java
 https://www.geeksforgeeks.org/find-common-elements-in-two-arraylists-in-java/
 
+Using predicate to compare and collect list using java ( can use this for a 2 list comparison)
+
+https://dzone.com/articles/how-to-compare-list-objects-in-java-7-vs-java-8-1
+
+Iterate the platespecimen result from plate specimen and pass list of test names to predicate method and collect to list.
 
 
 
