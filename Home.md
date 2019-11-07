@@ -305,7 +305,15 @@ https://stackoverflow.com/questions/29490418/iterating-and-filtering-two-lists-u
 
 ———————————————-
 
+Java 9 features
 
+Private methods in interface
+
+https://howtodoinjava.com/java9/java9-private-interface-methods/
+
+Java 13 features
+
+https://dzone.com/articles/81-new-features-and-apis-in-jdk-13
 
 
 
