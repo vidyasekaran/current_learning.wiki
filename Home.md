@@ -332,6 +332,9 @@ https://youtu.be/t1-YZ6bF-g0
 Google cloud computing codelabs
 https://codelabs.developers.google.com/?cat=Maps+Platform
 
+Java 13 features 
+https://dzone.com/articles/81-new-features-and-apis-in-jdk-13
+
 
 
 
