@@ -315,6 +315,20 @@ Java 13 features
 
 https://dzone.com/articles/81-new-features-and-apis-in-jdk-13
 
+Java 8 lambda java techie
+
+Lambda help implement functional prog in java-reduce bulk code - process huge data - less errors.
+
+https://youtu.be/Tapz6_T5oHY
+
+consumer - accept but wont return = foreach in streams.
+Predicate - do if else kind = filter in streams.
+Supplier - always return something = orelse in streams.
+
+Streams example
+
+https://youtu.be/t1-YZ6bF-g0
+
 
 
 
