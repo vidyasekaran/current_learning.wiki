@@ -329,6 +329,8 @@ Streams example
 
 https://youtu.be/t1-YZ6bF-g0
 
+Google cloud computing codelabs
+https://codelabs.developers.google.com/?cat=Maps+Platform
 
 
 
