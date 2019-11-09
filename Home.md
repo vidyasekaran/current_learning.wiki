@@ -367,4 +367,10 @@ List<Employee> salaryMoreThan300 = EmployeePredicates.filterAndGetEmployees(empl
   salaryMoreThan300.forEach(e -> System.out.println(e.getName()));
 
 ————-
+Listen all videos in 
+
+Java 8 Streams - Tech Primers - 1 / 9
+https://www.youtube.com/watch?v=vHwToYEYvsU&list=PLTyWtrsGknYdqY_7lwcbJ1z4bvc5yEEZl
+Java Streams | Filter & ForEach Example | Tech Primers
+
 
