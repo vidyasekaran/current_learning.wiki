@@ -374,7 +374,9 @@ https://www.youtube.com/watch?v=vHwToYEYvsU&list=PLTyWtrsGknYdqY_7lwcbJ1z4bvc5yE
 Java Streams | Filter & ForEach Example | Tech Primers
 
 API gateway
-
 https://youtu.be/lmFB0YSHri8
+
+API proxy vs api gateway
+https://youtu.be/U16Ra5tmiqs
 
 
