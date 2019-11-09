@@ -50,7 +50,7 @@ toArray()
 collect()
 count()
 reduce()
-forEach()
+forEach() - its a consumer.
 forEachOrdered()
 min()
 max()
