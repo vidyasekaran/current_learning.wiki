@@ -1,4 +1,5 @@
 1. How Java-8 Streams differ from collections?
+source : https://www.java2novice.com/java_interview_questions/java-8-streams-vs-collection-framework/
 
 First of all, please note that "Streams are not collections". java.util.stream is introduced to process elements in sequence. Streams are wrappers for collections and arrays. They wrap an existing collection to support operations expressed with lambdas, so you specify what you want to do, not how to do it. Also don't get confused with InputStream, java.util.stream does not have any relationship with InputStream or OutputStreams. java.util.stream are part of functional programming.
 
@@ -11,7 +12,7 @@ Possibly unbounded. While collections have a finite size, streams need not. Shor
 Consumable. The elements of a stream are only visited once during the life of a stream. Like an Iterator, a new stream must be generated to revisit the same elements of the source.
 
 2. What are the various ways to obtain Streams in Java-8?
-
+source : https://www.java2novice.com/java_interview_questions/java-8-obtain-streams/
 In Java-8, Streams can be obtained in a number of ways. Some examples are:
 
 From a Collection via the stream() and parallelStream() methods.
@@ -23,6 +24,7 @@ Streams of random numbers can be obtained from Random.ints().
 Numerous other stream-bearing methods in the JDK, including BitSet.stream(), Pattern.splitAsStream(java.lang.CharSequence), and JarFile.stream().
 
 3. List Java-8 Streams intermediate operations
+source: https://www.java2novice.com/java_interview_questions/java-8-stream-intermediate-operations/
 
 Java 8 Stream intermediate operations return another Stream which allows you to call multiple operations in a form of a query. Stream intermediate operations do not get executed until a terminal operation is invoked. All Intermediate operations are lazy, so they’re not executed until a result of a processing is actually needed. Traversal of the Stream does not begin until the terminal operation of the pipeline is executed.
 
@@ -38,6 +40,7 @@ limit()
 skip()
 
 4. List Java-8 Streams terminal operations.
+source : https://www.java2novice.com/java_interview_questions/java-8-stream-terminal-operations/
 
 Java-8 Stream terminal operations produces a non-stream, result such as primitive value, a collection or no value at all. Terminal operations are typically preceded by intermediate operations which return another Stream which allows operations to be connected in a form of a query.
 
@@ -56,3 +59,30 @@ allMatch()
 noneMatch()
 findAny()
 findFirst()
+
+5. Difference between map and flatMap methods in Java 8
+
+Answer:
+Both map and flatMap can be applied to a Stream<T> and they both return a Stream<R>. The difference is that the map operation produces one output value for each input value, whereas the flatMap operation produces an arbitrary number (zero or more) values for each input value. This is reflected in the arguments to each operation.
+
+The map operation takes a Function, which is called for each value in the input stream and produces one result value, which is sent to the output stream.
+
+The flatMap operation takes a function that conceptually wants to consume one value and produce an arbitrary number of values. 
+
+source : https://www.java2novice.com/java_interview_questions/java-8-map-flatmap-differences/
+
+https://www.java2novice.com/java_interview_questions/java-8-closure-lambda-diff/
+
+6. What is the difference between Closure and Lambda in Java 8?
+
+Lambdas are a language construct (anonymous functions), closures are an implementation technique to implement first-class functions (whether anonymous or not).
+
+A lambda is just an anonymous function - a function defined with no name. In some languages, they are equivalent to named functions. In fact, the function definition is re-written as binding a lambda to a variable internally. In other languages, like Python, there are some (rather needless) distinctions between them, but they behave the same way otherwise.
+
+A closure is a function that is evaluated in its own environment, which has one or more bound variables that can be accessed when the function is called. They come from the functional programming world, where there are a number of concepts in play. Closures are like lambda functions, but smarter in the sense that they have the ability to interact with variables from the outside environment of where the closure is defined.
+
+Source : https://www.java2novice.com/java_interview_questions/
+
+7. Does Java 8 Lambda supports recursive call?
+In general, Lambda implementations are mostly anonymous functions. In recursion, a method calls itself. Since anonymous function doesnot have a name, it cannot be called by itself. That means an anonymous Lambda can not be called by itself. But if we have a Lambda function declaration as a member variable or class variable, Java 8 supports recursion with Lambda functions. Java 8 does not support Lambda function declaration with local variable.
+
