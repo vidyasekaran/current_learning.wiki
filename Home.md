@@ -379,4 +379,6 @@ https://youtu.be/lmFB0YSHri8
 API proxy vs api gateway
 https://youtu.be/U16Ra5tmiqs
 
-
+—————-
+https://www.mkyong.com/java8/java-8-streams-map-examples/
+——————
