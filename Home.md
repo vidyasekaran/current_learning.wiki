@@ -384,4 +384,4 @@ https://www.mkyong.com/java8/java-8-streams-map-examples/
 ——————
 https://howtodoinjava.com/java8/stream-map-vs-flatmap/
 ——————-
-
+http://bytepadding.com/java/java-core/java-8-flatmap-to-find-a-pair-of-elements-from-two-list/
