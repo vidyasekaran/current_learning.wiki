@@ -382,3 +382,6 @@ https://youtu.be/U16Ra5tmiqs
 —————-
 https://www.mkyong.com/java8/java-8-streams-map-examples/
 ——————
+https://howtodoinjava.com/java8/stream-map-vs-flatmap/
+——————-
+
