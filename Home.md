@@ -399,6 +399,16 @@ https://winterbe.com/posts/2014/03/16/java-8-tutorial/
 1. Default Methods for Interfaces
 2. Lambda expressions And anonymous class example.
 3. Functional Interfaces - converter example.
+4. Method and Constructor References via the :: keyword.
+5. Lambda Scopes -Accessing local variables, Accessing fields and static variables.
+6. Built-in Functional Interfaces.
+7. Predicates# - Predicates are boolean-valued functions of one argument.
+8. Functions# - Functions accept one argument and produce a result. Default methods can be used to chain multiple functions together (compose, andThen).
+9. Suppliers# - Suppliers produce a result of a given generic type. Unlike Functions, Suppliers don't accept arguments.
+10. Consumers# - Consumers represents operations to be performed on a single input argument.
+11. Comparators# - Comparators are well known from older versions of Java. Java 8 adds various default methods to the interface.
+12. Optionals# -  Optionals are not functional interfaces, instead it's a nifty utility to prevent NullPointerException.
+13. Built-in Functional Interfaces like predicates,functions etc.
 
 
 https://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/
