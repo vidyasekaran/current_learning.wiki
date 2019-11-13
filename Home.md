@@ -413,3 +413,14 @@ https://winterbe.com/posts/2014/03/16/java-8-tutorial/
 
 https://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/
 
+Microservices architecture
+https://microservices.io/patterns/microservices.html
+
+Introduction to microservices
+https://www.nginx.com/blog/introduction-to-microservices/
+
+
+
+
+
+
