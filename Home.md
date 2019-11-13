@@ -395,5 +395,11 @@ Java streams
 ************
 
 https://winterbe.com/posts/2014/03/16/java-8-tutorial/
+
+1. Default Methods for Interfaces
+2. Lambda expressions And anonymous class example.
+3. Functional Interfaces - converter example.
+
+
 https://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/
 
