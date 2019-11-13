@@ -419,6 +419,8 @@ https://microservices.io/patterns/microservices.html
 Introduction to microservices
 https://www.nginx.com/blog/introduction-to-microservices/
 
+https://www.nginx.com/blog/building-microservices-using-an-api-gateway/
+
 
 
 
