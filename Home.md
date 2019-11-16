@@ -435,6 +435,7 @@ Best practices
 Kubernetes
 Docker
 How to break microservices from monolith app
+Microservices netflix components pics- hystrix,log collection using sleuth etc.
 Java 9 10 to 13 new features
 
 
