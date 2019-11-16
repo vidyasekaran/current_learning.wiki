@@ -581,3 +581,9 @@ Determining the classes to archive: Use the java launcher to create a list of fi
 
 $java -Xshare:off -XX:+UseAppCDS -XX:DumpLoadedClassList=hello.lst -cp hello.jar HelloWorld
 
+6. Garbage-Collector Interface (JEP 304)
+
+This JEP is futuristic change. It improves the code isolation of different garbage collectors by introducing a common Garbage Collector Interface.
+
+This change provides better modularity to the Internal GC Code. It will help in the future for adding new GC without changing existing codebase, also help in removing or housekeeping of the previous GC.
+
