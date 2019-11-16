@@ -432,7 +432,9 @@ IPv6 addresses are 128-bit IP address written in hexadecimal and separated by co
 
 Best practices
 
-Kubernetes
+Kubernetes 
+https://www.weave.works/blog/kubernetes-best-practices
+
 Docker
 How to break microservices from monolith app
 Microservices netflix components pics- hystrix,log collection using sleuth etc.
