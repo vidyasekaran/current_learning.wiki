@@ -537,3 +537,40 @@ multirelease.jar
 
 In this case, multirelease.jar can be used on Java 9, where instead of the top-level multirelease.Helper class, the one under `META-INF/versions/9` is used. This Java 9-specific version of the class can use Java 9 features and libraries. At the same time, using this JAR on earlier Java versions still works, since the older Java versions only see the top-level Helper class.
 
+
+Java 10 features
+
+https://howtodoinjava.com/java10/java10-features/
+
+1. JEP 286: Local Variable Type Inference
+Java has now var style declarations. It allows you to declare a local variable without specifying its type. The type of variable will be inferred from type of actual object created. It claims to be the only real feature for developers in JDK 10. e.g.
+
+var str = "Hello world";
+ 
+//or
+ 
+String str = "Hello world";
+In above example, both statements are equivalent. In first statement, type of str is determined by type of assignment which of String type.
+
+this is one of the most eye-catching features of Java 10 which reduces the amount of boilerplate code needed to declare local variables in Java.
+
+It's not so obvious from simple example but considers where a method returns a complex list type which requires a  lot of angle brackets and generics to declare the type, this really saves time in those case:
+
+var list = List.of(1, 2.0, "3")
+
+Here list will be inferred as List<? extends Serializable & Comparable<..>> which is an intersection type. You can also learn more about Java 10 features on The Complete Java MasterClass course on Udemy, which is the most comprehensive resource and also updated for Java 10.
+
+2. Garbage-Collector Interface (JEP 304)
+This is one more interesting and useful Java 10 feature which increases the code isolation of different garbage collectors and introduces a clean interface for garbage collectors.
+
+This means it easier to exclude a GC from a JDK build and it also easier to add a new GC without it affecting the codebase.  You can further see Java Memory Management learn more about G1 Garbage Collection and the difference between G1 and Concurrent Mark Sweep Garbage collector.
+
+3. Heap Allocation on Alternative Memory Devices (JEP 316)
+This sounds a really cool feature that enables the HotSpot VM to allocate the Java object heap on an alternative memory device, specified by the user.
+
+4.For many years, the full code base of the JDK has been broken into numerous Mercurial repositories. In JDK 9 there are eight repos: root, corba, hotspot, jaxp, jaxws, jdk, langtools, and nashorn.
+
+While this model of multiple repos offers some advantages, it also has many downsides and does a poor job of supporting various desirable source-code management operations. In particular, it is not possible to perform an atomic commit across repositories of inter-dependent changesets. For example, if the code for a single bug fix or RFE spans both the jdk and hotspot repos today, the change to both repositories cannot be done atomically in the forest hosting those two distinct repos. Changes spanning multiple repos are a common occurrence; over 1,100 bug ids have been reused across repositories in the JDK forest. The 1,100+ repo-crossing bugs is only a lower bound on the number of logically repo-crossing bugs, since some engineers use separate bug ids to push to different repos.
+
+
+
