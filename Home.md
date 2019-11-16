@@ -507,6 +507,33 @@ public interface MyInterface {
 }
 If you're evolving APIs with default methods, private interface methods can be helpful in structuring their implementation.
 
+8. HTTP/2
+A new way of performing HTTP calls arrives with Java 9. This much overdue replacement for the old `HttpURLConnection` API also supports WebSockets and HTTP/2 out of the box. 
+
+HttpClient client = HttpClient.newHttpClient();
+
+HttpRequest req =
+   HttpRequest.newBuilder(URI.create("http://www.google.com"))
+              .header("User-Agent","Java")
+              .GET()
+              .build();
 
 
+HttpResponse<String> resp = client.send(req, HttpResponse.BodyHandler.asString());
+Besides this simple request/response model, HttpClient provides new APIs to deal with HTTP/2 features such as streams and server push.
+
+9. Multi-release JARs
+The last feature we're highlighting is especially good news for library maintainers. When a new version of Java comes out, it takes years for all users of your library to switch to this new version. That means the library has to be backward compatible with the oldest version of Java you want to support (e.g., Java 6 or 7 in many cases). That effectively means you won't get to use the new features of Java 9 in your library for a long time. Fortunately, the multi-release JAR feature allows you to create alternate versions of classes that are only used  when running the library on a specific Java version:
+
+multirelease.jar
+├── META-INF
+│   └── versions
+│       └── 9
+│           └── multirelease
+│               └── Helper.class
+├── multirelease
+    ├── Helper.class
+    └── Main.class
+
+In this case, multirelease.jar can be used on Java 9, where instead of the top-level multirelease.Helper class, the one under `META-INF/versions/9` is used. This Java 9-specific version of the class can use Java 9 features and libraries. At the same time, using this JAR on earlier Java versions still works, since the older Java versions only see the top-level Helper class.
 
