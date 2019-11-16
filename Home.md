@@ -538,7 +538,7 @@ multirelease.jar
 In this case, multirelease.jar can be used on Java 9, where instead of the top-level multirelease.Helper class, the one under `META-INF/versions/9` is used. This Java 9-specific version of the class can use Java 9 features and libraries. At the same time, using this JAR on earlier Java versions still works, since the older Java versions only see the top-level Helper class.
 
 
-Java 10 features
+**# **Java 10 features****
 
 https://howtodoinjava.com/java10/java10-features/
 
@@ -586,4 +586,18 @@ $java -Xshare:off -XX:+UseAppCDS -XX:DumpLoadedClassList=hello.lst -cp hello.jar
 This JEP is futuristic change. It improves the code isolation of different garbage collectors by introducing a common Garbage Collector Interface.
 
 This change provides better modularity to the Internal GC Code. It will help in the future for adding new GC without changing existing codebase, also help in removing or housekeeping of the previous GC.
+
+7. Api changes
+
+List, Map & Set Interfaces are added with a static copyOf(Collection) method. 
+
+Collectors class gets various methods for collecting unmodifiable collections (Set, List, Map)
+
+String str = "";
+Optional<String> name = Optional.ofNullable(str);
+// New API added - is preferred option then get() method
+name.orElseThrow(); // same as name.get()  
+
+
+
 
