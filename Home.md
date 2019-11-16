@@ -440,8 +440,32 @@ How to break microservices from monolith app
 Microservices netflix components pics- hystrix,log collection using sleuth etc.
 Java 9 10 to 13 new features
 
+Java 9 features
 
+https://www.pluralsight.com/blog/software-development/java-9-new-features
 
+1. Modularization of code - not all public classes are accessible to all glasses in the class path.
+
+There are two fundamental problems: 
+
+1. It is hard to truly encapsulate code.
+2. there is no notion of explicit dependencies between different parts (JAR files) of a system. 
+
+There are two fundamental problems: It is hard to truly encapsulate code, and there is no notion of explicit dependencies between different parts (JAR files) of a system. 
+
+module blog {. // here blog module requires cms module
+  exports com.pluralsight.blog;
+
+  requires cms;
+}
+
+Note that both modules contain packages that are encapsulated because they're not exported (visualized with the orange shield). Nobody can accidentally use classes from those packages.  The Java platform itself has been modularized using its own module system as well. By encapsulating JDK internal classes, the platform is more secure and evolving it becomes much easier.
+
+2. Linking
+When you have modules with explicit dependencies, and a modularized JDK, new possibilities arise. Your application modules now state their dependencies on other application modules and on the modules it uses from the JDK. Why not use that information to create a minimal runtime environment, containing just those modules necessary to run your application? That's made possible with the new jlink tool in Java 9. Instead of shipping your app with a fully loaded JDK installation, you can create a minimal runtime image optimized for your application.
+
+3. JShell: the interactive Java REPL
+Many languages already feature an interactive Read-Eval-Print-Loop, and Java now joins this club. You can launch jshell from the console and directly start typing and executing Java code. The immediate feedback of jshell makes it a great tool to explore APIs and try out language features.
 
 
 
