@@ -467,5 +467,46 @@ When you have modules with explicit dependencies, and a modularized JDK, new pos
 3. JShell: the interactive Java REPL
 Many languages already feature an interactive Read-Eval-Print-Loop, and Java now joins this club. You can launch jshell from the console and directly start typing and executing Java code. The immediate feedback of jshell makes it a great tool to explore APIs and try out language features.
 
+4. Improved javadoc
+
+Javadoc now includes search right in the API documentation itself. As an added bonus, the Javadoc output is now HTML5 compliant. Also, you'll notice that every Javadoc page includes information on which JDK module the class or interface comes from.
+
+5. Collection factory methods
+Often you want to create a collection (e.g., a List or Set) in your code and directly populate it with some elements. That leads to repetitive code where you instantiate the collection, followed by several `add` calls. With Java 9, several so-called collection factory methods have been added:
+
+Set<Integer> ints = Set.of(1, 2, 3);
+List<String> strings = List.of("first", "second");
+Besides being shorter and nicer to read, these methods also relieve you from having to pick a specific collection implementation. In fact, the collection implementations returned from the factory methods are highly optimized for the number of elements you put in. That's possible because they're immutable: adding items to these collections after creation results in an `UnsupportedOperationException`.
+
+6. Stream API improvements
+
+The Streams API is arguably one of the best improvements to the Java standard library in a long time. It allows you to create declarative pipelines of transformations on collections. With Java 9, this only gets better. There are four new methods added to the Stream interface: dropWhile, takeWhile, ofNullable. The iterate method gets a new overload, allowing you to provide a Predicate on when to stop iterating:
+
+IntStream.iterate(1, i -> i < 100, i -> i + 1).forEach(System.out::println);
+The second argument is a lambda that returns true until the current element in the IntStream becomes 100. This simple example therefore prints the integers 1 until 99 on the console.
+
+Besides these additions on Stream itself, the integration between Optional and Stream has been improved. It's now possible to turn an Optional object into a (possibly empty) Stream with the new `stream` method on Optional:
+
+Stream<Integer> s = Optional.of(1).stream();
+Turning an Optional into a Stream is especially useful when composing complex Stream pipelines.
+
+
+7. Private interface methods
+Java 8 brought us default methods on interfaces. An interface can now also contain behavior instead of only method signatures. But what happens if you have several default methods on an interface with code that does almost the same thing? Normally, you'd refactor those methods to call a private method containing the shared functionality. But default methods can't be private. Creating another default method with the shared code is not a solution, because this helper method becomes part of the public API. With Java 9, you can add private helper methods to interfaces to solve this problem:
+
+public interface MyInterface {
+
+    void normalInterfaceMethod();
+
+    default void interfaceMethodWithDefault() {  init(); }
+
+    default void anotherDefaultMethod() { init(); }
+
+    // This method is not part of the public API exposed by MyInterface
+    private void init() { System.out.println("Initializing"); }
+}
+If you're evolving APIs with default methods, private interface methods can be helpful in structuring their implementation.
+
+
 
 
