@@ -616,6 +616,13 @@ Volumes: A Kubernetes volume has an explicit lifetime — the same as the pod th
 
 At its core, a volume is just a directory, possibly with some data in it, which is accessible to the containers in a pod. How that directory comes to be, the medium that backs it and its contents are determined by the particular volume type used.
 
+Kubernetes in action reading page 84 to 91
+
+Chap 4 Replication and other
+controllers: deploying
+managed pods
+
+
 Docker cheatsheet
 
 https://www.docker.com/sites/default/files/d8/2019-09/docker-cheat-sheet.pdf
