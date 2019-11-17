@@ -598,6 +598,14 @@ Optional<String> name = Optional.ofNullable(str);
 // New API added - is preferred option then get() method
 name.orElseThrow(); // same as name.get()  
 
+Kubernetes
+
+https://opensourceforu.com/2019/11/demystifying-kubernetes/?utm_source=OSFYNS13NOV&utm_medium=Email&utm_campaign=OSFYNOV3W
+
+Docker cheatsheet
+
+https://www.docker.com/sites/default/files/d8/2019-09/docker-cheat-sheet.pdf
+
 
 
 
