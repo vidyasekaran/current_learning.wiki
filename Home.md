@@ -537,6 +537,10 @@ multirelease.jar
 
 In this case, multirelease.jar can be used on Java 9, where instead of the top-level multirelease.Helper class, the one under `META-INF/versions/9` is used. This Java 9-specific version of the class can use Java 9 features and libraries. At the same time, using this JAR on earlier Java versions still works, since the older Java versions only see the top-level Helper class.
 
+How To Use Multi-release JARs To Target Multiple Java Versions
+
+https://blog.codefx.org/tools/multi-release-jars-multiple-java-versions/
+
 
 **# **Java 10 features****
 
