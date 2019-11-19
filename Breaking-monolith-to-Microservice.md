@@ -17,3 +17,13 @@ As a founding principle the delivery teams need to minimize the dependencies of 
 
 5. Identify the most coupling concept and decouple, deconstruct and reify into concrete domain services.
 
+However they may find themselves limited with the capabilities that they can decouple next without a dependency back to the monolith. The root cause of this, is often a capability within the monolith that is leaky, not well defined as a domain concept, with many of the monolith capabilities depending on it. In order to be able to progress, the developers need to identify the sticky capability, deconstruct it into well defined domain concepts and then reify those domain concepts into separate services.
+
+For example in a web based monolith, the notion of ‘(web) session’ is one of those most common coupling factors.
+
+Unless we tackle decoupling, deconstructing and reifying the current notion of ‘session’, we will struggle to decouple many of the future capabilities as they will be entangled with the monolith through the leaky session concepts.
+
+ I also discourage creating a ‘session’ service outside of the monolith, as it will just result in a similar tight coupling that currently exist within the monolith process, only worse, out of process and across the network.
+
+
+
