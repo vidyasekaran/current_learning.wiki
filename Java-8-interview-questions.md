@@ -123,3 +123,45 @@ A private cloud refers to cloud computing resources used exclusively by a single
 Hybrid cloud
 Hybrid clouds combine public and private clouds, bound together by technology that allows data and applications to be shared between them. By allowing data and applications to move between private and public clouds, a hybrid cloud gives your business greater flexibility, more deployment options and helps optimise your existing infrastructure, security and compliance.
 
+Types of cloud services: 
+
+IaaS, PaaS, serverless and SaaS
+
+Most cloud computing services fall into four broad categories: infrastructure as a service (IaaS), platform as a service (PaaS), serverless and software as a service (SaaS). These are sometimes called the cloud computing stack because they build on top of one another. Knowing what they are and how they are different makes it easier to accomplish your business goals.
+
+Infrastructure as a service (IaaS)
+
+The most basic category of cloud computing services. With IaaS, you rent IT infrastructure—servers and virtual machines (VMs), storage, networks, operating systems—from a cloud provider on a pay-as-you-go basis.
+
+Platform as a service (PaaS)
+
+Platform as a service refers to cloud computing services that supply an on-demand environment for developing, testing, delivering and managing software applications. PaaS is designed to make it easier for developers to quickly create web or mobile apps, without worrying about setting up or managing the underlying infrastructure of servers, storage, network and databases needed for development.
+
+https://www.bmc.com/blogs/saas-vs-paas-vs-iaas-whats-the-difference-and-how-to-choose/
+
+PaaS delivers a framework for developers that they can build upon and use to create customized applications. All servers, storage, and networking can be managed by the enterprise or a third-party provider while the developers can maintain management of the applications.
+
+
+Software as a service (SaaS)
+
+Software as a service is a method for delivering software applications over the Internet, on demand and typically on a subscription basis. With SaaS, cloud providers host and manage the software application and underlying infrastructure and handle any maintenance, like software upgrades and security patching. Users connect to the application over the Internet, usually with a web browser on their phone, tablet or PC.
+
+https://www.bmc.com/blogs/saas-vs-paas-vs-iaas-whats-the-difference-and-how-to-choose/
+
+Common Examples of SaaS, PaaS, & IaaS
+
+Platform Type	Common Examples
+SaaS	Google Apps, Dropbox, Salesforce, Cisco WebEx, Concur, GoToMeeting
+PaaS	AWS Elastic Beanstalk, Windows Azure, Heroku, Force.com, Google App Engine, Apache Stratos, OpenShift
+IaaS	DigitalOcean, Linode, Rackspace, Amazon Web Services (AWS), Cisco Metapod, Microsoft Azure, Google Compute Engine (GCE)
+
+Summary of Key Differences
+
+On premise - application, data, runtime, middleware, os, virtualisation, servers, storage and networks are all managed by us.
+
+IaaS - application, data, runtime,os, middleware managed by us but virtualisation,storage, networks, servers are managed by others.
+
+PaaS - application, data are managed by us but runtime, middleware,os, virtualisation,servers. 
+
+SaaS - application, data, runtime, os, middleware, virtualisation, servers, storage, networks are all managed by others.
+
