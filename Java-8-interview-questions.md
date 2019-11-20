@@ -99,3 +99,27 @@ Level 0 or swamp or pox - states that there is one URI; the request body contain
 Level 1 - is the starting point of REST and it has individual URIs for each resource. If we introduce different HTTP methods to do different operations on the resource URI, then it is called level 2.
 
 Finally if one implements HATEOS, i.e the responses have links to further information that the client can use, the api is said to be level 3. 
+
+10. What is cloud computing?
+
+https://azure.microsoft.com/en-in/overview/what-is-cloud-computing/
+
+Simply put, cloud computing is the delivery of computing services—including servers, storage, databases, networking, software, analytics, and intelligence—over the Internet (“the cloud”) to offer faster innovation, flexible resources, and economies of scale. You typically pay only for cloud services you use, helping lower your operating costs, run your infrastructure more efficiently and scale as your business needs change.
+
+10. What is cloud?
+
+in simple terms is the delivery of computing services over the Internet.
+You will find there are different ways to deploy cloud resources. Options for deployment include public, private and hybrid cloud. All three scenarios provide similar benefits, including cost-effectiveness, performance, reliability and scale—but which deployment method you choose depends on your business needs.
+
+10. What are private, public and hybrid clouds?
+
+Public cloud - With a public cloud, all hardware, software and other supporting infrastructure is owned and managed by the cloud provider. You access these services and manage your account using a web browser.
+
+Public clouds are owned and operated by a third-party cloud service providers, which deliver their computing resources like servers and storage over the Internet. Microsoft Azure is an example of a public cloud.
+
+Private cloud
+A private cloud refers to cloud computing resources used exclusively by a single business or organisation. A private cloud can be physically located on the company’s on-site datacenter. Some companies also pay third-party service providers to host their private cloud. A private cloud is one in which the services and infrastructure are maintained on a private network.
+
+Hybrid cloud
+Hybrid clouds combine public and private clouds, bound together by technology that allows data and applications to be shared between them. By allowing data and applications to move between private and public clouds, a hybrid cloud gives your business greater flexibility, more deployment options and helps optimise your existing infrastructure, security and compliance.
+
