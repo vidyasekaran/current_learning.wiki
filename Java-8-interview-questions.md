@@ -86,3 +86,16 @@ Source : https://www.java2novice.com/java_interview_questions/
 7. Does Java 8 Lambda supports recursive call?
 In general, Lambda implementations are mostly anonymous functions. In recursion, a method calls itself. Since anonymous function doesnot have a name, it cannot be called by itself. That means an anonymous Lambda can not be called by itself. But if we have a Lambda function declaration as a member variable or class variable, Java 8 supports recursion with Lambda functions. Java 8 does not support Lambda function declaration with local variable.
 
+8. REST - rest is an architecture based web service, which stands for representational state transfer and it uses different URIs to expose business logic. REST uses the HTTP methods like Get for read only access to resource, put to create new resources, Delete to remove the resource, Post to update or create a new resource, and Options to get supported operations on a resource. In REST, all the contents like text files, videos, images and HTML pages are treated as resources that are provided by the server. The REST client accesses and modifies them. REST uses different resource representation like Jason,XML and text. 
+
+9. How RESTFUL is the API?
+
+We have Leonard Richardson maturity model to answer this question.
+
+It states the api is categorised in 4 levels - 0,1,2 and 3. 
+
+Level 0 or swamp or pox - states that there is one URI; the request body contains all the details and uses plain old XML.
+
+Level 1 - is the starting point of REST and it has individual URIs for each resource. If we introduce different HTTP methods to do different operations on the resource URI, then it is called level 2.
+
+Finally if one implements HATEOS, i.e the responses have links to further information that the client can use, the api is said to be level 3. 
