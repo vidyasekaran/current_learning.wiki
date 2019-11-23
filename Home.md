@@ -638,6 +638,7 @@ Deploy ms in kubernetes
 
 https://developer.okta.com/blog/2019/04/01/spring-boot-microservices-with-kubernetes
 
+Deploy ms api kubernetes
 
-
+https://dzone.com/articles/quick-guide-to-microservices-with-kubernetes-sprin
 
