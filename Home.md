@@ -644,4 +644,4 @@ https://dzone.com/articles/quick-guide-to-microservices-with-kubernetes-sprin
 
 Deploy ms in kubernetes
 https://gorillalogic.com/blog/build-and-deploy-a-spring-boot-app-on-kubernetes-minikube/
-
+https://itnext.io/migrating-a-spring-boot-service-to-kubernetes-in-5-steps-7c1702da81b6
