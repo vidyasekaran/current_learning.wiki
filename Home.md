@@ -642,3 +642,6 @@ Deploy ms api kubernetes
 
 https://dzone.com/articles/quick-guide-to-microservices-with-kubernetes-sprin
 
+Deploy ms in kubernetes
+https://gorillalogic.com/blog/build-and-deploy-a-spring-boot-app-on-kubernetes-minikube/
+
