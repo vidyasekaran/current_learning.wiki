@@ -8,6 +8,14 @@ Find exam guides, sample questions, and other exam preparation resources.
 Read AWS Whitepapers and faq's 
 --> https://aws.amazon.com/certification/certification-prep/
 
+s3 faq - https://aws.amazon.com/s3/faqs/
+Ec2 - https://aws.amazon.com/ec2/faqs/
+VPC - https://aws.amazon.com/vpc/faqs/
+route53 - https://aws.amazon.com/route53/faqs/
+RDS - https://aws.amazon.com/rds/faqs/
+SQS -https://aws.amazon.com/sqs/faqs/
+
+
 AWS Well-Architected Framework
 --> https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
 
