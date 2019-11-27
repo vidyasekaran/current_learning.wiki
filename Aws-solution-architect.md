@@ -1,3 +1,18 @@
 Preparing for aws solution architect associate is a first step to become fully qualified aws solution architect associate.
 
 https://aws.amazon.com/products/
+
+Prepare for Your AWS Certification Exam
+Find exam guides, sample questions, and other exam preparation resources.
+
+Read AWS Whitepapers and faq's 
+--> https://aws.amazon.com/certification/certification-prep/
+
+AWS Well-Architected Framework
+--> https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
+
+Some Reference architecture 
+https://aws.amazon.com/whitepapers/?whitepapers-main.sort-by=item.additionalFields.sortDate&whitepapers-main.sort-order=desc
+
+Reference architecture for Data platform airlines
+https://d1.awsstatic.com/architecture-diagrams/ArchitectureDiagrams/svoc_data_platform_travel_ra.pdf?did=wp_card&trk=wp_card
