@@ -24,3 +24,10 @@ https://aws.amazon.com/whitepapers/?whitepapers-main.sort-by=item.additionalFiel
 
 Reference architecture for Data platform airlines
 https://d1.awsstatic.com/architecture-diagrams/ArchitectureDiagrams/svoc_data_platform_travel_ra.pdf?did=wp_card&trk=wp_card
+
+Exam Guide
+https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS_Certified_Solutions_Architect_Associate-Exam_Guide_EN_1.8.pdf
+
+SAmple Questions
+https://d1.awsstatic.com/training-and-certification/docs/AWS_Certified_Solutions_Architect_Associate_Sample_Questions.pdf
+
