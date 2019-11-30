@@ -653,6 +653,14 @@ https://howtodoinjava.com/spring-cloud/pivotal-cloud-foundry-spring-boot-example
 deployed cloudfoundry CLI in local 
 C:\Users\shant\Downloads\cf-cli-installer_6.47.2_winx64
 
+deployed in cloudfoundry
+------------------------
+
+D:\workspace\spring-boot-microservices-series\zipkin\zipkin-service-1\target>cf push zipkin-service-1 -p zipkin-service-1-0.0.1-SNAPSHOT.jar
+
+hit below service
+-----------------
+https://zipkin-service-1.cfapps.io/zipkin
 
 Create Jar from Springboot project
 https://www.concretepage.com/questions/510
