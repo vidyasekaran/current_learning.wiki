@@ -1,8 +1,16 @@
 Learnt using Zipkin and sleuth
-https://howtodoinjava.com/spring-cloud/spring-cloud-zipkin-sleuth-tutorial/
+x) https://howtodoinjava.com/spring-cloud/spring-cloud-zipkin-sleuth-tutorial/
+
+1.downloaded and setup 4 microservices and started it - D:\workspace\spring-boot-microservices-series\zipkin
+2.download zipkin from maven repository a jar from  x) link - and started in command prompt D:\workspace\spring-boot-microservices-series\zipkin>java -jar zipkin-server-2.12.9-exec.jar
+3. brinup zipkin page - http://localhost:9411/zipkin/
+4. hit service one by http://localhost:8081/zipkin  it internally invokes 2 ->3 -> 4
+5. check latency in http://localhost:9411/zipkin/
+
+
+------------
 
 https://zipkin.io/pages/quickstart.html
-
 check zipkin flow - https://zipkin.io/pages/architecture.html
 
 1. It manages both the collection and lookup of this data. 
