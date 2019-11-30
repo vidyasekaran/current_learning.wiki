@@ -1,6 +1,8 @@
 Learnt using Zipkin and sleuth
 https://howtodoinjava.com/spring-cloud/spring-cloud-zipkin-sleuth-tutorial/
 
+https://zipkin.io/pages/quickstart.html
+
 check zipkin flow - https://zipkin.io/pages/architecture.html
 
 1. It manages both the collection and lookup of this data. 
