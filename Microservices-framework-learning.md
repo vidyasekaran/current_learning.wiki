@@ -64,3 +64,9 @@ http://localhost:8080/student/getStudentDetails/Yogananda
 Hit Student service without API Gateway
 http://localhost:8090/echoStudentName/Yogananda
 http://localhost:8090/getStudentDetails/Yogananda
+
+---
+
+Access service via eureka try from below url
+
+https://www.javainuse.com/spring/spring_eurekaregister2
