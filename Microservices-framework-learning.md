@@ -36,3 +36,31 @@ HTTP headers received at Spring MVC controllers
 requests over messaging technologies like Apache Kafka or RabbitMQ etc.
 
 ------
+
+Learnt API Gateway
+https://howtodoinjava.com/spring-cloud/spring-cloud-api-gateway-zuul/
+
+zuul server
+-----------
+D:\workspace\spring-boot-zuulgatwayproxy - Zuul server get registered in 8080
+
+#Zuul routes. Here for /student path, we are routing to localhost:8090 with extra path after that.
+zuul.routes.student.url=http://localhost:8090
+#Riban is auto integrated with Zuul and for this exercise we are not using that.
+ribbon.eureka.enabled=false
+#Will start the gateway server @8080
+server.port=8080
+
+Student service got registered in 8090 port
+
+D:\workspace\spring-boot-zuulgatwayproxy-student-service
+spring.application.name=student
+server.port=8090
+
+Hit Student service via API Gateway
+http://localhost:8080/student/echoStudentName/Yogananda
+http://localhost:8080/student/getStudentDetails/Yogananda
+
+Hit Student service without API Gateway
+http://localhost:8090/echoStudentName/Yogananda
+http://localhost:8090/getStudentDetails/Yogananda
