@@ -662,6 +662,9 @@ D:\workspace\spring-boot-microservices-series\zipkin\zipkin-service-1\target>cf 
 need to try - https://www.javainuse.com/pcf/pcf-sql
 D:\workspace\Microservice\boot-jdbc-pcf
 
+locally i created table and inserted records in tourmgmt schema and the service works fine but when i created did 
+> cf push to deploy in CF it throws error reading   manifest file.
+
 hit below service
 -----------------
 https://zipkin-service-1.cfapps.io/zipkin
