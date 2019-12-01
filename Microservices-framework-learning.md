@@ -70,3 +70,10 @@ http://localhost:8090/getStudentDetails/Yogananda
 Access service via eureka try from below url
 
 https://www.javainuse.com/spring/spring_eurekaregister2
+
+-----------
+Deploy docker image from hub to cloudfoundry
+https://cloud.gov/docs/apps/docker/
+
+You can also push an image from a private Docker registry by providing the host and authentication information, as in this example:
+CF_DOCKER_PASSWORD=YOUR-PASSWORD cf push APP-NAME --docker-image REPO/IMAGE:TAG --docker-username USER
