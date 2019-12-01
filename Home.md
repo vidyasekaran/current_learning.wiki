@@ -655,10 +655,12 @@ C:\Users\shant\Downloads\cf-cli-installer_6.47.2_winx64
 
 deployed in cloudfoundry
 ------------------------
+Need to create db stuff and try locally
 
 D:\workspace\spring-boot-microservices-series\zipkin\zipkin-service-1\target>cf push zipkin-service-1 -p zipkin-service-1-0.0.1-SNAPSHOT.jar
 
 need to try - https://www.javainuse.com/pcf/pcf-sql
+D:\workspace\Microservice\boot-jdbc-pcf
 
 hit below service
 -----------------
