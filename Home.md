@@ -658,6 +658,8 @@ deployed in cloudfoundry
 
 D:\workspace\spring-boot-microservices-series\zipkin\zipkin-service-1\target>cf push zipkin-service-1 -p zipkin-service-1-0.0.1-SNAPSHOT.jar
 
+need to try - https://www.javainuse.com/pcf/pcf-sql
+
 hit below service
 -----------------
 https://zipkin-service-1.cfapps.io/zipkin
