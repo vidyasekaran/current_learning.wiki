@@ -1,4 +1,4 @@
-Strong understanding of spring boot Micro Services architecture
+Strong understanding of spring boot Micro Services architecture. All detail fro this url alone with additional URLs at relevant places
 https://medium.com/clover-platform-blog/building-a-microservice-with-spring-boot-and-spring-cloud-1c8275d7d229
 
 Monolith
