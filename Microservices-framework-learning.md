@@ -1,3 +1,22 @@
+Strong understanding of spring boot Micro Services architecture
+https://medium.com/clover-platform-blog/building-a-microservice-with-spring-boot-and-spring-cloud-1c8275d7d229
+
+Monolith
+
+1. Traditionally services were designed as monoliths with all endpoints supported by a single service. A consequence of this approach is that unrelated features of the same product end up in the same server.
+2. An obvious problem with this architecture is that every minor change in a small part of the code requires deploying the entire code base again.
+3. To make changes and deploy them, developers have to coordinate with every team that works on the server code. This approach is obviously not scalable or agile enough for fast development cycles.
+
+Microservices 
+4. In a microservice-based architecture, rather than keeping all the modules together in the same monolithic service, you design separate smaller services for different modules. For example, you can have a small service take care of your billing requirements and another independent service for login. When one module requires information from another, it can just make an API call to the corresponding microservice.
+5. With this decoupling, developers can focus on their particular microservice and deploy it as and when required, rather than waiting for changes from a different module to be finished.
+6. If something goes wrong with a particular microservice, it only brings down that microservice; the rest of the independent microservices will be up and running.
+7. Another advantage is the ability to scale microservices separately.
+   https://dzone.com/articles/spring-boot-autoscaler
+8. One approach we tried was to use Spring Boot along with Spring Cloud. This article discusses the basics of creating a microservice using Spring Boot and Spring Cloud. Spring Boot helps you to create a Spring application with minimal effort, while Spring Cloud provides you with a set of tools that makes communication between different microservices easier.
+
+
+
 Learnt using Zipkin and sleuth
 x) https://howtodoinjava.com/spring-cloud/spring-cloud-zipkin-sleuth-tutorial/
 
