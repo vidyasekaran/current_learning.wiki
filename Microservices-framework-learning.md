@@ -20,6 +20,38 @@ One advantage of deploying a microservice is the ability to horizontally scale i
 Ribbon
 Once we have Eureka up and running, when your service wants to query another service, it should get a list of instances of the second service from Eureka server and call one of them.
 
+application.yml:
+ribbon:
+  https:
+    client:
+      enabled: true
+
+Also note that we create a RestTemplate bean with @LoadBalanced and @Bean annotations (autowired to the restTemplate protected object in line 1). This is essential to make RestTemplate use Ribbon for load balancing.
+
+
+@Autowired protected RestTemplate restTemplate;
+String serviceUrl = "http://DEMOB";
+public String callGetService(int id) {
+
+    log.info("Calling  get service with id : " + id);
+    String response = restTemplate
+               .exchange(serviceUrl+"/{id}"
+               , HttpMethod.GET
+               , null
+               , new ParameterizedTypeReference<String>() {
+           }, id).getBody();
+  
+    return response;
+}
+  
+@LoadBalanced
+@Bean
+public RestTemplate restTemplate(RestTemplateBuilder builder) {
+       return builder.build();
+}
+
+
+
 Check for example from above url
 
 8. One approach we tried was to use Spring Boot along with Spring Cloud. This article discusses the basics of creating a microservice using Spring Boot and Spring Cloud. Spring Boot helps you to create a Spring application with minimal effort, while Spring Cloud provides you with a set of tools that makes communication between different microservices easier.
