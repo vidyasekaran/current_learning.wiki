@@ -50,6 +50,42 @@ public RestTemplate restTemplate(RestTemplateBuilder builder) {
        return builder.build();
 }
 
+Hystrix
+After setting up your microservices, they obviously need to communicate with each other over the network. Even after your best efforts, API calls to a microservice could fail due to a variety of reasons.
+
+To use the Hystrix dashboard, add the following to application.yml:
+management:
+  endpoints:
+    web:
+      exposure:
+        include: hystrix.stream
+
+After this, add annotations @EnableHystrixDashboard and @EnableCircuitBreaker to the Application class.
+The following code shows how to write a Hystrix wrapper around restTemplate. Inside the callGetService function, if the restTemplate call fails, the control moves to the fallback method mentioned in the @HystrixCommand annotation. (This is the same code used above to illustrate the use of Ribbon.)
+
+@Autowired protected RestTemplate restTemplate;
+String serviceUrl = "http://DEMOB";
+
+@HystrixCommand(fallbackMethod = "callGetServiceFallBack")
+public String callGetService(int id) {
+    log.info("Calling  get service with id : " + id);
+    String response = restTemplate
+               .exchange(serviceUrl+"/{id}"
+               , HttpMethod.GET
+               , null
+               , new ParameterizedTypeReference<String>() {
+           }, id).getBody();
+    return response;
+}
+
+public String callGetServiceFallBack(int id) {
+    log.info("Calling fall get back service with id : " + id);
+    String response = "Fall back response get : " + id;
+    return response;
+}
+
+
+
 
 
 Check for example from above url
