@@ -13,6 +13,10 @@ Microservices
 6. If something goes wrong with a particular microservice, it only brings down that microservice; the rest of the independent microservices will be up and running.
 7. Another advantage is the ability to scale microservices separately.
    https://dzone.com/articles/spring-boot-autoscaler
+
+Eureka
+One advantage of deploying a microservice is the ability to horizontally scale individual services as and when required. When new instances of a service are spun up dynamically, the other services that use it need to know about the additional availability. Obviously hardcoding addresses of instances of services is not scalable. This is where a service discovery tool comes into play. Service discovery tools allow individual microservices to register themselves with a registry when they are deployed and running. When a client requires a particular service, it can obtain a list of instances of the service from the discovery tool and then query an instance of the service.
+
 8. One approach we tried was to use Spring Boot along with Spring Cloud. This article discusses the basics of creating a microservice using Spring Boot and Spring Cloud. Spring Boot helps you to create a Spring application with minimal effort, while Spring Cloud provides you with a set of tools that makes communication between different microservices easier.
 
 
