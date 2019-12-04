@@ -31,3 +31,8 @@ https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS_Certified_
 SAmple Questions
 https://d1.awsstatic.com/training-and-certification/docs/AWS_Certified_Solutions_Architect_Associate_Sample_Questions.pdf
 
+For IAM read below
+1. https://docs.aws.amazon.com/IAM/latest/UserGuide/intro-structure.html
+2. Latest I am faq
+3. Listen to I am best practices.
+4. Do I am practice test.
