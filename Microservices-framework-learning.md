@@ -182,3 +182,5 @@ https://youtu.be/2wr9njNdywk
 
 Travis Ci / CD github integration
 https://youtu.be/DloZ2muO7-g
+
+https://dzone.com/articles/applying-cicd-to-java-apps-using-spring-boot
