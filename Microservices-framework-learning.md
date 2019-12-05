@@ -173,3 +173,9 @@ https://cloud.gov/docs/apps/docker/
 
 You can also push an image from a private Docker registry by providing the host and authentication information, as in this example:
 CF_DOCKER_PASSWORD=YOUR-PASSWORD cf push APP-NAME --docker-image REPO/IMAGE:TAG --docker-username USER
+
+Logging and monitoring
+
+Integrate spring boot actuator with Prometheus and graphing solution called Graffana
+
+https://youtu.be/2wr9njNdywk
