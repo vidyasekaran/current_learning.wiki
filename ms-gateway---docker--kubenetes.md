@@ -40,7 +40,7 @@ The way that this Maven plugin works is that it internally creates the Dockerfil
 
 
 
+CI/CD with Jenkins and Docker
 
-
-
+https://medium.com/@khandelwal12nidhi/ci-cd-with-jenkins-and-ansible-e9163d4a6e82
 
