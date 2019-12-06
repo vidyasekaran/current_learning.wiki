@@ -671,3 +671,8 @@ https://zipkin-service-1.cfapps.io/zipkin
 
 Create Jar from Springboot project
 https://www.concretepage.com/questions/510
+
+
+Elegant Multi-Tenancy for Microservices — Part I: Why Bother?
+-------------
+https://medium.com/@Integral_io/elegant-multi-tenancy-for-microservices-part-i-why-bother-a88234f9d293
