@@ -13,6 +13,9 @@ I love software books that are both old and still-relevant. One of my favorite s
 
 Eric Evans describes how an explicit use of a bounded context can allow teams to graft new functionality in legacy systems using a bubble context. The example illustrates how related Bounded Contexts have similar yet distinct models and how you can map between them.
 
+Bubble context
+https://domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf
+
 Multiple canonical models
 https://martinfowler.com/bliki/MultipleCanonicalModels.html
 
