@@ -14,6 +14,7 @@ I love software books that are both old and still-relevant. One of my favorite s
 Eric Evans describes how an explicit use of a bounded context can allow teams to graft new functionality in legacy systems using a bubble context. The example illustrates how related Bounded Contexts have similar yet distinct models and how you can map between them.
 
 Techniques in domain driven models these are used to break monolith into microservices
+
 Bubble context
 
 Bubble context is a way to get started with ddd
@@ -23,7 +24,7 @@ Autonomous bubble context
 
 The Autonomous Bubble is distinguished by the ability to run its software, for a time, cut off from other systems. Information may start to get stale, requests to external service requests start to queue up unfulfilled, but the internal behavior of the software continues to work. Whereas the Bubble Context obtains its data from another context when it is needed, via the umbilical ACL, the Autonomous Bubble typically has some data store of its own. The data store could be in-memory — the storage medium is irrelevant — but the data is in the form native to the context. This is not just a cache of frequently or recently used data. In fact, an umbilical ACL could cache data as a performance enhancement. The point of the local data store is that the overall evolution of the model and design in this context is much more loosely coupled to other contexts. It should be possible to test such a subsystem without mocks of other subsystems.
 
-SYNCHRONIZING ANTICORRUPTION LAYER
+Autonomous bubble context  uses ASYNCHRONIZING ANTICORRUPTION LAYER to use synch 2 contexts.
 
 Multiple canonical models
 https://martinfowler.com/bliki/MultipleCanonicalModels.html
