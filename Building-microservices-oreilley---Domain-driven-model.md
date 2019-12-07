@@ -31,3 +31,21 @@ https://martinfowler.com/bliki/MultipleCanonicalModels.html
 
 Bounded context
 https://martinfowler.com/bliki/BoundedContext.html
+
+https://domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf
+
+STRATEGY 3: EXPOSING LEGACY ASSETS AS SERVICES
+
+
+1. Why it is so hard to use legacy assets.
+
+First, every new development effort that integrates with them gets dragged back into the old concepts and potentially tangled into the old implementation. This is the motivation for the bubble contexts of the previous sections.
+
+2. Open-host Service over ACL
+
+
+
+3. Synchronizing or Backing ACL
+4. Context Granularity
+5. The Future of Legacy
+
