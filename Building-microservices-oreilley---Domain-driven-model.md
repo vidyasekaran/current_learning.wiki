@@ -15,7 +15,7 @@ Eric Evans describes how an explicit use of a bounded context can allow teams to
 
 Techniques in domain driven models these are used to break monolith into microservices
 
-Bubble context
+Bubble context is a way to get started with ddd
 https://domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf
 
 Multiple canonical models
