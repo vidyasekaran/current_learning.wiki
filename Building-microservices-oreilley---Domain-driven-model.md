@@ -49,3 +49,5 @@ First, every new development effort that integrates with them gets dragged back 
 4. Context Granularity
 5. The Future of Legacy
 
+Start from 
+Chap 2 Evolutionary architect
