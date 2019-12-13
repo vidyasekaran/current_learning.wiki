@@ -229,3 +229,16 @@ Global Exception Handling With @ControllerAdvice
 https://dzone.com/articles/global-exception-handling-with-controlleradvice
 
 
+----
+The Eric Evans book, Domain-Driven Design (DDD), transformed how we develop software. Eric promoted the idea of looking at business requirements from a domain perspective rather than from one based on technology.
+
+The book considers microservices to be a derivation of the aggregate pattern. But many software development teams are taking the microservices design concept to the extreme, by attempting to convert all of their existing apps into microservices. This has led to anti-patterns like monolith hell, microliths, and others.
+
+Following are some of the anti-patterns that architecture and dev teams need to be careful about:
+
+monolithic hell
+microliths
+Jenga tower
+logo slide (also known as Frankenstein)
+square wheel
+Death Star
