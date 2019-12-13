@@ -244,5 +244,20 @@ square wheel
 Death Star
 
 
-API management
+API management 
+API management comes with its own concepts and terminology:
+
+Internal APIs,
+External APIs,
+Definition and publication API management solutions - provide an intuitive interface to define meaningful APIs, including the base path (URL), resources, and endpoints.
 https://www.nginx.com/blog/what-is-api-management/
+
+API gateway -
+
+Microgateway – Many solutions have a centralized, tightly coupled data plane (API gateway) and control plane (API management tool). All API calls have to pass through the control plane, which adds latency. The API gateway in this architectural approach is inefficient when handling traffic in distributed environments (for example intraservice traffic in a microservices environment or handling IoT traffic to support real‑time analysis). Hence, to manage traffic where API consumers and providers are in close proximity, vendors of legacy solutions have introduced an additional software component called a microgateway to process API calls.
+
+API analytics 
+
+API security(authentication, authorization, Role‑based access control (RBAC) , ratelimiting,
+springboot oauth
+https://spring.io/guides/tutorials/spring-boot-oauth2/
