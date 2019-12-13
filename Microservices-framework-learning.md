@@ -187,3 +187,7 @@ https://dzone.com/articles/applying-cicd-to-java-apps-using-spring-boot
 
 Ci CD SpringBoot app in cf using travis
 https://medium.com/@ghorpade.a.g/ci-cd-springboot-on-pcf-9b0942a02cd7
+
+Reference Architectures 2017 Microservice Architecture
+---------------------------------------------------
+https://access.redhat.com/documentation/en-us/reference_architectures/2017/pdf/microservice_architecture/Reference_Architectures-2017-Microservice_Architecture-en-US.pdf
