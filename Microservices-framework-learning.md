@@ -191,3 +191,6 @@ https://medium.com/@ghorpade.a.g/ci-cd-springboot-on-pcf-9b0942a02cd7
 Reference Architectures 2017 Microservice Architecture
 ---------------------------------------------------
 https://access.redhat.com/documentation/en-us/reference_architectures/2017/pdf/microservice_architecture/Reference_Architectures-2017-Microservice_Architecture-en-US.pdf
+
+Adoption of Cloud-Native Architecture, Part 1: Architecture Evolution and Maturity
+https://www.infoq.com/articles/cloud-native-architecture-adoption-part1/?itm_source=articles_about_microservices&itm_medium=link&itm_campaign=microservices
