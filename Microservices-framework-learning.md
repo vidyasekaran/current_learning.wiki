@@ -198,6 +198,11 @@ With the emergence of cloud platforms, especially the container orchestration te
 Adoption of Cloud-Native Architecture, Part 1: Architecture Evolution and Maturity (useful read)
 https://www.infoq.com/articles/cloud-native-architecture-adoption-part1/?itm_source=articles_about_microservices&itm_medium=link&itm_campaign=microservices
 
+MULTI-CLOUD APPLICATION DELIVERY
+https://www.nginx.com/solutions/cloud/
+
+https://www.nginx.com/solutions/microservices/
+
 ---------
 Zuul indepth
 https://cloud.spring.io/spring-cloud-netflix/multi/multi__router_and_filter_zuul.html
@@ -222,3 +227,5 @@ https://dzone.com/articles/correlation-id-for-logging-in-microservices
 
 Global Exception Handling With @ControllerAdvice
 https://dzone.com/articles/global-exception-handling-with-controlleradvice
+
+
