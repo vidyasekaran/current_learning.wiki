@@ -192,11 +192,29 @@ Reference Architectures 2017 Microservice Architecture
 ---------------------------------------------------
 https://access.redhat.com/documentation/en-us/reference_architectures/2017/pdf/microservice_architecture/Reference_Architectures-2017-Microservice_Architecture-en-US.pdf
 
-Adoption of Cloud-Native Architecture, Part 1: Architecture Evolution and Maturity
+Adoption of Cloud-Native Architecture, Part 1: Architecture Evolution and Maturity (useful read)
 https://www.infoq.com/articles/cloud-native-architecture-adoption-part1/?itm_source=articles_about_microservices&itm_medium=link&itm_campaign=microservices
 
 Zuul indepth
 https://cloud.spring.io/spring-cloud-netflix/multi/multi__router_and_filter_zuul.html
 
-How to Make Services Resilient in a Microservices Environment
+How to Make Services Resilient in a Microservices Environment (Retry,Circuit breaker, rate limiter,bulkhead,correlationid and log aggregator) - No springboot support for Ratelimiter and bulkhead we achieve using -The Resilience-4j library supports this feature.
 https://dzone.com/articles/libraries-for-microservices-development
+
+
+Almost everyone has a sports watch or a smartwatch. The user synchronizes an activity log after a training session. It could be an ordinary training session or a running session (w/ specific running data added).
+https://dzone.com/articles/microservices-observability
+
+Chaos Monkey randomly terminates virtual machine instances and containers that run inside of your production environment. Exposing engineers to failures more frequently incentivizes them to build resilient services.
+https://github.com/Netflix/chaosmonkey
+
+
+ The type of monitoring that provides details about the internal state of your application is called white-box monitoring, and the metrics extraction process is called instrumentation.
+https://blog.risingstack.com/the-future-of-microservices-monitoring-and-instrumentation/
+
+
+Correlation ID for Logging in Microservices
+https://dzone.com/articles/correlation-id-for-logging-in-microservices
+
+Global Exception Handling With @ControllerAdvice
+https://dzone.com/articles/global-exception-handling-with-controlleradvice
