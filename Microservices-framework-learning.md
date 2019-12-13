@@ -242,3 +242,7 @@ Jenga tower
 logo slide (also known as Frankenstein)
 square wheel
 Death Star
+
+
+API management
+https://www.nginx.com/blog/what-is-api-management/
