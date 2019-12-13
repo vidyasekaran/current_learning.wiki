@@ -676,3 +676,7 @@ https://www.concretepage.com/questions/510
 Elegant Multi-Tenancy for Microservices — Part I: Why Bother?
 -------------
 https://medium.com/@Integral_io/elegant-multi-tenancy-for-microservices-part-i-why-bother-a88234f9d293
+
+
+JPA / Hibernate Many to Many Mapping Example with Spring Boot
+https://www.callicoder.com/hibernate-spring-boot-jpa-many-to-many-mapping-example/
