@@ -197,3 +197,6 @@ https://www.infoq.com/articles/cloud-native-architecture-adoption-part1/?itm_sou
 
 Zuul indepth
 https://cloud.spring.io/spring-cloud-netflix/multi/multi__router_and_filter_zuul.html
+
+How to Make Services Resilient in a Microservices Environment
+https://dzone.com/articles/libraries-for-microservices-development
