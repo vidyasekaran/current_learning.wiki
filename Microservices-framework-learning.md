@@ -194,3 +194,6 @@ https://access.redhat.com/documentation/en-us/reference_architectures/2017/pdf/m
 
 Adoption of Cloud-Native Architecture, Part 1: Architecture Evolution and Maturity
 https://www.infoq.com/articles/cloud-native-architecture-adoption-part1/?itm_source=articles_about_microservices&itm_medium=link&itm_campaign=microservices
+
+Zuul indepth
+https://cloud.spring.io/spring-cloud-netflix/multi/multi__router_and_filter_zuul.html
