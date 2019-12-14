@@ -188,6 +188,28 @@ https://dzone.com/articles/applying-cicd-to-java-apps-using-spring-boot
 Ci CD SpringBoot app in cf using travis
 https://medium.com/@ghorpade.a.g/ci-cd-springboot-on-pcf-9b0942a02cd7
 
+
+Auditing in microservices
+https://stackoverflow.com/questions/38492639/auditing-microservices
+
+Logging 
+
+By generating and printing using Correlationid randomly generated value
+
+https://dzone.com/articles/correlation-id-for-logging-in-microservices
+https://dzone.com/articles/centralized-logging
+
+Using log back
+https://www.javaguides.net/2018/09/spring-boot-2-logging-slf4j-logback-and-log4j-example.html
+
+
+by passing userid,sessionid,requestid from URI and intercept web request using logging supported mdc mapped diagonostic context and print in log 
+
+https://dzone.com/articles/mdc-better-way-of-logging-1
+
+
+
+
 Reference Architectures 2017 Microservice Architecture
 ---------------------------------------------------
 https://access.redhat.com/documentation/en-us/reference_architectures/2017/pdf/microservice_architecture/Reference_Architectures-2017-Microservice_Architecture-en-US.pdf
