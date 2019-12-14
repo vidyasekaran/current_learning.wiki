@@ -286,3 +286,6 @@ API analytics
 API security(authentication, authorization, Role‑based access control (RBAC) , ratelimiting,
 springboot oauth
 https://spring.io/guides/tutorials/spring-boot-oauth2/
+
+Cloud native
+https://stackify.com/cloud-native/
