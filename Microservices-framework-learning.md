@@ -1,6 +1,9 @@
 Api design
 https://youtu.be/_YlYuNMTCc8
 
+Api design checklist
+https://tomyjaya.github.io/2018/02/01/api-design/
+
 
 Isitio and kubernetes
 https://www.katacoda.com/courses/istio/deploy-istio-on-kubernetes
