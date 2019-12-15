@@ -1,3 +1,7 @@
+Api design
+https://youtu.be/_YlYuNMTCc8
+
+
 Isitio and kubernetes
 https://www.katacoda.com/courses/istio/deploy-istio-on-kubernetes
 
