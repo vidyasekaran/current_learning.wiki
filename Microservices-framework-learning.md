@@ -317,3 +317,6 @@ https://martinfowler.com/bliki/CanaryRelease.html
 
 BlueGreen Deployment
 https://martinfowler.com/bliki/BlueGreenDeployment.html
+
+Service mesh data plane vs. control plane
+https://blog.envoyproxy.io/service-mesh-data-plane-vs-control-plane-2774e720f7fc
