@@ -301,3 +301,13 @@ Cloud native computing uses an open source software stack to be:
 Containerized. Each part (applications, processes, etc) is packaged in its own container. This facilitates reproducibility, transparency, and resource isolation.
 Dynamically orchestrated. Containers are actively scheduled and managed to optimize resource utilization.
 Microservices-oriented. Applications are segmented into microservices. This significantly increases the overall agility and maintainability of applications.”
+
+Hands-on With Istio Service Mesh: Implementing Canary Deployment
+https://dzone.com/articles/hands-on-with-istio-service-mesh-implementing-cana
+https://dzone.com/articles/istio-service-mesh-the-step-by-step-guide-part-2-t
+
+Canary release
+https://martinfowler.com/bliki/CanaryRelease.html
+
+BlueGreen Deployment
+https://martinfowler.com/bliki/BlueGreenDeployment.html
