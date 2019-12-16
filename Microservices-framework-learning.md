@@ -306,6 +306,12 @@ Hands-on With Istio Service Mesh: Implementing Canary Deployment
 https://dzone.com/articles/hands-on-with-istio-service-mesh-implementing-cana
 https://dzone.com/articles/istio-service-mesh-the-step-by-step-guide-part-2-t
 
+Bookinfo Application
+https://istio.io/docs/examples/bookinfo/
+
+install and setup isitio
+https://istio.io/docs/setup/getting-started/#platform
+
 Canary release
 https://martinfowler.com/bliki/CanaryRelease.html
 
