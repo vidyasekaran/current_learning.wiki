@@ -306,7 +306,7 @@ Hands-on With Istio Service Mesh: Implementing Canary Deployment
 https://dzone.com/articles/hands-on-with-istio-service-mesh-implementing-cana
 https://dzone.com/articles/istio-service-mesh-the-step-by-step-guide-part-2-t
 
-Bookinfo Application
+Bookinfo Application - this is a polygot  (microservices are written in different languages)
 https://istio.io/docs/examples/bookinfo/
 
 install and setup isitio
