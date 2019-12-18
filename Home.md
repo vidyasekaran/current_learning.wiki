@@ -680,3 +680,6 @@ https://medium.com/@Integral_io/elegant-multi-tenancy-for-microservices-part-i-w
 
 JPA / Hibernate Many to Many Mapping Example with Spring Boot
 https://www.callicoder.com/hibernate-spring-boot-jpa-many-to-many-mapping-example/
+
+SpringBoot mail 
+https://www.mkyong.com/spring-boot/spring-boot-how-to-send-email-via-smtp/
