@@ -1,3 +1,7 @@
+Mvn dependency
+https://stackoverflow.com/questions/4955635/how-to-add-local-jar-files-to-a-maven-project
+
+
 Currently doing 
 
 1. Creating MS and deploy in Docker
