@@ -4,6 +4,9 @@ https://stackoverflow.com/questions/4955635/how-to-add-local-jar-files-to-a-mave
 DNS name locking
 https://blog.codeship.com/using-the-add-host-flag-for-dns-mapping-within-docker-containers/
 
+Read docker volume in java
+https://stackoverflow.com/questions/44786533/read-local-file-system-with-java-from-docker-container
+
 
 Currently doing 
 
