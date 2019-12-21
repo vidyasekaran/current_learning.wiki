@@ -1,3 +1,7 @@
+
+File download
+https://www.javainuse.com/spring/boot-file-download
+
 Mvn dependency
 https://stackoverflow.com/questions/4955635/how-to-add-local-jar-files-to-a-maven-project
 
