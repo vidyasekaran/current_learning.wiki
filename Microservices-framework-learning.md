@@ -4,6 +4,9 @@ https://youtu.be/_YlYuNMTCc8
 Api design checklist
 https://tomyjaya.github.io/2018/02/01/api-design/
 
+Securing web services
+https://medium.com/omarelgabrys-blog/microservices-with-spring-boot-authentication-with-jwt-part-3-fafc9d7187e8
+
 
 Isitio and kubernetes
 https://www.katacoda.com/courses/istio/deploy-istio-on-kubernetes
