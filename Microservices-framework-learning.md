@@ -6,7 +6,8 @@ https://tomyjaya.github.io/2018/02/01/api-design/
 
 Securing web services
 https://medium.com/omarelgabrys-blog/microservices-with-spring-boot-authentication-with-jwt-part-3-fafc9d7187e8
-
+ Good one 
+https://nirajsonawane.github.io/2019/07/14/Securing-Spring-Boot-Microservices-Using-JWT-Token/
 
 Isitio and kubernetes
 https://www.katacoda.com/courses/istio/deploy-istio-on-kubernetes
