@@ -9,7 +9,25 @@ For this spring security this works fine for me.
 
 https://www.javainuse.com/spring/boot-jwt
 
+i had to add below in pom.xml to fix java.lang.NoClassDefFoundError: javax/xml/bind/JAXBException in Java 9
 
+https://stackoverflow.com/questions/43574426/how-to-resolve-java-lang-noclassdeffounderror-javax-xml-bind-jaxbexception-in-j
+
+<!-- API, java.xml.bind module -->
+<dependency>
+    <groupId>jakarta.xml.bind</groupId>
+    <artifactId>jakarta.xml.bind-api</artifactId>
+    <version>2.3.2</version>
+</dependency>
+
+<!-- Runtime, com.sun.xml.bind module -->
+<dependency>
+    <groupId>org.glassfish.jaxb</groupId>
+    <artifactId>jaxb-runtime</artifactId>
+    <version>2.3.2</version>
+</dependency>
+
+----------------------------------------------------
 
 Isitio and kubernetes
 https://www.katacoda.com/courses/istio/deploy-istio-on-kubernetes
