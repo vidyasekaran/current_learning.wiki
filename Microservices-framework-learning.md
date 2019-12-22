@@ -4,10 +4,12 @@ https://youtu.be/_YlYuNMTCc8
 Api design checklist
 https://tomyjaya.github.io/2018/02/01/api-design/
 
-Securing web services
-https://medium.com/omarelgabrys-blog/microservices-with-spring-boot-authentication-with-jwt-part-3-fafc9d7187e8
- Good one 
-https://nirajsonawane.github.io/2019/07/14/Securing-Spring-Boot-Microservices-Using-JWT-Token/
+Securing web services using JWTToken works fine.
+For this spring security this works fine for me.
+
+https://www.javainuse.com/spring/boot-jwt
+
+
 
 Isitio and kubernetes
 https://www.katacoda.com/courses/istio/deploy-istio-on-kubernetes
