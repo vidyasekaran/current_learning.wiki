@@ -15,6 +15,8 @@ https://www.javainuse.com/spring/boot-jwt
 works with jpa mysql 
 https://www.javainuse.com/spring/boot-jwt-mysql
 
+in local we have this working : D:\workspace\spring-boot-jwt-JPA
+
 
 i had to add below in pom.xml to fix java.lang.NoClassDefFoundError: javax/xml/bind/JAXBException in Java 9
 
