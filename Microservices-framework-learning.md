@@ -4,10 +4,17 @@ https://youtu.be/_YlYuNMTCc8
 Api design checklist
 https://tomyjaya.github.io/2018/02/01/api-design/
 
-Securing web services using JWTToken works fine.
-For this spring security this works fine for me.
+Securing web services using JWTToken works fine
+-----------------------------------------------
 
+For this spring security this works fine for me. 
+
+without jpa
 https://www.javainuse.com/spring/boot-jwt
+
+works with jpa mysql 
+https://www.javainuse.com/spring/boot-jwt-mysql
+
 
 i had to add below in pom.xml to fix java.lang.NoClassDefFoundError: javax/xml/bind/JAXBException in Java 9
 
