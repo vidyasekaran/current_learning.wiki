@@ -44,6 +44,9 @@ https://www.journaldev.com/spring/page/3
 
 ----------------------------------------------------
 
+Spring Security – Authentication and Role Based Authorization using JWT
+https://www.roytuts.com/spring-security-authentication-and-role-based-authorization-using-jwt/
+
 Isitio and kubernetes
 https://www.katacoda.com/courses/istio/deploy-istio-on-kubernetes
 
