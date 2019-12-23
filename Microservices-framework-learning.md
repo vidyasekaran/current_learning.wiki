@@ -36,6 +36,12 @@ https://stackoverflow.com/questions/43574426/how-to-resolve-java-lang-noclassdef
     <version>2.3.2</version>
 </dependency>
 
+Springsecurity with roles
+https://www.journaldev.com/8748/spring-security-role-based-access-authorization-example
+
+Complete reference for spring boot jpa batch etc
+https://www.journaldev.com/spring/page/3
+
 ----------------------------------------------------
 
 Isitio and kubernetes
