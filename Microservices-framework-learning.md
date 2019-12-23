@@ -15,6 +15,12 @@ https://www.javainuse.com/spring/boot-jwt
 works with jpa mysql 
 https://www.javainuse.com/spring/boot-jwt-mysql
 
+Combine this with h2 jpa dB
+https://o7planning.org/en/11893/integrating-spring-boot-jpa-and-h2-database
+
+And for roles 
+https://www.roytuts.com/spring-security-authentication-and-role-based-authorization-using-jwt/
+
 in local we have this working : D:\workspace\spring-boot-jwt-JPA
 
 
