@@ -1,5 +1,8 @@
 Preparing for aws solution architect associate is a first step to become fully qualified aws solution architect associate.
 
+Need to continue belo found in gmail
+This free course will show you how to pass the AWS Certified Solutions Architect exam and earn one of the most in-demand cloud certifications (10 hour watch): https://www.freecodecamp.org/news/pass-the-aws-certified-solutions-architect-exam-with-this-free-10-hour-course/
+
 https://aws.amazon.com/products/
 
 Prepare for Your AWS Certification Exam
