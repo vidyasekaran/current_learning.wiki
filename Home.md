@@ -1,6 +1,13 @@
 Spring data jpa
 https://spring.io/guides/gs/accessing-data-jpa/
 
+Jpa simple app YouTube
+https://youtu.be/CX-xBVIEIkw
+
+Jpa one to many and many to one good one
+https://youtu.be/75SyD9VjQgY
+
+
 File download
 https://www.javainuse.com/spring/boot-file-download
 
