@@ -6,6 +6,9 @@ https://youtu.be/CX-xBVIEIkw
 
 Jpa one to many and many to one good one
 https://youtu.be/75SyD9VjQgY
+First do manyto one and the one to many
+
+
 
 
 File download
