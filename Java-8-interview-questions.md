@@ -148,6 +148,9 @@ Software as a service is a method for delivering software applications over the 
 
 https://www.bmc.com/blogs/saas-vs-paas-vs-iaas-whats-the-difference-and-how-to-choose/
 
+Difference between on premise and private cloud
+https://www.liquidweb.com/kb/difference-private-cloud-premise/
+
 Common Examples of SaaS, PaaS, & IaaS
 
 Platform Type	Common Examples
