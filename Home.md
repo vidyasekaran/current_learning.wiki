@@ -233,7 +233,7 @@ Chapter 3 deployments
 Microservices Deployment Cookbook Book
 Need to read chap 4. Deploying Microservices on Kubernetes
 
-12 factor 28 mins
+12  factor 28 mins
 https://youtu.be/wjqBxJX35fU
 
 1. Backing service - no distinction between local sand remote service, should be able to attach and detract service at will.
