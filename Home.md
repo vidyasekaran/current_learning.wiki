@@ -1,16 +1,3 @@
-Spring data jpa
-https://spring.io/guides/gs/accessing-data-jpa/
-
-Jpa simple app YouTube
-https://youtu.be/CX-xBVIEIkw
-
-Jpa one to many and many to one good one
-https://youtu.be/75SyD9VjQgY
-First do manyto one and the one to many
-
-
-
-
 File download
 https://www.javainuse.com/spring/boot-file-download
 
@@ -22,7 +9,6 @@ https://blog.codeship.com/using-the-add-host-flag-for-dns-mapping-within-docker-
 
 Read docker volume in java
 https://stackoverflow.com/questions/44786533/read-local-file-system-with-java-from-docker-container
-
 
 Currently doing 
 
@@ -171,6 +157,9 @@ so exec like this : root@guru:/snap/bin# ./microk8s.enable dashboard dns
 
 Deploy springboot microservices in google cloud kubernetes engine : https://youtu.be/jSYxW_c3M_E (getting error while building docker image)
 
+Google cloud computing codelabs
+https://codelabs.developers.google.com/?cat=Maps+Platform
+
 Google Cloud Platform : https://console.cloud.google.com/kubernetes
 Spring boot app used was : https://github.com/TechPrimers/k8s-spring-boot-excd spring-boot-lazy-init-example/ample
 
@@ -271,45 +260,6 @@ For restful best practices
 https://www.packtpub.com/application­development/restful­java­pa
 tterns­and­best­practices
 
-Read Jpa
-
-https://vladmihalcea.com/the-best-way-to-map-a-onetomany-association-with-jpa-and-hibernate/
-
-Also glanced
-
-Pro JPA 2 in Java EE 8
-
-Ms arch pattern book deals with - describes the symptoms of monolithic hell, which occurs when a
-monolithic application outgrows its architecture, and advises on how to escape
-by adopting the microservice architecture. It also provides an overview of the
-microservice architecture pattern language which is the organizing theme for
-most of the book.
-
-=====================================
-
-Chapter 1: Spring Boot—Introduction
-1-1 Create a Spring Boot Application Using maven
-1-3 Create a Spring Boot Application Using Spring
-1-4 Summary
-Chapter 2: Spring Boot—Basics
-2-1 Configure a Bean
-2-2 Externalize Properties
-2-4 Configure Logging
-3-5 Internationalizing Your Application
-3-7 Selecting and Configuring the Embedded Server
-3-8 Configuring SSL for the Servlet Container
-
-Chapter 6: Spring Security - memory , jdbc
-
-7-5 Spring Data MongoDB
-
-Chapter 10: Spring Boot Actuator.
-
-Chapter 11: Packaging
-
-11-1 Create an Executable Archive
-11-2 Create a WAR for Deployment
-11-4 Using Docker
 
 Reading Google cloud platform
 Start from page 138
@@ -331,74 +281,6 @@ https://stackoverflow.com/questions/29490418/iterating-and-filtering-two-lists-u
 
 ———————————————-
 
-Java 9 features
-
-Private methods in interface
-
-https://howtodoinjava.com/java9/java9-private-interface-methods/
-
-Java 13 features
-
-https://dzone.com/articles/81-new-features-and-apis-in-jdk-13
-
-Java 8 lambda java techie
-
-Lambda help implement functional prog in java-reduce bulk code - process huge data - less errors.
-
-https://youtu.be/Tapz6_T5oHY
-
-consumer - accept but wont return = foreach in streams.
-Predicate - do if else kind = filter in streams.
-Supplier - always return something = orelse in streams.
-
-Streams example
-
-https://youtu.be/t1-YZ6bF-g0
-
-Google cloud computing codelabs
-https://codelabs.developers.google.com/?cat=Maps+Platform
-
-Java 13 features 
-https://dzone.com/articles/81-new-features-and-apis-in-jdk-13
-
-Comparing 2 array list using java
-https://www.geeksforgeeks.org/find-common-elements-in-two-arraylists-in-java/
-
-Using predicate to compare and collect list using java ( can use this for a 2 list comparison)
-
-https://dzone.com/articles/how-to-compare-list-objects-in-java-7-vs-java-8-1
-
-Iterate the platespecimen result from plate specimen and pass list of test names to predicate method and collect to list.
-
-1. Use below to iterate 2 arraylist 
-
-Java 8 Streams: Find Items From One List Based On Values From Another List
-https://www.baeldung.com/java-streams-find-list-items
-
-2. Write a predicate to remove - see 2nd arg (https://dzone.com/articles/how-to-compare-list-objects-in-java-7-vs-java-8-1) Refer https://howtodoinjava.com/java/collections/arraylist/arraylist-removeif/
-
-public static Predicate < Employee > isSalaryMoreThan(Integer salary) {
-        return p - > p.getSalary() > salary;
-    }
-
-public static List < Employee > filterAndGetEmployees(List < Employee > employees, Predicate < Employee > predicate) {
-        return employees.stream().filter(predicate)
-            .collect(Collectors. < Employee > toList());
-    }
-}
-—————-
-
-List<Employee> salaryMoreThan300 = EmployeePredicates.filterAndGetEmployees(employeeList,
-  EmployeePredicates.isSalaryMoreThan(300));
-  salaryMoreThan300.forEach(e -> System.out.println(e.getName()));
-
-————-
-Listen all videos in 
-
-Java 8 Streams - Tech Primers - 1 / 9
-https://www.youtube.com/watch?v=vHwToYEYvsU&list=PLTyWtrsGknYdqY_7lwcbJ1z4bvc5yEEZl
-Java Streams | Filter & ForEach Example | Tech Primers
-
 API gateway
 https://youtu.be/lmFB0YSHri8
 
@@ -406,38 +288,11 @@ API proxy vs api gateway
 https://youtu.be/U16Ra5tmiqs
 
 —————-
-https://www.mkyong.com/java8/java-8-streams-map-examples/
-——————
-https://howtodoinjava.com/java8/stream-map-vs-flatmap/
-——————-
-http://bytepadding.com/java/java-core/java-8-flatmap-to-find-a-pair-of-elements-from-two-list/
 
 ———————
 https://www.codementor.io/eh3rrera/using-java-8-method-reference-du10866vx
 
 ————————
-
-Java streams
-************
-
-https://winterbe.com/posts/2014/03/16/java-8-tutorial/
-
-1. Default Methods for Interfaces
-2. Lambda expressions And anonymous class example.
-3. Functional Interfaces - converter example.
-4. Method and Constructor References via the :: keyword.
-5. Lambda Scopes -Accessing local variables, Accessing fields and static variables.
-6. Built-in Functional Interfaces.
-7. Predicates# - Predicates are boolean-valued functions of one argument.
-8. Functions# - Functions accept one argument and produce a result. Default methods can be used to chain multiple functions together (compose, andThen).
-9. Suppliers# - Suppliers produce a result of a given generic type. Unlike Functions, Suppliers don't accept arguments.
-10. Consumers# - Consumers represents operations to be performed on a single input argument.
-11. Comparators# - Comparators are well known from older versions of Java. Java 8 adds various default methods to the interface.
-12. Optionals# -  Optionals are not functional interfaces, instead it's a nifty utility to prevent NullPointerException.
-13. Built-in Functional Interfaces like predicates,functions etc.
-
-
-https://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/
 
 Microservices architecture
 https://microservices.io/patterns/microservices.html
@@ -465,168 +320,6 @@ Docker
 How to break microservices from monolith app
 Microservices netflix components pics- hystrix,log collection using sleuth etc.
 Java 9 10 to 13 new features
-
-Java 9 features
-
-https://www.pluralsight.com/blog/software-development/java-9-new-features
-
-1. Modularization of code - not all public classes are accessible to all glasses in the class path.
-
-There are two fundamental problems: 
-
-1. It is hard to truly encapsulate code.
-2. there is no notion of explicit dependencies between different parts (JAR files) of a system. 
-
-There are two fundamental problems: It is hard to truly encapsulate code, and there is no notion of explicit dependencies between different parts (JAR files) of a system. 
-
-module blog {. // here blog module requires cms module
-  exports com.pluralsight.blog;
-
-  requires cms;
-}
-
-Note that both modules contain packages that are encapsulated because they're not exported (visualized with the orange shield). Nobody can accidentally use classes from those packages.  The Java platform itself has been modularized using its own module system as well. By encapsulating JDK internal classes, the platform is more secure and evolving it becomes much easier.
-
-2. Linking
-When you have modules with explicit dependencies, and a modularized JDK, new possibilities arise. Your application modules now state their dependencies on other application modules and on the modules it uses from the JDK. Why not use that information to create a minimal runtime environment, containing just those modules necessary to run your application? That's made possible with the new jlink tool in Java 9. Instead of shipping your app with a fully loaded JDK installation, you can create a minimal runtime image optimized for your application.
-
-3. JShell: the interactive Java REPL
-Many languages already feature an interactive Read-Eval-Print-Loop, and Java now joins this club. You can launch jshell from the console and directly start typing and executing Java code. The immediate feedback of jshell makes it a great tool to explore APIs and try out language features.
-
-4. Improved javadoc
-
-Javadoc now includes search right in the API documentation itself. As an added bonus, the Javadoc output is now HTML5 compliant. Also, you'll notice that every Javadoc page includes information on which JDK module the class or interface comes from.
-
-5. Collection factory methods
-Often you want to create a collection (e.g., a List or Set) in your code and directly populate it with some elements. That leads to repetitive code where you instantiate the collection, followed by several `add` calls. With Java 9, several so-called collection factory methods have been added:
-
-Set<Integer> ints = Set.of(1, 2, 3);
-List<String> strings = List.of("first", "second");
-Besides being shorter and nicer to read, these methods also relieve you from having to pick a specific collection implementation. In fact, the collection implementations returned from the factory methods are highly optimized for the number of elements you put in. That's possible because they're immutable: adding items to these collections after creation results in an `UnsupportedOperationException`.
-
-6. Stream API improvements
-
-The Streams API is arguably one of the best improvements to the Java standard library in a long time. It allows you to create declarative pipelines of transformations on collections. With Java 9, this only gets better. There are four new methods added to the Stream interface: dropWhile, takeWhile, ofNullable. The iterate method gets a new overload, allowing you to provide a Predicate on when to stop iterating:
-
-IntStream.iterate(1, i -> i < 100, i -> i + 1).forEach(System.out::println);
-The second argument is a lambda that returns true until the current element in the IntStream becomes 100. This simple example therefore prints the integers 1 until 99 on the console.
-
-Besides these additions on Stream itself, the integration between Optional and Stream has been improved. It's now possible to turn an Optional object into a (possibly empty) Stream with the new `stream` method on Optional:
-
-Stream<Integer> s = Optional.of(1).stream();
-Turning an Optional into a Stream is especially useful when composing complex Stream pipelines.
-
-
-7. Private interface methods
-Java 8 brought us default methods on interfaces. An interface can now also contain behavior instead of only method signatures. But what happens if you have several default methods on an interface with code that does almost the same thing? Normally, you'd refactor those methods to call a private method containing the shared functionality. But default methods can't be private. Creating another default method with the shared code is not a solution, because this helper method becomes part of the public API. With Java 9, you can add private helper methods to interfaces to solve this problem:
-
-public interface MyInterface {
-
-    void normalInterfaceMethod();
-
-    default void interfaceMethodWithDefault() {  init(); }
-
-    default void anotherDefaultMethod() { init(); }
-
-    // This method is not part of the public API exposed by MyInterface
-    private void init() { System.out.println("Initializing"); }
-}
-If you're evolving APIs with default methods, private interface methods can be helpful in structuring their implementation.
-
-8. HTTP/2
-A new way of performing HTTP calls arrives with Java 9. This much overdue replacement for the old `HttpURLConnection` API also supports WebSockets and HTTP/2 out of the box. 
-
-HttpClient client = HttpClient.newHttpClient();
-
-HttpRequest req =
-   HttpRequest.newBuilder(URI.create("http://www.google.com"))
-              .header("User-Agent","Java")
-              .GET()
-              .build();
-
-
-HttpResponse<String> resp = client.send(req, HttpResponse.BodyHandler.asString());
-Besides this simple request/response model, HttpClient provides new APIs to deal with HTTP/2 features such as streams and server push.
-
-9. Multi-release JARs
-The last feature we're highlighting is especially good news for library maintainers. When a new version of Java comes out, it takes years for all users of your library to switch to this new version. That means the library has to be backward compatible with the oldest version of Java you want to support (e.g., Java 6 or 7 in many cases). That effectively means you won't get to use the new features of Java 9 in your library for a long time. Fortunately, the multi-release JAR feature allows you to create alternate versions of classes that are only used  when running the library on a specific Java version:
-
-multirelease.jar
-├── META-INF
-│   └── versions
-│       └── 9
-│           └── multirelease
-│               └── Helper.class
-├── multirelease
-    ├── Helper.class
-    └── Main.class
-
-In this case, multirelease.jar can be used on Java 9, where instead of the top-level multirelease.Helper class, the one under `META-INF/versions/9` is used. This Java 9-specific version of the class can use Java 9 features and libraries. At the same time, using this JAR on earlier Java versions still works, since the older Java versions only see the top-level Helper class.
-
-How To Use Multi-release JARs To Target Multiple Java Versions
-
-https://blog.codefx.org/tools/multi-release-jars-multiple-java-versions/
-
-
-**# **Java 10 features****
-
-https://howtodoinjava.com/java10/java10-features/
-
-1. JEP 286: Local Variable Type Inference
-Java has now var style declarations. It allows you to declare a local variable without specifying its type. The type of variable will be inferred from type of actual object created. It claims to be the only real feature for developers in JDK 10. e.g.
-
-var str = "Hello world";
- 
-//or
- 
-String str = "Hello world";
-In above example, both statements are equivalent. In first statement, type of str is determined by type of assignment which of String type.
-
-this is one of the most eye-catching features of Java 10 which reduces the amount of boilerplate code needed to declare local variables in Java.
-
-It's not so obvious from simple example but considers where a method returns a complex list type which requires a  lot of angle brackets and generics to declare the type, this really saves time in those case:
-
-var list = List.of(1, 2.0, "3")
-
-Here list will be inferred as List<? extends Serializable & Comparable<..>> which is an intersection type. You can also learn more about Java 10 features on The Complete Java MasterClass course on Udemy, which is the most comprehensive resource and also updated for Java 10.
-
-2. Garbage-Collector Interface (JEP 304)
-This is one more interesting and useful Java 10 feature which increases the code isolation of different garbage collectors and introduces a clean interface for garbage collectors.
-
-This means it easier to exclude a GC from a JDK build and it also easier to add a new GC without it affecting the codebase.  You can further see Java Memory Management learn more about G1 Garbage Collection and the difference between G1 and Concurrent Mark Sweep Garbage collector.
-
-3. Heap Allocation on Alternative Memory Devices (JEP 316)
-This sounds a really cool feature that enables the HotSpot VM to allocate the Java object heap on an alternative memory device, specified by the user.
-
-4.For many years, the full code base of the JDK has been broken into numerous Mercurial repositories. In JDK 9 there are eight repos: root, corba, hotspot, jaxp, jaxws, jdk, langtools, and nashorn.
-
-While this model of multiple repos offers some advantages, it also has many downsides and does a poor job of supporting various desirable source-code management operations. In particular, it is not possible to perform an atomic commit across repositories of inter-dependent changesets. For example, if the code for a single bug fix or RFE spans both the jdk and hotspot repos today, the change to both repositories cannot be done atomically in the forest hosting those two distinct repos. Changes spanning multiple repos are a common occurrence; over 1,100 bug ids have been reused across repositories in the JDK forest. The 1,100+ repo-crossing bugs is only a lower bound on the number of logically repo-crossing bugs, since some engineers use separate bug ids to push to different repos.
-
-5.Application Class-Data Sharing (JEP 310)
-
-JVM while starting performs some preliminary steps, one of which is loading classes in memory. If there are several jars having multiple classes, then the lag in the first request is clearly visible. This becomes an issue with serverless architecture, where the boot time is critical. In order to bring down application startup time, Application class-data sharing can be used. The idea is to reduce footprint by sharing common class metadata across different Java processes. This can be achieved by the following 3 steps:
-
-Determining the classes to archive: Use the java launcher to create a list of files to archive, this can be achieved by the following parameters:
-
-
-$java -Xshare:off -XX:+UseAppCDS -XX:DumpLoadedClassList=hello.lst -cp hello.jar HelloWorld
-
-6. Garbage-Collector Interface (JEP 304)
-
-This JEP is futuristic change. It improves the code isolation of different garbage collectors by introducing a common Garbage Collector Interface.
-
-This change provides better modularity to the Internal GC Code. It will help in the future for adding new GC without changing existing codebase, also help in removing or housekeeping of the previous GC.
-
-7. Api changes
-
-List, Map & Set Interfaces are added with a static copyOf(Collection) method. 
-
-Collectors class gets various methods for collecting unmodifiable collections (Set, List, Map)
-
-String str = "";
-Optional<String> name = Optional.ofNullable(str);
-// New API added - is preferred option then get() method
-name.orElseThrow(); // same as name.get()  
 
 Kubernetes
 
@@ -702,10 +395,6 @@ https://www.concretepage.com/questions/510
 Elegant Multi-Tenancy for Microservices — Part I: Why Bother?
 -------------
 https://medium.com/@Integral_io/elegant-multi-tenancy-for-microservices-part-i-why-bother-a88234f9d293
-
-
-JPA / Hibernate Many to Many Mapping Example with Spring Boot
-https://www.callicoder.com/hibernate-spring-boot-jpa-many-to-many-mapping-example/
 
 SpringBoot mail 
 https://www.mkyong.com/spring-boot/spring-boot-how-to-send-email-via-smtp/
