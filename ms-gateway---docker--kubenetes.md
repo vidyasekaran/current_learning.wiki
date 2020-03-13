@@ -44,3 +44,6 @@ CI/CD with Jenkins and Docker
 
 https://medium.com/@khandelwal12nidhi/ci-cd-with-jenkins-and-ansible-e9163d4a6e82
 
+Difference between ecs, fargate, efs etc
+https://www.dragonspears.com/blog/aws-container-orchestration-101-ecs-vs-fargate-vs-eks
+
