@@ -1,3 +1,11 @@
+Fri 29 may
+
+https://medium.com/better-programming/deploy-a-spring-boot-app-on-aws-ecs-with-github-actions-669928f62043
+
+
+
+
+
 The Java Developer’s Guide to SSL Certificates
 https://medium.com/@codebyamir/the-java-developers-guide-to-ssl-certificates-b78142b3a0fc
 
