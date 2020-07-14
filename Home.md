@@ -1,3 +1,8 @@
+Spring Integration reading - Spring integration in action
+
+http://1.droppdf.com/files/1flkE/spring-integration-in-action.pdf
+
+
 Fri 29 may
 
 https://medium.com/better-programming/deploy-a-spring-boot-app-on-aws-ecs-with-github-actions-669928f62043
