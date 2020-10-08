@@ -1,3 +1,11 @@
+I was able to setup this gradle projects in laptop and deployed in docker compose
+https://www.codeprimers.com/multiple-spring-boot-container-using-docker-compose/
+Inlaptop D:/springboot-docker-cicd\springboot-docker-compose-master
+
+
+-----------------------------------------
+
+
 
 Need to try this.
 https://github.com/spring-petclinic/spring-petclinic-microservices
