@@ -12,3 +12,8 @@
 12. graddle fundementals , jimmy h
 13. aws ecs  deep dive - soumyadeep dey.
 14. aws fargate and ecs masterclass - stack simplify - kalyan reddy
+
+
+OWN
+1. AWS Fargate with Java, Spring Boot and Docker Microservices - 28 mins
+2. 
