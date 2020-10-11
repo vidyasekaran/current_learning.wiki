@@ -1,6 +1,8 @@
 AWS CloudFormation
 
-Section 3 : Stack Features completed
+till section 10: completed, need to start from SEction 11: metadata cfn-init etc..
+
+learn cloudformation designer from youtube..
 
 resources in 
 https://github.com/vidyasekaran/aws-cloudformation-simplified
