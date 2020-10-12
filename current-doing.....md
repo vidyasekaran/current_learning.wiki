@@ -1,6 +1,6 @@
 AWS CloudFormation
 
-till section 10: completed, need to start from SEction 11: metadata cfn-init etc..
+till section 13: completed, need to start from 124  as 119 is creating code deploy in console
 
 learn cloudformation designer from youtube..
 
