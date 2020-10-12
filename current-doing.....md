@@ -9,6 +9,11 @@ https://github.com/vidyasekaran/aws-cloudformation-simplified
 D:\Udemy_Cloudformation_Kalyan\aws-cloudformation-simplified\03-StackConceps
 
 
+To deploy docker image to ecs
+
+https://dzone.com/articles/aws-ecs-with-codepipeline
+
+
 
 docker commands to docker compse spring boot
 
