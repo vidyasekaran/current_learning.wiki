@@ -1,3 +1,17 @@
+This completed so far to some extent
+
+1.Sound Knowledge and Usage of AWS and its AWS API to use Amazon S3, SQS, SNS and DynamoDB.
+2.Proficient in creating and managing AWS Infrastructure using cloudformation yaml templates.
+3.Good Experience in using AWS CodePipeline to setup CICD Pipeline in ECS Fargate or ECS EC2 clusters.
+4.Good Experience in using docker, Kubernetes, Jenkins and git for microservices development. 
+5. Create multiple projects and deploy in docker compose.
+6. CICD using Jenkins 
+7. Learn from udemy kalyan AWS EKS
+8. join  github, java (brush up java versions and features) spring framework course and complete in udemy.
+
+
+
+
 AWS CloudFormation
 
 till section 13: completed, need to start from 124  as 119 is creating code deploy in console
@@ -10,7 +24,6 @@ D:\Udemy_Cloudformation_Kalyan\aws-cloudformation-simplified\03-StackConceps
 
 
 To deploy docker image to ecs
-
 https://dzone.com/articles/aws-ecs-with-codepipeline
 
 
