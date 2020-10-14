@@ -67,3 +67,66 @@ To create a new git repository and push file to git
 7. $ git push origin master
 8. now check all files are availble from browser https://github.com/vidyasekaran/currency-conversion-service
 
+Create a fresh project locally and 
+----------------------------------
+cd C:\Users\shant\projects
+
+1. C:\Users\shant\projects> git init fresh-project  (creates fresh project)
+
+2. cd /c/Users/shant/projects/fresh-project
+
+3. ls -a
+$ ls -a
+./  ../  .git/
+
+4. cd .git   you can see all folder and files that makes git repository
+$ dir
+config  description  HEAD  hooks  info  objects  refs
+
+5. $ git status  
+On branch master   (default branch git provides us)
+No commits yet
+nothing to commit (create/copy files and use "git add" to track)
+
+6. create a file hipster.txt 
+
+7. $git status   (shows untracked files to track it add it to local git first )
+$ git status
+On branch master
+
+No commits yet
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        hipster.txt
+nothing added to commit but untracked files present (use "git add" to track)
+
+8. shant@DESKTOP-GC9DKFC MINGW64 ~/projects/fresh-project (master)
+$ git add hipster.txt
+
+9. now check git status
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/fresh-project (master)
+$ git status    (files are now in git staging area)
+On branch master
+No commits yet
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+   new file:   hipster.txt
+
+
+For a project and then make changes 
+-----------------------------------
+
+for this project - https://github.com/vidyasekaran/starter-web.git
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects
+$ git clone https://github.com/vidyasekaran/starter-web.git
+
+cd starter-web
+git add hipster
+git status
+git commit -m "hipster.txt added"
+git pull origin master   (best practice to be in synch)
+$ git push origin master
+
+
+
