@@ -9,6 +9,12 @@ This completed so far to some extent
 7. Learn from udemy kalyan AWS EKS
 8. join  github, java (brush up java versions and features) spring framework course and complete in udemy.
 
+Git Complete: The definitive, step-by-step guide to Git
+Your progress
+
+local repository maintained : C:\Users\shant\projects
+git repo : https://github.com/vidyasekaran/github-demo-udemy-jason
+
 
 
 
