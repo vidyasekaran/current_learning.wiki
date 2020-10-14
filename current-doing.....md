@@ -15,7 +15,10 @@ Your progress
 local repository maintained : C:\Users\shant\projects
 git repo : https://github.com/vidyasekaran/github-demo-udemy-jason
 
+Good docker I learnt from
 
+
+https://cognizant.udemy.com/course/docker-and-kubernetes-the-complete-guide/learn/lecture/11437124?start=0#content
 
 
 AWS CloudFormation
