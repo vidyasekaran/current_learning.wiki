@@ -53,3 +53,17 @@ $ git push origin master - origin refers to github copy of our repository and ma
 
 Now our files will be pushed from working directory to remote by issuing  git push origin master command
 Working Directory -> Staging Area -> Repository git folder -> Remote
+
+
+To create a new git repository and push file to git 
+---------------------------------------------------
+
+1. login git and create a repository (vidyasekaran/currency-conversion-service
+2. in local clone from parent directory example : C:\Users\shant\projects > git clone https://github.com/vidyasekaran/currency-conversion-service.git
+3. above git clone would have created a directory :  C:\Users\shant\projects\currency-conversion-service
+4. now copy all src and all contents  into C:\Users\shant\projects\currency-conversion-service
+5. now do git add >  C:\Users\shant\projects\currency-conversion-service> git add .
+6. do  git commit -m "test"
+7. $ git push origin master
+8. now check all files are availble from browser https://github.com/vidyasekaran/currency-conversion-service
+
