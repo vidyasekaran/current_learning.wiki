@@ -180,6 +180,120 @@ Renamed: level3-file.txt -> level3.txt
 git commit -m “renamed”
 
 
+Creating a new branch
+
+git branch mynewbranch
+git branch -a ( list both local and remote branches)
+
+Git shows * on master branch, now I want to switch to mynewbranch
+
+git checkout mynewbranch
+git branch -a ( shows * on mynewbranch now)
+
+git log —oneline —decorate
+
+qwewet (HEAD, origin/master, origin/HEAD, mynewbranch, master)
+
+HEAD always point to last commit, 
+
+
+Rename branch
+
+git checkout master
+Git branch -m mynewbranch newbranch
+git branch -a ( shows all local and remote branches)
+
+git branch -d newbranch ( to delete a branch)
+
+
+Branching and merging 
+
+git branch ( show local branch)
+git branch -a ( show both local and remote branches)
+
+
+Create a branch and switch it to new branch
+git checkout -b title-change
+
+
+Create a file simple.html and add it to title-change
+
+git commit -am “changing title of HTML” ( add to staging and commit in 1 go)
+
+git log —-oneline ( to see last commit)
+
+Now to merge changes in title-change to master do
+
+git checkout master
+
+
+Check difference between 2 branches
+
+git diff master title-change ( this difference between 2 branches)
+
+
+To see differences visually
+
+git difftool master title-change ( brings p4 merge and you can see differences visually)
+
+
+Merge from source branch to destination branch
+
+git checkout master
+
+git merge title-change ( this merges source “title-change” to master)
+Fast forward means there has been no changes made to master Before we merged to master in master
+
+git log —oneline —graph —decorate 
+
+
+Shows commit number and both master and title-branch point to same commit
+
+asdfgf ( HEAD,title-change,master) commit message
+
+git branch -d title-change
+
+
+Git branch shows only master 
+
+ git log —oneline —graph —decorate 
+
+
+Create A branch add-copyright add some files and then merge to master
+
+
+
+Git checkout -b copy-right
+
+Git branch now will have 2 branches
+
+Master and copy-right
+ 
+Create a file simple.html and merge copyright to master eliminating fast forward
+Git commit -am “adding file”
+
+Git log —oneline —graph —decorate 
+
+Integrate changes to master 
+Git checkout master
+Git merge add-copyright —no—ff option to allow all changes to be merged to master without fast forward message. Seems fast forward won’t merge all changes.
+
+git log —oneline —graph —decorate 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
