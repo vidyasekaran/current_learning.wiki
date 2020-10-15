@@ -139,3 +139,48 @@ Adding and committing a tracked file ( you can do this for a tracked file only)
 git commit -am “test commit” 
 
 
+If u have staged multiple files using git add and then do git commit -m “add files” than all tracked files will be committed to local git repo. Git add is used to stage modified file to git so that git status would show.
+
+Recursively staging several files
+—————————————————————————————————-
+
+Go to parent directory and execute
+
+> git add .
+> git status
+> git commit -m “add files”
+
+
+Back out changes in git
+—————————————————————————————————-
+ 
+git add hipster.txt 
+
+git status Shows upstaged file
+
+If u want revert from staging to working directory stage Ie unstage
+
+git reset HEAD level1-file.txt 
+
+git status wud show this file is in staged.
+
+If u want to revert back changes same file as in git 
+
+git checkout —- level1-file.txt
+
+
+Renaming file that is already committed always rename it before making any changes
+
+git mv level3-file.txt level3.txt
+
+Git status would show
+
+Renamed: level3-file.txt -> level3.txt
+
+git commit -m “renamed”
+
+
+
+
+
+
