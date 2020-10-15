@@ -130,10 +130,12 @@ $ git push origin master
 
 
 Listing Files tracked By git Meaning without git add file git-lsfiles won’t list anything.
+
 git-lsfiles
 
 
 Adding and committing a tracked file ( you can do this for a tracked file only)
+
 git commit -am “test commit” 
 
 
