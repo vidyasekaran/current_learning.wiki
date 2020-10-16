@@ -332,10 +332,97 @@ To bring up default editor
 $ git config --global -e
 
 
+Rebase 
+-------
+
+you have master branch and feature branch and assume commits has happened in both. now if u rebase from feature to master your commits are made on top
+of master (git history etc is effected ) - merge the history seems intact.
+
+Now rebase
+
+1.Check out new branch myfeature from master, my featuer will have all data master has...
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git checkout -b myfeature
+Switched to a new branch 'myfeature'
 
 
+2. Create a humans.txt and commit to myfeature
 
 
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (myfeature)
+$ notepad humans.txt
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (myfeature)
+$ git commit -am "thanks to all my students"
+[myfeature d9df6b6] thanks to all my students
+ 1 file changed, 1 insertion(+)
+
+
+3. checkout to master
+
+$ git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+
+4. make change to a index.html in master and commit 
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ notepad index.html
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git commit -am "adding one lineer to index.html"
+[master 68a42e0] adding one lineer to i
+
+5. checkout to myfeature and apply rebase
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git checkout myfeature
+Switched to branch 'myfeature'
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (myfeature)
+$ git rebase master
+Successfully rebased and updated refs/heads/myfeature.
+
+
+6. Verify myfeature branch changes are applied to master 
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (myfeature)
+$ git log --oneline --graph -all --decorate
+error: switch `l' expects a numerical value
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (myfeature)
+$ git log --oneline --graph --all --decorate
+* b5ebf77 (HEAD -> myfeature) thanks to all my students
+* 68a42e0 (master) adding one lineer to index.html
+* e83c41f (origin/master, origin/HEAD, add-copyright) changing title
+* 4d12e7b hipster.txt added
+* 5c05047 Copying files from initializr project zip file and then creating simple.html as basis for super simple pages
+
+
+7. now push myfeature to git
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (myfeature)
+$ git pull origin master
+From https://github.com/vidyasekaran/starter-web
+ * branch            master     -> FETCH_HEAD
+Already up to date.
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (myfeature)
+$ git push --set-upstream origin myfeature
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (6/6), 662 bytes | 662.00 KiB/s, done.
+Total 6 (delta 4), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (4/4), completed with 3 local objects.
+remote:
+remote: Create a pull request for 'myfeature' on GitHub by visiting:
+remote:      https://github.com/vidyasekaran/starter-web/pull/new/myfeature
+remote:
+To https://github.com/vidyasekaran/starter-web.git
+ * [new branch]      myfeature -> myfeature
+Branch 'myfeature' set up to track remote branch 'myfeature' from 'origin'.
 
 
 
