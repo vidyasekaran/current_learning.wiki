@@ -327,9 +327,9 @@ Git merge add-copyright —no—ff option to allow all changes to be merged to m
 
 git log —oneline —graph —decorate 
 
-
-
-
+To bring up default editor
+--------------------------
+$ git config --global -e
 
 
 
