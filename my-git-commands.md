@@ -1,3 +1,50 @@
+Install p4merge diff and merge tool that we can use for git
+
+Install p4merge from below url
+https://www.perforce.com/downloads/visual-merge-tool
+
+Add it in system path and configure p4merge and difftool for git from gitbash
+-----------------------------------------------------------------------------
+
+shant@DESKTOP-GC9DKFC MINGW64 /c
+$ p4merge
+
+shant@DESKTOP-GC9DKFC MINGW64 /c
+$ git config --global merge.tool p4merge
+
+shant@DESKTOP-GC9DKFC MINGW64 /c
+$ git config --global mergetool.p4merge "C:/Program Files/Perforce/p4merge.exe"
+
+shant@DESKTOP-GC9DKFC MINGW64 /c
+$ git config --global mergetool.prompt false
+
+
+Configure difftool
+------------------
+
+shant@DESKTOP-GC9DKFC MINGW64 /c
+$ git config --global diff.tool p4merge
+
+shant@DESKTOP-GC9DKFC MINGW64 /c
+$ git config -global difftool.p4merge "C:/Program Files/Perforce/p4merge.exe"
+error: did you mean `--global` (with two dashes)?
+
+shant@DESKTOP-GC9DKFC MINGW64 /c
+$ git config --global difftool.p4merge "C:/Program Files/Perforce/p4merge.exe"
+
+shant@DESKTOP-GC9DKFC MINGW64 /c
+$ git config --global --list
+user.email=vidguru1008@gmail.com
+user.name=Vidyasekaran
+merge.tool=p4merge
+mergetool.p4merge=C:/Program Files/Perforce/p4merge.exe
+mergetool.prompt=false
+diff.tool=p4merge
+difftool.p4merge=C:/Program Files/Perforce/p4merge.exe
+
+--------------------
+
+
 **1.git version**
 git version 2.28.0.windows.1
 
