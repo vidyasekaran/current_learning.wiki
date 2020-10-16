@@ -511,5 +511,189 @@ $ git log --oneline --all --graph --decorate
 * e29cbd3 one additional line added
 
 
+Git Stash
+---------
+https://git-scm.com/docs/git-stash#:~:text=DESCRIPTION,to%20match%20the%20HEAD%20commit.
 
+Use git stash when you want to record the current state of the working directory and the index, but want to go back to a clean working directory. The command saves your local modifications away and reverts the working directory to match the HEAD commit.
+
+The modifications stashed away by this command can be listed with git stash list, inspected with git stash show, and restored (potentially on top of a different commit) with git stash apply.
+
+
+You are making a change and you want to store it and start doing something in master fresh or something urgent..
+----------------------------------------------------------------------------------------------------------------
+1. Modifying  simple.html  in master
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ notepad simple.html
+
+2. Execute  git stash
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash
+Saved working directory and index state WIP on master: 15cbf4e Merge branch 'title-change' into master
+
+3. List  git stash to find our last changes are present in stash@{0}
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash list
+stash@{0}: WIP on master: 15cbf4e Merge branch 'title-change' into master
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$
+
+4. Now i worked urgently on robots.txt
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ notepad robots.txt
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git status
+On branch master
+Your branch is ahead of 'origin/master' by 3 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   robots.txt
+
+
+5. now go back to where u left before 
+
+> git stash apply 
+
+
+working with multiple stashes
+-----------------------------
+
+change something in master and stash
+
+1. Modifying 404.html and hipster.txt  in master
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ notepad 404.html
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ notepad hipster.txt
+
+2. Apply both with comments "Modifying 404.html" and "modifying hipster.txt"
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash save "Modifying 404.html"
+Saved working directory and index state On master: Modifying 404.html
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash save "modifying hipster.txt"
+Saved working directory and index state On master: modifying hipster.txt
+
+3. Listing all stashes 
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash list
+stash@{0}: On master: modifying hipster.txt   -- This is the latest 
+stash@{1}: On master: Modifying 404.html      -- Penultimate change
+
+4. Verify whats been changed - git stash show stash@{0}
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash show stash@{0}
+ hipster.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash show stash@{1}
+ 404.html    | 2 +-
+ hipster.txt | 2 ++
+ 2 files changed, 3 insertions(+), 1 deletion(-)
+
+5. Reapply one of the stash
+
+$git stash apply stash@{1}
+
+
+Saving the stashes with proper message so its clear
+----------------------------------------------------
+
+1. making and saving changes to "404.html" and humans.txt
+
+$ git stash save "404.html changes"
+Saved working directory and index state On master: 404.html changes
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ notepad humans.txt
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash save "humans.txt change"
+Saved working directory and index state On master: humans.txt change
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash list
+stash@{0}: On master: humans.txt change
+stash@{1}: On master: 404.html changes
+
+2. show whats changed...
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash show stash@{1}
+ 404.html    | 2 +-
+ hipster.txt | 2 ++
+ 2 files changed, 3 insertions(+), 1 deletion(-)
+
+3. Apply the changes in stash@{1}
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash apply stash@{1}
+On branch master
+Your branch is ahead of 'origin/master' by 3 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   404.html
+        modified:   hipster.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .txt
+        need it to keep history
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git status
+On branch master
+Your branch is ahead of 'origin/master' by 3 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   404.html
+        modified:   hipster.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .txt
+        need it to keep history
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ notepad 404.html
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$
+
+
+clear all stashes 
+------------------
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash clear
+
+List all stashes
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git stash list
 
