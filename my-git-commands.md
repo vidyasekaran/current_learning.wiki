@@ -425,9 +425,90 @@ To https://github.com/vidyasekaran/starter-web.git
 Branch 'myfeature' set up to track remote branch 'myfeature' from 'origin'.
 
 
+Cutting a branch from master and reviewing changes using  difftool and then merge (Fast forward)
+---------------------------------------------------------------------------------
+
+1.  create a new branch 'title-change' and modify simple.html and commiting it.
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git checkout -b title-change
+Switched to a new branch 'title-change'
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (title-change)
+$ notepad simple.html
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (title-change)
+$ git commit -am "one additional line added"
+[title-change e29cbd3] one additional line added
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+2.  checkout to master modify simple.html and commiting it.
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (title-change)
+$ git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ notepad simple.html
+
+3. use p4merge difftool to check diffence between 2 branches master and title-change
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git difftool master title-change
+
+4. Now merge it by checkout to master and git merge title-change
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git merge title-change
+Updating b5ebf77..e29cbd3
+Fast-forward
+ simple.html | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+Fast forward means the feature branch commits are put directly in master as if we didnot create any branch (title-change), to keep 
+It wont show the history of branched etc in git log...
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git log --oneline --all --decorate --graph
+* e29cbd3 (HEAD -> master, title-change) one additional line added
+* b5ebf77 (origin/myfeature, origin
 
 
+Cutting a branch from master and reviewing changes using  difftool and then merge (Fast forward)
+---------------------------------------------------------------------------------
 
+I have now modified simple.html  in  "title_change" and commited
+
+git commit -am "new change"   (am - adds to staging and commit in one line)
+
+git difftool master title_change (see the difference and we see changes  in  simple.html in "title_change" alone)
+
+check log 
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (title-change)
+$ git log --oneline --all --graph --decorate
+* 506e3bb (HEAD -> title-change) simple.html changed
+* e29cbd3 (master) one additional line added
+
+Now commit the file without fastforward  i.e  to keep the history intact   --no-ff
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git merge title-change --no-ff
+Merge made by the 'recursive' strategy.
+ simple.html | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+Check the log to confirm git keeps the branching of title-change and commit made from title-change...Refer  above example i.e fast-forward where u dont
+find this change came from title-change.
+
+shant@DESKTOP-GC9DKFC MINGW64 ~/projects/starter-web (master)
+$ git log --oneline --all --graph --decorate
+*   15cbf4e (HEAD -> master) Merge branch 'title-change' into master
+|\
+| * 506e3bb (title-change) simple.html changed
+|/
+* e29cbd3 one additional line added
 
 
 
