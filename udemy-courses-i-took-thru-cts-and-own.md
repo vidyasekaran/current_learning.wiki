@@ -1,5 +1,8 @@
 1. Docker and kubernetes complete guide - stephen grinder
+
 2. aws cloudformation simplified - stack simplify/ kalyan reddy
+https://github.com/vidyasekaran/aws-cloudformation-simplified
+
 3. accelarated spring boot with mongodb - romanian coder, passonate
 4. complete angular 10 - ultimate guide - harsha vardhan
 5. aws kubernetes masterclass - devops -  kalyan reddy 
@@ -12,7 +15,14 @@
 12. graddle fundementals , jimmy h
 13. aws ecs  deep dive - soumyadeep dey.
 14. aws fargate and ecs masterclass - stack simplify - kalyan reddy
+https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass
+
+
 15. 100% Hands-on labs on how to create DevOps CI/CD pipelines using Git, Jenkins, Ansible, Docker and Kubernetes on AWS - AR Shankar
+Resources 
+https://github.com/vidyasekaran/hello-world
+https://github.com/vidyasekaran/Simple-DevOps-Project
+
 16. Docker Crash Course for busy DevOps and Developers - Tao W.
 17. Java Spring Tutorial Masterclass - Learn Spring Framework 5 - Tim Buchalka
 18. Microservices with cloud - ken krueger
