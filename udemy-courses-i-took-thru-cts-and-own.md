@@ -21,7 +21,7 @@ https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass
 15. 100% Hands-on labs on how to create DevOps CI/CD pipelines using Git, Jenkins, Ansible, Docker and Kubernetes on AWS - AR Shankar
 Resources 
 https://github.com/vidyasekaran/hello-world
-https://github.com/vidyasekaran/Simple-DevOps-Project
+https://github.com/vidyasekaran/Simple-DevOps-Project  (has  installations steps  in Ec2 for jenkins etc
 
 16. Docker Crash Course for busy DevOps and Developers - Tao W.
 17. Java Spring Tutorial Masterclass - Learn Spring Framework 5 - Tim Buchalka
