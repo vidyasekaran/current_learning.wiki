@@ -12,6 +12,25 @@
 12. graddle fundementals , jimmy h
 13. aws ecs  deep dive - soumyadeep dey.
 14. aws fargate and ecs masterclass - stack simplify - kalyan reddy
+15. 100% Hands-on labs on how to create DevOps CI/CD pipelines using Git, Jenkins, Ansible, Docker and Kubernetes on AWS - AR Shankar
+16. Docker Crash Course for busy DevOps and Developers - Tao W.
+17. Java Spring Tutorial Masterclass - Learn Spring Framework 5 - Tim Buchalka
+18. Microservices with cloud - ken krueger
+19. Learn to Master Spring Boot Microservices with Spring Cloud and Docker - John Thompson
+20. 
+Your progress
+
+Couse i find it good - 22/10/2020
+
+2. aws cloudformation simplified - stack simplify/ kalyan reddy
+14. aws fargate and ecs masterclass - stack simplify - kalyan reddy
+15. 100% Hands-on labs on how to create DevOps CI/CD pipelines using Git, Jenkins, Ansible, Docker and Kubernetes on AWS - AR Shankar
+17. Java Spring Tutorial Masterclass - Learn Spring Framework 5 - Tim Buchalka
+16. Docker Crash Course for busy DevOps and Developers - Tao W.
+
+
+
+Your progress
 
 
 OWN
