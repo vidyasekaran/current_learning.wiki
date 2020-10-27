@@ -1,3 +1,16 @@
+Achievments
+
+1. am able to CI/CD a war project using Jenkins - (pull git , build , deploy it in docker hub and deploy in another server (ec2 development server)
+
+a. resources used : https://youtu.be/13FpCxCClLY
+b. Install ansible : https://github.com/vidyasekaran/Simple-DevOps-Project  (check under ansible, jenkins folder)  
+c. git project used to build and deploy : https://github.com/vidyasekaran/dockeransiblejenkins
+d. Udemy Course : 100% Hands-on labs on how to create DevOps CI/CD pipelines using Git, Jenkins, Ansible, Docker and Kubernetes on AWS - AR Shankar
+e. Edureka helped to setup chain of jobs executing one after another : https://youtu.be/hMlr1KlazBk
+
+=============================
+
+
 completed docker cicd using  - https://youtu.be/gdbA3vR2eDs
 git used : https://github.com/vidyasekaran/spring-boot-docker-example.git
 In AWS create 2 EC2 and installed jenkins in one and docker in another Reference : Udemy Dev ops AK Shankar and his git - 
