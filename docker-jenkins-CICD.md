@@ -3,9 +3,17 @@ Achievments
 1. am able to CI/CD a war project using Jenkins - (pull git , build , deploy it in docker hub and deploy in another server (ec2 development server)
 
 a. resources used : https://youtu.be/13FpCxCClLY
+
 b. Install ansible : https://github.com/vidyasekaran/Simple-DevOps-Project  (check under ansible, jenkins folder)  
-c. git project used to build and deploy : https://github.com/vidyasekaran/dockeransiblejenkins
+
+c. git project used to build and deploy : https://github.com/vidyasekaran/dockeransiblejenkins 
+
+Refer jenkins pipeline : https://github.com/vidyasekaran/dockeransiblejenkins/blob/master/Jenkinsfile, 
+Ansible play book : https://github.com/vidyasekaran/dockeransiblejenkins/blob/master/deploy-docker.yml
+dev box detail : https://github.com/vidyasekaran/dockeransiblejenkins/blob/master/dev.inv
+
 d. Udemy Course : 100% Hands-on labs on how to create DevOps CI/CD pipelines using Git, Jenkins, Ansible, Docker and Kubernetes on AWS - AR Shankar
+
 e. Edureka helped to setup chain of jobs executing one after another : https://youtu.be/hMlr1KlazBk
 
 =============================
