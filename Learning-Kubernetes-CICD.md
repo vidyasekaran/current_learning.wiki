@@ -10,6 +10,14 @@ you create deployment and node port service.
 ngnix image is build where backend service is pointed refer for steps : https://github.com/stacksimplify/kubernetes-fundamentals/tree/master/05-Services-with-kubectl
 
 
+------------
+
+Sucessfully created ekscluster and setup RDS DB as external service, deployed usermgmt microservice to fetch detail from RDS return along with 2 other service and have setup ingress controller with context path routing to route request to all these services (which is application load balancer for EKS) and able to invoke and access the service.
+
+Refer : Section 10 (EKS with ingress controller) and section Section 8 for RDS Creation.
+
+Now need to focus on EKS devops Section 13.
+
 ---------------------------------------------------------------------------- 
 
 
