@@ -12,11 +12,36 @@ ngnix image is build where backend service is pointed refer for steps : https://
 
 ------------
 
+
 Sucessfully created ekscluster and setup RDS DB as external service, deployed usermgmt microservice to fetch detail from RDS return along with 2 other service and have setup ingress controller with context path routing to route request to all these services (which is application load balancer for EKS) and able to invoke and access the service.
 
 Refer : Section 10 (EKS with ingress controller) and section Section 8 for RDS Creation.
 
 Now need to focus on EKS devops Section 13.
+--------------------------------------------
+
+User gitbash and for clone to git code commit Iam -> User-> Security Credentials (HTTPS Git credentials for AWS CodeCommit)- cred file downloaded
+in C:\Users\shant\Downloads\deployecs_codecommit_credentials
+
+git clone https://deployecs-at-162622003497:bsFE7Xcon48r5JZkttAxTrpy4aK2kBwbtN6kBVSg2XU=@git-codecommit.ap-south-1.amazonaws.com/v1/repos/eks-devops-nginx
+
+Sucessfully : setup CICD where in if code is modified - the code pipleline will trigger CI (pull code from codecommit/build docker image 
+using Dockerfile and store it in ECR) using Deployment manifiest with nodeport service and an ingress service, 
+build.yml docker image is pulled and deployed in worker nodes.
+
+Things to do :  
+
+1. setup cluster and workernode (https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass/tree/master/01-EKS-Create-Cluster-using-eksctl/01-02-Create-EKSCluster-and-NodeGroups).
+
+2. setup codepipleline, codecommit, ecr, build and deploy (https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass/blob/master/11-DevOps-with-AWS-Developer-Tools/README.md).
+Refer Section 13 and code is present in 11-DevOps-with-AWS-Developer-Tools
+
+3. hit and check 
+
+kubectl get ingress (if ingress installed - you will get 84de8e77-default-eksdevops-638f-870927650.ap-south-1.elb.amazonaws.com)
+http://84de8e77-default-eksdevops-638f-870927650.ap-south-1.elb.amazonaws.com/app1/index.html
+
+
 
 ---------------------------------------------------------------------------- 
 
