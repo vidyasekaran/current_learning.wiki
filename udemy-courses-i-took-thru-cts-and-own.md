@@ -30,7 +30,9 @@ https://github.com/vidyasekaran/Simple-DevOps-Project  (has  installations steps
 20. Master Docker with Java - Devops for Spring Microservices - Renga (good)
 21. Master Kubernetes with Docker on GCP,AWS & Azure  Renga (good)
 22. Hashicorp certified : Terraform associate 2020
-
+24. Apache Kafka Series - Learn apache kafka for begineers v2 - Stephen Maarek
+25. Apache Kafka Series - Kafka connect handson learning - Stephen Maarek
+26. Apache Kafka Series - Kafka Streams for Data Processing - Stephen Maarek
 
 Your progress
 
