@@ -27,7 +27,11 @@ https://github.com/vidyasekaran/Simple-DevOps-Project  (has  installations steps
 17. Java Spring Tutorial Masterclass - Learn Spring Framework 5 - Tim Buchalka
 18. Microservices with cloud - ken krueger
 19. Learn to Master Spring Boot Microservices with Spring Cloud and Docker - John Thompson
-20. 
+20. Master Docker with Java - Devops for Spring Microservices - Renga (good)
+21. Master Kubernetes with Docker on GCP,AWS & Azure  Renga (good)
+22. Hashicorp certified : Terraform associate 2020
+
+
 Your progress
 
 Couse i find it good - 22/10/2020
@@ -37,8 +41,13 @@ Couse i find it good - 22/10/2020
 15. 100% Hands-on labs on how to create DevOps CI/CD pipelines using Git, Jenkins, Ansible, Docker and Kubernetes on AWS - AR Shankar
 17. Java Spring Tutorial Masterclass - Learn Spring Framework 5 - Tim Buchalka
 16. Docker Crash Course for busy DevOps and Developers - Tao W.
-
-
+20. Master Docker with Java - Devops for Spring Microservices - Renga (good)
+21. Master Kubernetes with Docker on GCP,AWS & Azure  Renga (good)
+22. 22. Hashicorp certified : Terraform associate 2020
+23. Terraform for AWS Begineers to Expert
+24. Apache Kafka Series - Learn apache kafka for begineers v2 - Stephen Maarek
+25. Apache Kafka Series - Kafka connect handson learning - Stephen Maarek
+26. Apache Kafka Series - Kafka Streams for Data Processing - Stephen Maarek
 
 Your progress
 
