@@ -57,3 +57,8 @@ Your progress
 OWN
 1. AWS Fargate with Java, Spring Boot and Docker Microservices - 28 mins
 2. 
+
+
+Personality development
+-----------------------
+12 Strategies for Dealing With Difficult People - Steve Schmidt
