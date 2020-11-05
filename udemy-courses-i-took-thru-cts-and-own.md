@@ -61,4 +61,18 @@ OWN
 
 Personality development
 -----------------------
+
 12 Strategies for Dealing With Difficult People - Steve Schmidt
+
+a. Goals -> safety - professional and carrer (somebody push our buttons that cause disconnection between brain and mouth - so we may say wrong
+thing at wrong time). this is putting a shield on it so we don't disconnect between our brain and mouth.
+
+b. health and wellness -> reducing stress while dealing with difficult people so we get more control while encoutering.
+
+c. improve overall professionalism - professionalism boils down to "Professionalism is a perception". 
+   a. Do people believe I know what am doing?
+   b. do they believe am good at it?
+
+d. decrease number of compliant - from family, boss, employees etc.
+
+e. Lower liability - occur due to poor or inappropriate communication - (reducing stress).
