@@ -76,3 +76,37 @@ c. improve overall professionalism - professionalism boils down to "Professional
 d. decrease number of compliant - from family, boss, employees etc.
 
 e. Lower liability - occur due to poor or inappropriate communication - (reducing stress).
+
+Difficulty person cause == cause.
+
+Strategy 1 : Move from "Reaction" to "Response". 
+------------------------------------------------
+
+Cause : They try to Elicit some sort of emotion inside of you causing you to do something or say something that shows "you are playing by their rules".
+If you play by their rules who is going to win? Idea here is they will push your button so you get into reaction mode and causing us the disconnect 
+between our brain and our mouth and we end up saying something we wish we should not say.
+
+Reaction is natural its about fight or plight situation. so we jump into reaction and this is what difficult person wants us to do.  
+
+"If it Feels Good DONT SAY IT" - Dr. George Thompson.
+Don't Should on People.
+
+Stop Reacting to people - see reaction from your end and you say something is what they want. Lets take control of the situation. We need to move
+from reaction to response.
+
+
+
+Book : Verbal Judo (George J Thompson) 
+book : How to master the Art of Sales (Tom Hopkins) - 
+SPR - Stimulas - Pause - Response (Difficult person cause Stimulas - so you pause and then - respond to their stimulus - here we provide our
+preplanned response. Initially the Pause  (Pause is where the intelligent thought lives).
+
+Move from Reaction to Response   -   Reaction -- Pause  -- Response..
+
+Let me make sure my mouth is actually connected to my brain right now.
+Let me make sure am not going to use my natural use of language.
+Iam not going to say what i really feel like saying because if it feels good am not supposed to say.
+Let me respond in a clear professional and practised way. 
+since we didnot allow difficult person a chance to play his rule as you didnot give him a reaction and now he has to play by our rule.
+
+Now we need to move to elite status i.e to respond.
