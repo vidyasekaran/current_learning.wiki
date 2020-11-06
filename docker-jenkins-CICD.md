@@ -16,6 +16,9 @@ d. Udemy Course : 100% Hands-on labs on how to create DevOps CI/CD pipelines usi
 
 e. Edureka helped to setup chain of jobs executing one after another : https://youtu.be/hMlr1KlazBk
 
+NOTE: /var/lib/jenkins/workspace under which jenkins will create a project and build and have artifacts here...this you will mention in jenkins
+Send build artifacts over SSH
+
 =============================
 
 
