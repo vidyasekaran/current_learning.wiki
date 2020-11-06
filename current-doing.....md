@@ -43,3 +43,19 @@ D:\workspace\spring-boot-dockercompose>
 
 docker-compose up -d
 docker logs -f order-service
+
+
+Service mess - Istio 
+-------------------
+
+https://www.youtube.com/watch?v=nnxWMhy0mpA
+https://kubernetes.io/docs/concepts/overview/components/
+
+seperating out reliency patterns, authenticaion, authorization, distributed tracing out from each microservice and have it as a Side Car which runs inside same container and a control plane manages it. 
+
+Envoy as data plane  (linkered) -- same as  kubernetes master 
+Isito as Control plane  (nginix,conduit)  -- same as kubernetes slave node.
+
+
+
+
