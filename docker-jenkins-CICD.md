@@ -16,8 +16,24 @@ d. Udemy Course : 100% Hands-on labs on how to create DevOps CI/CD pipelines usi
 
 e. Edureka helped to setup chain of jobs executing one after another : https://youtu.be/hMlr1KlazBk
 
-NOTE: /var/lib/jenkins/workspace under which jenkins will create a project and build and have artifacts here...this you will mention in jenkins
-Send build artifacts over SSH
+NOTE: /var/lib/jenkins/workspace under which jenkins will create a project and build and have artifacts here. After job name whatever path is there we need to mention in jenkins Send build artifacts over SSH
+
+To Integrate Jenkins with Docker
+----------------------------------
+https://github.com/vidyasekaran/Simple-DevOps-Project/blob/master/Docker/Docker_Installation_Steps.MD
+
+Login docker host and create a user > 
+
+Create a user called dockeradmin
+
+useradd dockeradmin
+passwd dockeradmin
+
+
+add a user to docker group to manage docker
+usermod -aG docker dockeradmin
+
+
 
 =============================
 
@@ -26,6 +42,8 @@ completed docker cicd using  - https://youtu.be/gdbA3vR2eDs
 git used : https://github.com/vidyasekaran/spring-boot-docker-example.git
 In AWS create 2 EC2 and installed jenkins in one and docker in another Reference : Udemy Dev ops AK Shankar and his git - 
 vidyasekaran/Simple-DevOps-Project
+
+
 
 MobaXterm used to login Ec2
 Jenkins UI  - admin/guru and dockeradmin/dockeradmin 
