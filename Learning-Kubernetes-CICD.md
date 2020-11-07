@@ -64,3 +64,12 @@ https://github.com/mydeveloperplanet/mykubernetesplanet
 
 
 https://octopus.com/docs/guides/deploy-java-docker-app/to-k8s/using-octopus-cloud-jenkins-builtin
+
+
+Migrating from docker compose to kubernetes
+————-
+
+A conversion tool to go from Docker Compose to Kubernetes
+
+https://kompose.io/
+
