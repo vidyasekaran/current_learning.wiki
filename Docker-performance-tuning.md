@@ -1,4 +1,4 @@
-Find using docker stats the  docker container is consuming huge memory and cpu and utilisation of a docker container and u can proceed with further analysis as to why it’s causing issues.
+1) Find using docker stats the  docker container is consuming huge memory and cpu and utilisation of a docker container and u can proceed with further analysis as to why it’s causing issues.
 
 https://youtu.be/h1dum0193hA
 
@@ -18,4 +18,37 @@ docker exec -it nginx-container /bin/bash
 
 
 
+2) Container performance analysis
+https://youtu.be/bK9A5ODIgac
+
+Application analysis- using cpu flame graphs with containers
+Host tuning - file system, networking, sysctls
+Conatainer analysis and tuning - groups, GPUs
+Capacity planning - reduce over provisioning 
+
+Use utilisation (time busy),saturation (run queue) , error
+
+
+3) Reduce size of docker image using docker multistage 
+
+https://youtu.be/KLOdisHW8rQ
+
+1. Change base image to alpine or some smaller 
+FROM golang:alphine
+
+Then build docker image and check 
+> docker build -t webserver .
+
+2. Use layering of docker and separate it out and create image 
+
+FROM golang:alphine as BUILDER
+WORKDIR /go/src/app
+COPY main.go .
+RUN go build -o webserver .
+
+#2nd stage where we use the 1st stage WORKDIR this reduces image size here u r avoiding copy main.go
+FROM alphine  ( u can use something else other than alphine example scratch where we don’t have full os.
+WORKDIR /app
+COPY —-from=builder /go/src/app /app
+CMD [./webserver]
 
