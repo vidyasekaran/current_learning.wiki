@@ -11,7 +11,6 @@ Run below commands in 2 different terminals
 1st machine
 docker stats - this cmd shows number of process, network io, blocked io,cpu and memory utilisation of all containers running in a server.
 
-
 2nd machine
 docker run -d -name nginx-container nginx
 docker exec -it nginx-container /bin/bash
@@ -55,3 +54,15 @@ CMD [./webserver]
 
 3. Multi stage in springboot example where in 1st stage we copy source files and build using mvn command 
 https://youtu.be/9MAU-O5jWJg
+
+From openjdk:8-joke-alphine as builder
+RUN mkdir -p /app/source
+COPY .  /app/source 
+WORKDIR /app/source
+RUN ./mvn clean package
+
+
+From openjdk:8-joke-alphine as runtime
+COPY —from= builder /app/source/target/*.jar /app/app.jar
+EXPOSE 8080
+ENTRYPOINT [“java”,
