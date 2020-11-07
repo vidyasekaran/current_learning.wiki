@@ -2,3 +2,20 @@ Find cpu and memory utilisation of a docker container
 
 https://youtu.be/h1dum0193hA
 
+Use top cmd and find total ram used and number of process running also
+If no top install - apt-get update && apt-get install -y procps && apt-get install -y iputils-ping
+Open 2 terminals in one run 
+
+Run below commands in 2 different terminals
+
+1st machine
+docker stats - this cmd shows number of process, cpu and memory utilisation of all containers running in a server.
+
+
+2nd machine
+docker run -d -name nginx-container nginx
+docker exec -it nginx-container /bin/bash
+
+
+
+
