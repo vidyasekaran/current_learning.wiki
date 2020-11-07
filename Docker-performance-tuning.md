@@ -70,5 +70,26 @@ ENTRYPOINT [“java”,
 4. Speed up docker build
 https://youtu.be/oZ9nyCWERYc
 
+In docker file each command may be a layer so if u change an image, it will recalculate so it will pull all depencies so copy specific files and folders instead of complete base directory.
+
+Old before cache
+
+FROM golang:alphine as BUILDER
+WORKDIR /app
+COPY . .
+RUN npm install 
+CMD [“npm”,”start”]
+
+
+New 
+
+FROM golang:alphine as BUILDER
+WORKDIR /app
+COPY package-log.Json package.json ./
+RUN npm install 
+COPY . .
+CMD [“npm”,”start”]
+
+
 
 
