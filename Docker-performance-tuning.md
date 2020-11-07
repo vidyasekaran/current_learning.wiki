@@ -9,7 +9,7 @@ Open 2 terminals in one run
 Run below commands in 2 different terminals
 
 1st machine
-docker stats - this cmd shows number of process, cpu and memory utilisation of all containers running in a server.
+docker stats - this cmd shows number of process, network io, blocked io,cpu and memory utilisation of all containers running in a server.
 
 
 2nd machine
