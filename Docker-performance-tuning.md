@@ -52,3 +52,6 @@ WORKDIR /app
 COPY —-from=builder /go/src/app /app
 CMD [./webserver]
 
+
+3. Multi stage in springboot example where in 1st stage we copy source files and build using mvn command 
+https://youtu.be/9MAU-O5jWJg
