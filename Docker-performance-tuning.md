@@ -29,7 +29,7 @@ Capacity planning - reduce over provisioning
 Use utilisation (time busy),saturation (run queue) , error
 
 
-3) Reduce size of docker image using docker multistage 
+3) Reduce size of docker image using docker multistage where dockerfile will have multiple FROM
 
 https://youtu.be/KLOdisHW8rQ
 
