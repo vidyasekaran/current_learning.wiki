@@ -1,4 +1,4 @@
-Find cpu and memory utilisation of a docker container
+Find using docker stats the  docker container is consuming huge memory and cpu and utilisation of a docker container and u can proceed with further analysis as to why it’s causing issues.
 
 https://youtu.be/h1dum0193hA
 
