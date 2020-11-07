@@ -66,3 +66,9 @@ From openjdk:8-joke-alphine as runtime
 COPY —from= builder /app/source/target/*.jar /app/app.jar
 EXPOSE 8080
 ENTRYPOINT [“java”,
+
+4. Speed up docker build
+https://youtu.be/oZ9nyCWERYc
+
+
+
