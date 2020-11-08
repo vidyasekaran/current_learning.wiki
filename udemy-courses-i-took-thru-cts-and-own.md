@@ -50,6 +50,7 @@ Couse i find it good - 22/10/2020
 24. Apache Kafka Series - Learn apache kafka for begineers v2 - Stephen Maarek
 25. Apache Kafka Series - Kafka connect handson learning - Stephen Maarek
 26. Apache Kafka Series - Kafka Streams for Data Processing - Stephen Maarek
+27. Microservices Architecture complete guide - Memi Lavi
 
 Your progress
 
