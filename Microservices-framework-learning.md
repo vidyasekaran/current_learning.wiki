@@ -1,3 +1,10 @@
+
+Create Microservices Architecture Spring Boot
+https://www.dineshonjava.com/microservices-with-spring-boot/
+
+Pro Java™ EE Spring Patterns  -Must read book to under JEE Patterns/Spring framework and patterns
+http://index-of.es/Java/Java.EE%20-%20Spring%20Patterns%202008.pdf
+
 Consumer driven Contracts 
 https://spring.io/guides/gs/contract-rest/
 
