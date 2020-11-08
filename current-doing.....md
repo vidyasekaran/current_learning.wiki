@@ -58,4 +58,14 @@ Isito as Control plane  (nginix,conduit)  -- same as kubernetes slave node.
 
 
 
+Skafold for Kubernetes
+
+https://skaffold.dev/  -->Skaffold handles the workflow for building, pushing and deploying your application, allowing you to focus on what matters most: writing code
+
+Use Helm a package manager for kubernetes for quicker development and deploy
+https://github.com/vidyasekaran/kubernetes-crash-course/tree/master/12-helm
+
+Skaflold for docker
+https://skaffold.dev/docs/pipeline-stages/builders/docker/#:~:text=If%20you%20have%20Docker%20installed,which%20enables%20artifacts%20with%20BuildKit.
+
 
