@@ -68,4 +68,18 @@ https://github.com/vidyasekaran/kubernetes-crash-course/tree/master/12-helm
 Skaflold for docker
 https://skaffold.dev/docs/pipeline-stages/builders/docker/#:~:text=If%20you%20have%20Docker%20installed,which%20enables%20artifacts%20with%20BuildKit.
 
+=======================
+
+Spring Boot - Monitoring Spring Boot Microservices
+--------------------------------------------------
+
+Download and run promethius
+D:\softwares\prometheus-2.22.1.windows-amd64\prometheus
+
+check promethius @
+http://127.0.0.1:9090/
+
+Refer for configuration and monitoring
+https://www.youtube.com/watch?v=2wr9njNdywk
+https://github.com/Java-Techie-jt/spring-boot-micrometer
 
