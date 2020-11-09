@@ -30,6 +30,7 @@ scrape_configs:
     - targets: ['127.0.0.1:8080']
 
 
-4. start up springboot project and go to http://localhost:9090/  select any stats and see result in promethus graph.
+4. start up springboot project and hit microservies multiple times @  http://localhost:8080/message
+5. go to http://localhost:9090/  select any stats and see result in promethus graph.
 
 
