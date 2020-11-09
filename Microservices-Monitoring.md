@@ -1,8 +1,7 @@
-Spring Boot - Monitoring Spring Boot Microservices using Promethius thru micrometer
+Spring Boot - Monitoring Spring Boot Microservices using Promethius and Graffana - thru micrometer
 --------------------------------------------------
 
 https://www.youtube.com/watch?v=2wr9njNdywk
-
 
 
 1. https://prometheus.io/docs/prometheus/latest/getting_started/
@@ -32,5 +31,11 @@ scrape_configs:
 
 4. start up springboot project and hit microservies multiple times @  http://localhost:8080/message
 5. go to http://localhost:9090/  select any stats and see result in promethus graph.
+
+
+NOTE: graffana is downloaded as msi, installed and present in C:\Program Files\GrafanaLabs\grafana\bin
+http://localhost:3000/login  - admin/Oranges1974
+
+6. add datasource as prometheus - copy query from promethus and create a dashboard and edit it and put this query there example : "go_memstats_gc_sys_bytes" and you can see the chart.
 
 
