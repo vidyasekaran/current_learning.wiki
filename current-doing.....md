@@ -70,19 +70,3 @@ https://skaffold.dev/docs/pipeline-stages/builders/docker/#:~:text=If%20you%20ha
 
 =======================
 
-Spring Boot - Monitoring Spring Boot Microservices
---------------------------------------------------
-
-Download and run promethius
-D:\softwares\prometheus-2.22.1.windows-amd64\prometheus
-
-check promethius @
-http://127.0.0.1:9090/
-
-Refer for configuration and monitoring
-https://www.youtube.com/watch?v=2wr9njNdywk
-https://github.com/Java-Techie-jt/spring-boot-micrometer
-
-local project @ E:\build_complete_microservices\spring-boot-micrometer-master
-
-for further E:\build_complete_microservices\spring-boot-micrometer-master
