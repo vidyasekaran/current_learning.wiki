@@ -16,10 +16,10 @@ Copy prometheus.yml from prometheus software and copy it in springboot project "
 and put server and port 127.0.0.1 and 9090 where prometheus server listens and also springboot server port number in -targets['127.0.01:8080']
 
 scrape_configs:
-  # The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
+   The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
   - job_name: 'prometheus'
-    # metrics_path defaults to '/metrics'
-    # scheme defaults to 'http'.
+     metrics_path defaults to '/metrics'
+     scheme defaults to 'http'.
     static_configs:
     - targets: ['127.0.0.1:9090']
 
