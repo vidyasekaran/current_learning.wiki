@@ -83,3 +83,6 @@ Refer for configuration and monitoring
 https://www.youtube.com/watch?v=2wr9njNdywk
 https://github.com/Java-Techie-jt/spring-boot-micrometer
 
+local project @ E:\build_complete_microservices\spring-boot-micrometer-master
+
+for further E:\build_complete_microservices\spring-boot-micrometer-master
