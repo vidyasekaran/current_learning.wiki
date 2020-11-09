@@ -1,4 +1,6 @@
 https://howtodoinjava.com/microservices/elk-stack-tutorial-example/
+https://www.youtube.com/watch?v=9g-h1biMn2E
+
 
 downloaded  elk in D:\softwares
 downloaded code and setup in STS D:\workspace\elk-example-spring-boot
