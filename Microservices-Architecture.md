@@ -605,5 +605,83 @@ User Management
 Must be part of the mapping
 
 
+# Defining Communication Pattern
+
+- Efficient communication b/w services is crucial as inter service communication b/w Ms present.
+
+It's important to choose the correct comm pattern
+
+Main patterns are
+
+**1-to-1 Sync ** 
+
+A service calls another service and waits for response
+Used mainly when 1st service needs the response to continue processing.
+
+               Is item in stock?
+Orders --------------------------------->  Inventory
+
+Pros :  Immmediate response, error handling, easy to implment
+Cons :  Performance
+
+**1-to-1 Async**
+
+Direct  -- Spider Web situation may occur..Imagine what happens if one service is down...this change will impact whole system.
+This is against Ms loosely coupled design...
+
+2 approach 
+
+1. Service Discovery (Yello pages) - Console
+2. Gateway (Zuul) - service invoke gateway and gateway invokes the service. service only need to know gateway
+
+we can either use  service discovery (console) or Gateway pattern.
+
+**1-to-1 Async**
+
+Service calls another service and continues working
+Doesnot wait for response - Fire and Forget
+Used mainly when the 1st service wants to pass a message to the other service
+
+Orders ------------handle payment---------> Payments
+(fire and forget)
+
+Pros - Performance (on blocking)
+
+Cons - needs more setup, troubleshootind difficult.
+
+
+Orders     Queue        Payments
+         RabbitMQ
+
+
+**Pub-Sub / Event Driven** - A service wants to notify other services about something
+
+The service has no idea how many services listen.
+
+Doesnot wait for response - Fire and Forget
+
+Used mainly when the 1st service wants to notify about an important event in the system
+
+
+Orders  ----------order cancelled----------> Customers, Inventory, Payment
+
+Order service sent this cancellation to other services so payment is refunded,
+item is added to inventory.
+
+Pros - perf, notify multiple service at once
+cons - needs more setup, difficult error handling, might cause load
+
+how to implement pub-sub /event driven implmentation
+
+
+Orders   ------ >  pub/sub -------------> payment
+                       ------------------>customers
+
+
+**Communication patterns summary**
+
+Choosing comm pattern is crucial as it affects performance, error handling, flow.
+impossible to reverse...
+
 
 
