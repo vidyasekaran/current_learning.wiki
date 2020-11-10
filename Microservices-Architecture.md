@@ -296,3 +296,36 @@ manually this makes it imperative for MS automation using tools is very importan
 -there are lot of automation
 
 Azure DevOPS, gitlab, Jenkins
+
+
+Motivation
+
+Short deployment cycles
+
+
+# 8. Design for Failure 
+
+With microservices there are a lot of processes and lot of network traffic.
+
+A lot can go wrong
+The code must assume failure can happen and handle it gracefully.
+Extensive logging and monitoring should be in place.
+
+Mitigate it by
+
+1. Catch the Exception
+2. Retry
+3. Log the Exception
+
+Monitoring
+----------
+Checks CPU , Service up and running and raise altert if not.
+
+popular monitoring tools
+
+Application insights
+kubernetes
+
+
+Motivation:
+Increase system's reliability.
