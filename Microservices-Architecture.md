@@ -1,1 +1,71 @@
 Microservices Architecture Complete Guide -Udemy Course - Memi Lavi
+
+In 2014 Martin Fowler and James Lewis Published their "MicroServices" article
+which became the defacto standard for microservices definition
+
+https://martinfowler.com/articles/microservices.html
+
+which outlines the 9 attributes any microservice service architecture should follow.
+
+9 Characteristics of MicroServices
+
+1. Compenentization via services
+2. Organized around business capabilities
+3. products not projects
+4. Smart endpoints and dumb pipes
+5. decentralized governance
+6. Decentralized Data Management
+7. Infrastructure Automation
+8. Design For failure
+9. Evolutionary Design.
+
+
+http://www.tutisani.com/software-architecture/modular-software-architecture.html#:~:text=Express%20and%20easily%20manage%20complex,by%20grouping%20them%20into%20Modules.
+
+
+1. Compenentization via services
+
+KeyWord - Module, Components 
+
+Module - A Group of interrelated classes together,I call group of classes a Module, which represents some functionality of the application. Thus, module consists of components. 
+Module can be considered a more granular layer of the application.
+ 
+Components -  I use term "component" to represent a class or any other element (e.g. structure or enumeration) which is grouped within a module.  
+
+
+a. Modular design is always a good idea
+b. Components are the parts that together compose the software.
+
+a1.Modulear design Express and easily manage complex dependencies between classes and components within a single layer, by grouping them into Modules.
+
+a2. In modular design updating it requires a small code change in a well defined part
+instead of touching a monstrous piece of code.
+
+a3. In modular design we talk about components, components are the parts that together compose
+the software. 
+
+
+#Modularity can be achieved using  Libraries and Services
+
+  i) Libraries - called directly within the process (we use maven to resolve such dependecies
+and use  import in our programs to use it by invoking the same). The libraries are 
+executed within our systems process, share same compute resources and dont need any kind of
+mediation, such as serializer or network.
+
+Benefits of using libraries is  its performance is good as no network or external service involved.
+
+  ii) Services - called by out of process mechanism (Web API, RPC), modern systems mainly
+use Web API.
+
+
+In Microservices we prefer using Services for the componentization. Componentization is 
+achieved using services.
+
+The componentization which is a process of seperating the software into 2 seperate
+components, thus making it modular is preferably done using services and not libraries.
+
+If we simply want to group interrelated classes together, there is no necessity to introduce yet another layer. Instead, we can introduce a Module.
+
+Thus this is called Componentization via services.
+
+
