@@ -221,3 +221,32 @@ Motivation:
   - Accelarate development (simple communication, rest api)
   - Make app easier to maintain.
 
+# 5. Decentralized Goverance
+
+In tradtional projects there is a standard for almost anything.
+
+which dev platform, Db, logs etc..
+
+with MS each team makes its own decision and team has authority 
+to use which dev platform, db, logs to use..
+
+1. Which dev platform to use
+2. Which DB to use
+3. How to create logs
+
+as each team is fully responsible for its service.
+
+and team will make optimal decisions as they not only responsible for running
+code but for functionality and the MS and system they developed.
+
+Enables the loosely coupled nature of MS. so if one MS have problem other
+wont get affected...
+
+Multi dev platform is called Polygot.
+
+
+Motivation:
+
+By employing decentralized govenance
+
+1. Enables making the optimal tech decisions for the specific service.
