@@ -351,3 +351,88 @@ Organized around business capabilites
 Decentralized governance
 Decentralized data management when possible
 Infrastructure automation
+
+
+********************************************************************************************************
+
+# Designing Microservices Architecture
+------------------------------------
+
+# Problems solved by MS
+
+1. Single Technology Platforms.
+   Monolithy, all components must be developed using same dev platform.
+   not always the best for the task.
+   can't use specific platform for specific features
+   future upgrade is a problem - need to upgrade the whole app
+
+-> The Decentralized Governance attribute solves the single technology dev.
+
+
+2. Inflexible Deployment.
+   With monolith, new deployment is always for the whole app.
+   No way to  deploy only part of app.
+   Even when updating only one component - the whole codebase is deployed.
+   Forces rigorous testing for every deployment
+   Forces long dev cycles.
+
+--> MS, the componentization via Services attributes solves it.
+--> Decentralized Data management  - (If each ms has a single DB - we can then upgrade DB and 
+Service so that by changing a single DB no other microservices is affected).
+
+3. Inefficient compute resources
+   With monolith, compute resources (CPU and RAM are divided across all components.
+   If specific component needs more resources - no way to do that
+   Very inefficient
+
+--> componentization via services attributes solves it. As each Ms runs in its own process
+We can allocate different resource to different services. 
+
+service 1 - 4 vCores, 8 GB RAM
+service 2 - 8 vCores, 8 GB RAM 
+service 1 - 3 vCores, 16 GB RAM
+service 2 - 2 vCores, 8 GB RAM 
+
+4. Large and complex
+   With monolith, the codebase is large and complex.
+   Every little change can affect other components
+   Testing not always detects all the bugs.
+   Very difficult to maintain
+   Might make the system obsolete
+
+--> componentization via services attributes solves it.
+--> Organized around business capablities - same team manages UI, API, Logic,DB.
+
+Each Services has it well defined functionalities ie  bounded code which is easier to mainain.
+we reduce mixing and 
+
+
+5. Complicated and expensive ESB.
+
+    With SOA, the ESB is one of the main components
+    ESB can quickly become bloated and expensive
+    as ESB tries to do everything - routing, data crunching, transformation etc..
+    Very difficult to maintain
+
+   --> Ms solves this as the Smart Endpoint and Dumb Pipes attributes solves it.
+     but we should not allow service to service communication but go for 
+     application gateway & Discovery.
+     Other APIs such as: GraphQL, gRPC
+
+6. Lack of tooling
+
+For SOA to be effective, short dev cycles were needed
+Allow for quick testing and deployment
+no tooling existed to support this
+no time saving was achieved.
+
+how Ms solves -- the infrasture automation attribute solves it
+Automates testing and deployment
+provides short deployment cycles
+make arch efficient and effective.
+
+
+***************************************************************************************
+
+
+
