@@ -64,8 +64,26 @@ achieved using services.
 The componentization which is a process of seperating the software into 2 seperate
 components, thus making it modular is preferably done using services and not libraries.
 
-If we simply want to group interrelated classes together, there is no necessity to introduce yet another layer. Instead, we can introduce a Module.
+If we simply want to group interrelated classes together, there is no necessity to introduce 
+yet another layer. Instead, we can introduce a Module.
 
 Thus this is called Componentization via services.
 
+Motivation of componentization via services
+
+Service inturn uses other libraries. 
+
+The modularity of system is expressed by the services and this is the componentization 
+by Services. 
+
+why do we want to use services for the modularity of our system instead of simple fast
+libraries?
+
+2 motivations for that are
+
+a) Independent deployment.
+b) Well defined interface. 
+
+If we have to expose our service to outside world we have no other choice other than using
+web api. 
 
