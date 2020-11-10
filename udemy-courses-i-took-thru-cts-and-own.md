@@ -51,6 +51,7 @@ Couse i find it good - 22/10/2020
 25. Apache Kafka Series - Kafka connect handson learning - Stephen Maarek
 26. Apache Kafka Series - Kafka Streams for Data Processing - Stephen Maarek
 27. Microservices Architecture complete guide - Memi Lavi
+28. The complete guide to become a software architect - Memi Lavi
 
 Your progress
 
