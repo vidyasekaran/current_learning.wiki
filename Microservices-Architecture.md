@@ -273,3 +273,26 @@ Right tool for the right task - having right DB is importand
 we need RDBS and also nosql.
 
 Encourages Isolation.
+
+
+https://martinfowler.com/articles/microservices.html
+
+#7. Infrastructure Automation
+
+SOA suffered from lack of tooling. which delayed dev and deploy.
+
+Tooling grealty helps in deployment using:
+
+Automated testing
+Automated deployment
+
+
+Since there are lots of microservices we cannot deploy and test each microservices
+manually this makes it imperative for MS automation using tools is very important
+
+- For MS automation is essential
+- Short deployment cycles are a must
+- Cannot be done manually
+-there are lot of automation
+
+Azure DevOPS, gitlab, Jenkins
