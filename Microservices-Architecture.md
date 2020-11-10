@@ -464,7 +464,7 @@ traffic is involved)
 
 Mapping of components should be based on 
 
-1. Biz requirements - So when mapping the component of the system we use the "business capability" as a frame for the component and the requirments are the actions the component can do (add order, update, delete etc)
+1.** Biz requirements** - So when mapping the component of the system we use the "business capability" as a frame for the component and the requirments are the actions the component can do (add order, update, delete etc)
 
 
 The collection of requirements around a specific business capability
@@ -478,7 +478,7 @@ So when mapping the component of the system we use the "business capability" as 
 for the component and the requirments are the actions the component can do.
 
 
-2. functional autonomy - The maximum functionality that does not involve other business 
+2. **functional autonomy** - The maximum functionality that does not involve other business 
 requirements, so if our biz capablity is say, order processing, the service should handle
 everything related to order processing, but should not handle functionality that 
 involve other capabilities. MS can do CRUD on order but not  export all orders to other
@@ -490,7 +490,7 @@ but get all the orders made by users aged 34 - 45 is a problem and should not be
 but export orders to other microservices shouldnot be handled.
 
 
-3. data entities - Service is designed around well specified data entities.
+3. **data entities** - Service is designed around well specified data entities.
 We focus developing specialized and specific entities that hold specific data and store ID's
 example: Order POJO holding customerId.
 
@@ -503,7 +503,7 @@ to fetch customer data.
 
 
 
-4. data autonomy - Each Ms should have life on its own - relatd to data entity
+4. **data autonomy** - Each Ms should have life on its own - relatd to data entity
 
 Underlying data is an atomic unit.
 Service doesnot depend on data from other services to function properly.
