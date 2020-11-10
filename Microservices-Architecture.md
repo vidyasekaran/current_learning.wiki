@@ -329,3 +329,10 @@ kubernetes
 
 Motivation:
 Increase system's reliability.
+
+
+#9. Evolutionary Design
+
+The move to Ms should be gradul
+no need to break everything apart
+start small and upgrade ech part seperately.
