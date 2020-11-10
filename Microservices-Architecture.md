@@ -95,3 +95,60 @@ b) Well defined interface.
 If we have to expose our service to outside world we have no other choice other than using
 web api. 
 
+# 2. Organized Around Business Capabilities
+
+In traditional projects we have different teams with horizontal responsiblities - 
+UI, API, Logic, DB, etc. Each team should collaborate to achieve desired functionality, UI need to 
+talk to API team for endpoint and input, output values. Logic team need to talk to Database team 
+to develop components. Inter group Communication is very slow and cumbersome.
+
+
+# Organized Around Business Capabilities
+
+In traditional projects we have different teams with horizontal responsiblities - 
+UI, API, Logic, DB etc
+
+Each team should collaborate to achieve desired functionality, UI need to 
+talk to API team for endpoint and input, output values. 
+
+Logic team need to talk to Database team to develop components.
+
+Inter group Communication is very slow and cumbersome.
+
+
+With Microservices, every service handles a well defined business capablity.
+
+
+UI - Team A
+API - Team A
+Logic - Team A
+Database - Team A
+
+Team can focus on functionality instead of inner team politics and short 
+sighted decisions. 
+
+How do we decide on the boundaries of the service?
+
+How do we decide what service to do?
+How do we know when one service ends and other one begins?
+
+So with microservices, we do that by looking at business capabilities.
+
+We look at the overall functionality of the system and map the various business 
+capabilities it has.
+
+For example, an e-commerence site will have order management, inventory management,
+shopping, payment etc.
+
+WE can have a service for order management which contains all of the technological layers
+and it is handled by single team. So we have a single team responsible for a 
+single business capability.
+
+instead of building horizontal service focusing on building microservices focusing 
+on business capabilities will help make service better and with great time to market.
+
+
+Motivation for service
+
+1. Quick Development - avoid inter politics as we have one team.
+2. Well defined boundaries - (what to include and what not).
