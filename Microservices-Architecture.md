@@ -17,7 +17,7 @@ _**9 Characteristics of MicroServices**_
 
 **4. Smart endpoints and dumb pipes**
 
-**5. decentralized governance**
+**5. Decentralized governance**
 
 **6. Decentralized Data Management**
 
@@ -223,7 +223,7 @@ Motivation:
 
 # 5. Decentralized Goverance
 
-In tradtional projects there is a standard for almost anything.
+In traditional projects there is a standard for almost anything.
 
 which dev platform, Db, logs etc..
 
@@ -336,3 +336,18 @@ Increase system's reliability.
 The move to Ms should be gradul
 no need to break everything apart
 start small and upgrade ech part seperately.
+
+
+Summary
+
+These are guidelines, not mandatory instructions
+Adopt what works for you
+Ms is rapidly changing follow new monitoring, logging, cloud services etc..
+
+Important attributes
+
+Componentization
+Organized around business capabilites
+Decentralized governance
+Decentralized data management when possible
+Infrastructure automation
