@@ -23,14 +23,14 @@ which outlines the 9 attributes any microservice service architecture should fol
 http://www.tutisani.com/software-architecture/modular-software-architecture.html#:~:text=Express%20and%20easily%20manage%20complex,by%20grouping%20them%20into%20Modules.
 
 
-1. Compenentization via services
+# 1. Compenentization via services
 
-KeyWord - Module, Components 
+**KeyWord** - Module, Components 
 
-Module - A Group of interrelated classes together,I call group of classes a Module, which represents some functionality of the application. Thus, module consists of components. 
+**Module** - A Group of interrelated classes together,I call group of classes a Module, which represents some functionality of the application. Thus, module consists of components. 
 Module can be considered a more granular layer of the application.
  
-Components -  I use term "component" to represent a class or any other element (e.g. structure or enumeration) which is grouped within a module.  
+**Components** -  I use term "component" to represent a class or any other element (e.g. structure or enumeration) which is grouped within a module.  
 
 
 a. Modular design is always a good idea
@@ -45,14 +45,14 @@ a3. In modular design we talk about components, components are the parts that to
 the software. 
 
 
-# Modularity can be achieved using  Libraries and Services
+# _Modularity can be achieved using  Libraries and Services_
 
   i) Libraries - called directly within the process (we use maven to resolve such dependecies
 and use  import in our programs to use it by invoking the same). The libraries are 
 executed within our systems process, share same compute resources and dont need any kind of
 mediation, such as serializer or network.
 
-Benefits of using libraries is  its performance is good as no network or external service involved.
+_Benefits of using libraries is  its performance is good as no network or external service involved._
 
   ii) Services - called by out of process mechanism (Web API, RPC), modern systems mainly
 use Web API.
