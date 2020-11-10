@@ -684,4 +684,54 @@ Choosing comm pattern is crucial as it affects performance, error handling, flow
 impossible to reverse...
 
 
+Selecting Technology Stack
 
+
+The decentralized goverence allows selecting different tech stack for each service.
+
+We will focus on backend platform and storage platforms.
+
+there is no objective right or wrong
+
+make it a concreate decision based on hard evidence.
+
+
+Java, .net,php,python
+NOSQL  mongodb,
+
+Cache - stores in memory data for fast access, distributes data across nodes
+uses proprietary protocal, stores serializable objects.
+
+Popular cache : redis
+
+
+Object store - stores unstructured , large data
+Documents, Photos, Files
+
+Popular stores : amazon s3, minio, azure blob storage
+
+# Design the Architecture
+-------------------------
+
+service arch is no diffeent from regular s/w
+based on the layers paradigm
+
+Layers - reprsent horizontal functionality
+ 
+expose user interface/api                          -      UI
+- expose api, json handling, auth
+
+execute logic (access external system, validation) -  Business Logic
+-valiation, enrichment, computations
+
+save/retrieve data                                 - Data access layer
+-connection handling
+-querying/saving data
+-transaction handling
+
+why we need layers - 2 reason
+
+-- force well formed and focused code
+-- modular 
+
+Code flow - UI -> BL -> Data access layer
