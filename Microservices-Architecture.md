@@ -433,6 +433,176 @@ make arch efficient and effective.
 # Designing Microservices Architecture
 ------------------------------------
 
+Designing Microservices Architecture
+
+Should be methodical
+Dont rush into development
+Plan more, code less - More you plan, the more you think about the overall system mapping,
+the more you know what you are going into , less u code, less bug and maintainance.
+Critical to the success of the system
+
+
+Typical arch process
+
+Understand system requirement -> Understand non functional requirements -
+Map the components -> Select the Technology stack -> Design the architecture
+Write archi document -> support the team
+
+# Map the components = Splitting to: Mapping, Communication Patterns.
+
+Mapping single most important step which determines how the system will look in long run
+Once set  - not easy to change
+
+
+what exactly is the mapping the components
+
+We define the various components of the system 
+
+Remember : Components == Service as opposed to libraries in monolith (network and its
+traffic is involved)
+
+
+Mapping of components should be based on 
+
+1. Biz requirements - So when mapping the component of the system we use the "business capability" as a frame for the component and the requirments are the actions the component can do (add order, update, delete etc)
+
+
+The collection of requirements around a specific business capability
+
+For example: The biz capablity can be - "Orders Management" meaning the system should
+manage orders received by a customers. This is a biz capablity and the requirements that
+support it, such as add new order, remove, update order calculate the amount of orders and 
+so on. Each one of these requirements relate to the orders management capability.
+
+So when mapping the component of the system we use the "business capability" as a frame
+for the component and the requirments are the actions the component can do.
+
+
+2. functional autonomy - The maximum functionality that does not involve other business 
+requirements, so if our biz capablity is say, order processing, the service should handle
+everything related to order processing, but should not handle functionality that 
+involve other capabilities. MS can do CRUD on order but not  export all orders to other
+systems...as this should be done by other services...
+
+for example : Retrieve orders made in the last week should be included.
+but get all the orders made by users aged 34 - 45 is a problem and should not be included -
+(this is not related to orders itself...and focuses on users age - 
+but export orders to other microservices shouldnot be handled.
+
+
+3. data entities - Service is designed around well specified data entities.
+We focus developing specialized and specific entities that hold specific data and store ID's
+example: Order POJO holding customerId.
+
+for example : orders, items, 
+
+--> Data can be related to other entities but just by ID
+ Example : Order stores the customer ID. (MS can store customer ID but not Customer whole POJO itself).
+ Example : Order stores the customer ID, so you can use this customerId and invoke customer MS
+to fetch customer data.
+
+
+
+4. data autonomy - Each Ms should have life on its own - relatd to data entity
+
+Underlying data is an atomic unit.
+Service doesnot depend on data from other services to function properly.
+
+Ex : employee service that relies on address service to return employee data. 
+Everytime you have to invoke employee service you need to invoke address service 
+to return employee's data. 
+
+solution : Store employees address as part of this service instead of seperate that 
+makes our service fat but it is fine. ( develop MS based on business functionality)
+
+Example:
+
+ECommerce System
+*****************
+Ecom system has  inventory, orders, customers , payment
+Lets see how these uses the above 4 rules of mapping the component
+
+
+Business requirements
+*********************
+
+We have to 
+----------------------------------------------------------------------------------------------------------------------
+                             Inventory                 Order                     Customers         Payment
+
+Business Requirements     Manage Inventory items     Manage Orders               Manage customer   Perform payments
+
+-----------------------------------------------------------------------------------------------------------------------
+
+Functional                Add, remove,update,qty     Add,cancel,                 Add,update,remove    Perform payments
+Autonomy					     calulate sum                get accont details
+                                                         
+-----------------------------------------------------------------------------------------------------------------------
+
+Data Entities             Items                      Orders,Shipping             Customer,address,    Payment history
+						     Address                     Contact details
+------------------------------------------------------------------------------------------------------------------------
+
+Data autonomy             none                      Related to Item by ID       Related to orders byID None
+						    Related to customer by ID
+                                                      
+------------------------------------------------------------------------------------------------------------------------
+Customers can use its ID and fetch order details from OrderService (single way)
+Customers can use its ID and fetch order details from OrderService (single way) and Order ID is sent to customer microservice
+to fetch customer details (2 way) both are fine.
+
+How a mapping should be done - we should focus on the business requirements, functional autonomy, data entities and data autonomy.
+
+Edge cases and how to deal :
+
+Edge Case #1:
+
+Retrieve all customers from NYC with total number of orders for each customer
+
+Customer name	no of orders
+david		16
+rice		23
+george		22
+
+3 approaches
+------------
+
+1) Data Duplication - have orders data in customer service database, since data is read only it wont harm and no synchronization required.
+
+Orders  Service  -
+Customer Service - this service having order service data. 
+
+2) Service Query - Customer service to invoke Order Service and fetch all customers from NYC with total number of orders for each customer
+using data autonomy ie order to have customerid and query order based on customer id.
+
+3) Aggregation Service -  Use another service ie.  Aggregation Service which will invoke both Order and Customer service and use the data.
+(this approach need additional development)
+
+
+Edge case 2 :
+
+Retrieve list of all the orders in the system. 
+
+Problem lies here is volume of data and service wont stand.
+
+Services are not designed for this scenario as data should be not too big.
+
+find out whats the purpose of this query? 
+
+Use Report engine is the preferred mechanism for this and service wont suffer.
+
+
+Cross Cutting Services (shoud be done early in the project)
+
+Services that provide system wide utilities
+
+Common examples:
+
+Logging
+Caching
+User Management
+
+Must be part of the mapping
 
 
 
