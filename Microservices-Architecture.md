@@ -7,17 +7,17 @@ https://martinfowler.com/articles/microservices.html
 
 which outlines the 9 attributes any microservice service architecture should follow.
 
-9 Characteristics of MicroServices
+_**9 Characteristics of MicroServices**_
 
-1. Compenentization via services
-2. Organized around business capabilities
-3. products not projects
-4. Smart endpoints and dumb pipes
-5. decentralized governance
-6. Decentralized Data Management
-7. Infrastructure Automation
-8. Design For failure
-9. Evolutionary Design.
+**1. Compenentization via services**
+**2. Organized around business capabilities**
+**3. products not projects**
+**4. Smart endpoints and dumb pipes**
+**5. decentralized governance**
+**6. Decentralized Data Management**
+**7. Infrastructure Automation**
+**8. Design For failure**
+**9. Evolutionary Design.**
 
 
 http://www.tutisani.com/software-architecture/modular-software-architecture.html#:~:text=Express%20and%20easily%20manage%20complex,by%20grouping%20them%20into%20Modules.
