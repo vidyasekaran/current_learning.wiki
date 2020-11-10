@@ -152,3 +152,72 @@ Motivation for service
 
 1. Quick Development - avoid inter politics as we have one team.
 2. Well defined boundaries - (what to include and what not).
+
+
+# 3. Products not projects
+
+With traditional projects, the goal is to deliver a working code.
+No lasting relationship with the customer
+Often no acquanitance with the customer
+After delivering - the team moves on to the next project.
+
+With Microservices - the goal is to deliver a working product.
+A product needs ongoing support and requires close relationship with the customer.
+The team is responsible for the microservices after the delivery too.
+
+Motivation behind not project but product 
+
+1. Increase customer's satisfaction.
+2. Change developers mindset.
+
+# 4. Smart Endpoints and dumb pipes
+
+Traditional SOA projects used 2 complicated mechanisms
+
+- ESB - it mediates between the services between enterprise applications.
+helping with routing, authorization, validation, aggregation and more 
+this is complex and costly so it failed utimately.
+
+- WS-* protocol - Original Soap - protocol that helped expose methods over
+internet and became 1st API. WS-* represents the collection of these extensions.
+
+Each WS has specific goal
+
+W has discover for locating services in the network, W security for Security,
+WS reliable messaging for enduring messages are actually delivered and in all.
+
+Now, while these extensions were useful in themselves, they together with the ESB
+made interservice communication complicated and difficult to maintain.
+
+Was not easy to follow all WS extension types and what they do.
+https://en.wikipedia.org/wiki/List_of_web_service_specifications
+
+In short communication between services in SOA became a real pain.
+
+MS == Microservices
+--------------------
+With MS we use "dump pipes" - simple protocol - use simplest already availble
+protocol HTTP/HTTPS and leaves complexity of business functionality to MS itself.
+
+Usually MS uses REST API, the simplest API in existence. It uses HTTP protocols 
+verbs.
+
+Microservices - look like various disconnected services - each exposes
+REST api and communicate directly with each other using nothing other than 
+simple HTTP calls. 
+
+Important notes:
+
+ Direct connections between service is not a good idea - because this creates coupling between the services and if one service 
+changes its location other services need to be updated. 
+
+Better use discovery service or a gateway. 
+
+In recent years more protocols were introduced (GraphQL, gRPC) some ot them quite complex
+
+
+Motivation:
+
+  - Accelarate development (simple communication, rest api)
+  - Make app easier to maintain.
+
