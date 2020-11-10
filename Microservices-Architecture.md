@@ -248,5 +248,28 @@ Multi dev platform is called Polygot.
 Motivation:
 
 By employing decentralized govenance
-
 1. Enables making the optimal tech decisions for the specific service.
+
+#6. Decentralized Data Management
+
+Traditional systems have single DB
+Stores all the systems data from all the components.
+Each Ms has its own DB not sharing DB with others.
+
+Important notes:
+
+Most controversial attributes of MS.
+Not always possible as it raised problems such as distributed transactions,
+data duplication and more..
+
+Think a customer detail is stored in a DB and customer order in other DB. In this case
+if you want to find how many orders a customer made we need data from both these
+databases. This leds to handling both data in a single transaction  also maintain
+both these data all the time if there is change in one. 
+
+Motivation :
+
+Right tool for the right task - having right DB is importand
+we need RDBS and also nosql.
+
+Encourages Isolation.
