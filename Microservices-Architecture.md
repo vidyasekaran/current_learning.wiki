@@ -354,10 +354,6 @@ Infrastructure automation
 
 
 ********************************************************************************************************
-
-# Designing Microservices Architecture
-------------------------------------
-
 # Problems solved by MS
 
 1. Single Technology Platforms.
@@ -433,6 +429,11 @@ make arch efficient and effective.
 
 
 ***************************************************************************************
+
+# Designing Microservices Architecture
+------------------------------------
+
+
 
 
 
