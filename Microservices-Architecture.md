@@ -464,7 +464,7 @@ traffic is involved)
 
 Mapping of components should be based on 
 
-1.** Biz requirements** - So when mapping the component of the system we use the "business capability" as a frame for the component and the requirments are the actions the component can do (add order, update, delete etc)
+1. **Biz requirements** - So when mapping the component of the system we use the "business capability" as a frame for the component and the requirments are the actions the component can do (add order, update, delete etc)
 
 
 The collection of requirements around a specific business capability
