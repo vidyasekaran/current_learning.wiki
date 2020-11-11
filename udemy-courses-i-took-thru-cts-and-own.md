@@ -52,7 +52,7 @@ Couse i find it good - 22/10/2020
 26. Apache Kafka Series - Kafka Streams for Data Processing - Stephen Maarek
 27. Microservices Architecture complete guide - Memi Lavi
 28. The complete guide to become a software architect - Memi Lavi
-
+29. Software Architecture : REST API Design - The Complete Guide - Udemy - Memi Lavi
 Your progress
 
 
