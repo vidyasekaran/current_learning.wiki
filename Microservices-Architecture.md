@@ -441,9 +441,9 @@ Critical to the success of the system
 
 Typical arch process
 
-Understand system requirement -> Understand non functional requirements -
-Map the components -> Select the Technology stack -> Design the architecture
-Write archi document -> support the team
+**Understand system requirement -> Understand non functional requirements -**
+**Map the components -> Select the Technology stack -> Design the architecture**
+**Write archi document -> support the team**
 
 # Map the components = Splitting to: Mapping, Communication Patterns.
 
