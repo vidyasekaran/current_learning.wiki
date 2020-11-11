@@ -758,3 +758,225 @@ Modernize the system
 
 Being attractive
 
+
+***********************************************************************************
+
+# Case Study
+
+We need to know the functional requirments and for NRF we need ask 
+
+1. how many expected concurrent users? 1000 
+
+2. how many books will be managed? (data volumes system should support)- system storage to be planeed.
+10000
+
+3. how many borrowings in a day?
+500
+2 reasons if number is high - need to think about load
+action stored in db - datavolume in a day , month
+
+4. what is desired SLA? mission critical? downtime of how many minutes
+higher the SLA the more robost the sytem and expensive hardware.
+
+working 5 days 9 hours 
+
+
+Data volume
+-----------
+
+1 book record = 1KB
+10,000 books=10MB
+1 borrowing record = 500 bytes
+500 borrowing/day -> 182k borrowing/year - 91MB/year.
+
+# Mapping the components
+
+Ms - "organized around business capablities"
+
+Design based on Business entities since is sucessfull
+
+Business entitties. 
+
+Book
+Borrowing
+Customers
+
+We can come up with Service now for Book,Borrowing and Customers
+
+BooksService - used to manage the books inventory in the libaray
+do CRUD on this for Books. 
+
+a.This service manages the books just for librarian.
+b.Used by librarians
+c. has a storage db
+d. should be synchronous (immediate response)
+e.Does not depend on other service
+
+should this be Synchronos or Async - We need immediate response
+
+Main Functionalites:
+--------------------
+
+a. Get book details
+b. Add new book
+c. remove book
+d. Delete book
+
+
+Books Service API
+-----------------
+
+get book details   - GET /api/v1/book/{bookId}  - 200 OK or 404 not found
+
+Refer REST API Design Course - 
+
+Add new book   POST /api/v1/book
+
+update book    PUT /api/v1/book/{bookId}
+
+remove book    DELETE /api/v1/book/{bookId}
+
+
+Utilities
+----------
+
+Notification
+Payment
+View
+Logging and monitoring
+
+
+--------------------------------------
+
+
+Borrowing Service
+
+used to mange the borrowing of books, used by librarian, has storage
+synchronus/ doesnot depend on other services.
+
+
+Shorten update cycle
+Modularize the system
+Save Costs
+Modernize the system
+Being attractive
+
+
+# Strategies for Breaking Monolith
+
+New Modules as Services - Develop new modules as a service and expose it as REST
+
+Pros
+
+--Easy to Implement
+--Minimum code changes
+
+Cons
+
+--Takes time
+--End result is not pure microservice architecture
+
+
+# Separate Existing Modules to Services
+
+Say you are seperating Shopping Cart and expose a Ms. U have Orders,Inventory
+Customers and Payments modules available. 
+
+If you separate existing module and wrap REST you need to consider
+the dependecies of other modules on this, statefullness of the module
+This code must be thorowly reviewed before seperate.
+
+Pro
+
+- End result is pure
+Microservices architecture
+
+Cons
+
+- Takes time
+- A lot of code changes 
+- Regression testing required
+
+Pros:
+
+- End result is pure
+  Microservices arch
+
+- Opportunity for modernization
+
+
+Cons
+
+- Takes time
+- Rigorous testing required
+
+
+# Complete Rewrite
+
+Develop everything as existing system is very old and outdated technology wise.
+Code dependecies are too much.
+
+
+
+# AntiPatterns
+
+No well defined services
+No Well Defined API
+Implementing cross cutting last
+Expanding Service Boundaries
+
+
+No well defined services
+
+ - Negligent mapping results in bloated services
+ - Dependent functionality gets added continuously
+ - cretes a mini monolith
+
+Focus on mapping and communication pattern here
+mapping - map coponents based on 
+
+a. business requirements
+b. functional autonomy
+c. data entities
+d. data autonomy
+
+
+No Well Defined API
+
+- API is the door to the service
+- API Must be consistent
+- API Must be versioned
+- API Must be platform agnostic
+- API Must be part of the design
+
+
+API Design Example (providing such table help developer to understand better)
+-----------------------------------------------------------------------------
+
+Get next list to be processed  -    GET /api/v1/lists/next?location=... 
+Mark item as collected /available - PUT /api/v1/list/{listId}/item/{itemId}
+Export lists payment data           POST /api/v1/list/{listId}/export
+
+
+Implementing cross cutting last
+
+- Every system has cross cutting services (system-wide)
+- Logging
+- caching
+- Users Management
+- Authz & Authn
+- And more...
+
+- Should be implemented first
+- Other services are going to use them
+- No one likes to go back and work already developed.
+
+
+# Expanding Service Boundaries
+
+- Every service has well defined boundaries
+- Expanding these boundaries makes the service inefficient and bloated
+- Its tempting - dont do that
+- Many times new service should be used instead of expanding existing service
+boundaries..
+
