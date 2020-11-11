@@ -102,9 +102,6 @@ UI, API, Logic, DB, etc. Each team should collaborate to achieve desired functio
 talk to API team for endpoint and input, output values. Logic team need to talk to Database team 
 to develop components. Inter group Communication is very slow and cumbersome.
 
-
-# Organized Around Business Capabilities
-
 In traditional projects we have different teams with horizontal responsiblities - 
 UI, API, Logic, DB etc
 
@@ -250,7 +247,7 @@ Motivation:
 By employing decentralized govenance
 1. Enables making the optimal tech decisions for the specific service.
 
-#6. Decentralized Data Management
+# 6. Decentralized Data Management
 
 Traditional systems have single DB
 Stores all the systems data from all the components.
@@ -277,7 +274,7 @@ Encourages Isolation.
 
 https://martinfowler.com/articles/microservices.html
 
-#7. Infrastructure Automation
+# 7. Infrastructure Automation
 
 SOA suffered from lack of tooling. which delayed dev and deploy.
 
@@ -331,7 +328,7 @@ Motivation:
 Increase system's reliability.
 
 
-#9. Evolutionary Design
+# 9. Evolutionary Design
 
 The move to Ms should be gradul
 no need to break everything apart
