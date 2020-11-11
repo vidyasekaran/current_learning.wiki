@@ -735,3 +735,10 @@ why we need layers - 2 reason
 -- modular 
 
 Code flow - UI -> BL -> Data access layer
+
+
+# Monolith to Microservices
+
+Stratergies to break monlith to microservices
+
+
