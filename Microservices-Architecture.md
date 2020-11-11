@@ -739,8 +739,12 @@ Code flow - UI -> BL -> Data access layer
 Stratergies to break monlith to microservices
 
 Shorten update cycle
+
 Modularize the system
+
 Save Costs
+
 Modernize the system
+
 Being attractive
 
