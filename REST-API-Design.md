@@ -349,3 +349,366 @@ should be sent as header and not best practise to send it via body or request pa
 GET /resource HTTP/1.1
 Host: Server.example.com
 Authorization: Bearer mF_9.B5f-4.1J9M
+
+
+# REST - Representation state transfer
+
+REST API enables transfer of representation of a resource's state
+
+Client request server  the resources state i.e order 17
+Server sends response with the resources state representation for order 17
+
+State:
+ - the current resource properties
+ - result of an action on the resource
+
+
+example:
+
+Client request to delete resource "order 17"
+Server responds with resource's state "Resource Deleted"
+
+
+rest uses http and how request and response look like
+
+client    GET /api/order/17    server
+
+server -  200 OK, JSON (resposne with resources state representation)
+
+
+# How REST request/response Structure look like
+
+Request Structure
+------------------
+
+Method --- Http verb (get,post,put,delete)
+URL    --- location of resource + parameters
+Header ---metadata of the request (User Agent...)
+body -- contents of the request (optional)
+
+GET /api/v1/entities/17
+User-Agent: Postmanerun...
+Accept: */*
+Cache-Control: no-cache
+Postman-Token: 
+Host: ...
+Accept-Encoding: gzip
+Connection: keep-alive
+
+
+Response Structure
+------------------
+
+Status code -- 200  (Sucess), 404 (not found)
+Headers ---  meta data of the response (Content type...)
+Body    ---- Contents of the response (optional)
+
+HTTP/1.1 200   (200 sucess)
+status: 200
+Date: Fri, 02 Aug 2019
+Content-Type: text/plain
+Transfer-Encoding: chunked
+Connection: Keep-alive
+access-control-allow-origin: *
+vary: accept-encoding
+
+{"orderid" :"17","orderDate" :"12.12.218", "items" : ["id" :"6"...]}   --> body
+
+
+
+
+Method - GET
+URL - /api/v1/entities/17
+
+Header
+-------
+User-Agent: Postmanerun...
+Accept: */*
+Cache-Control: no-cache
+Postman-Token: 
+Host: ...
+Accept-Encoding: gzip
+Connection: keep-alive
+
+
+
+# URL Structure
+
+Self Explanatory
+Consistent across the API
+Predictable 
+
+1. Domain Name
+
+-This is the 1st part of the URL
+-Usually contain FQDN (full qulified domain name) or server name
+
+GET https://api.ebay.com  (FQDN)
+
+-Protocol should be HTTPS
+
+2. API word (comes after  domain name)
+
+ex : https://www.myapp.com/api  (tells this is an api)
+ex : https://language.googleapis.com/v1/documents
+
+
+3. Version (comes after API word)
+
+only natural number and no decimal coupled with v
+https://www.myapp.com/api/v1
+
+4. Entity (url provides entity on which api act upon)
+
+Rest deals with resource, or entities 
+
+should be one word, no more
+
+never a verb just noun as http verb provides action get/put/post/delete
+  . this is http verb 
+
+Entity Examples
+
+GET /api/v1/order   
+/api/v2/employees
+/api/v2/travel
+
+
+5. ID parameter (optional)
+
+when dealing with specific entiry 
+
+/api/v1/order/17
+
+Relevant for GET/PUT/DELETE and not POST as this is new entity
+
+6. Sub Entity (Optional)
+
+Used for accessing entities that are dependent on other entities
+
+Example : Get all the items of order no 17 
+
+we dont want order but the items in the order 
+
+Common mistake : /api/v1/ItemsInOrder/17 (not readable and not simple)
+
+Right one: 
+
+Sub entity should come afterr the ID parameter
+
+Example : Get all the items of order no 17 
+/api/v1/order/17/items (Sub entity comes later; Sub entity Items and order main entity Order)
+
+
+--> API goes to Order 17 and retrieves all items in the order
+
+Same goes for sub sub entity etc
+
+
+7. Query Parameters
+
+- used to query the entities in GET method
+
+why we have query parameter when we have id parameter?
+
+
+- Come at the end of URL, after?
+- Concatenated with &
+  /api/v1/orders?fromDate=12/12/2018&toDate=2/2/2019
+
+Fetch all orders that were made between fromDate and toDate
+
+
+
+                  Query Parameter                ID Parameter
+                  -------------------------------------------- 
+Location          At the end of URL               Middle of URL        
+
+Param Count       0..N parameter                  1 parameter
+                  ex fromdate - todate            orderId
+
+Example           /api/v1/orders?                 /api/v1/order/17
+             fromDate=12/12/2018&toDate=2/2/2019
+
+Return Value     may return 0..N entities          must return exactly 1 enity
+
+If not found     Thats fine...                     Error!
+
+
+# Singular vs Plural
+
+the dilemma 1 :
+   /api/v1/order/17    or /api/v1/orders/17   
+
+the dilema 2  :
+   /api/v1/order?user=john   or  /api/v1/orders?user=john
+
+No concrete answer
+
+Best practice ; always prefer readablelity and ease of use
+
+
+If u think you will get 1 result back use  /api/v1/order/17 (returns single entity)
+if u think multiple will be returned  use /api/v1/orders?user=john  (return 0..N entities)
+
+
+
+# Verioning
+
+Importance
+
+your api will be updated
+you dont control your clients
+you can't force version upgrade
+
+
+Set version support policy
+
+API end-of-life
+
+this api version will be supported for 3 years, so we are giving time for
+clients of this api to adpot new version.
+
+
+Add versioning  in the API
+--------------------------
+
+Version can come in 3 forms
+
+- In the URL
+https://yourinstance.salesforce.com/service/data/v20.0/query
+
+(Contamination of url as per REST Principle)
+
+--In a Header
+
+GET /user/3 HTTP1.1
+Accept: application/vnd.myname.v1+json
+
+
+--In a Query Parameter
+
+http://example.com/users/1234?version=4
+
+which one to use???   Header is the most correct form as it adheres to REST principle. 
+
+URL is most common and easiest to implement and URL is self explanatory.
+DONT User Query Params
+
+
+
+Monitoring
+---------
+
+Down time of API cost millions so we use monitoring
+
+- problems before they occur
+- problems after they occur
+- whats going on with your API (how many users , from where do they come
+                                what they do etc).
+
+Importance of Monitoring
+------------------------
+
+your clients expect the API to always work
+without monitoring it wont happen
+
+so we need to implement monitoring for our API
+
+
+what to monitor??
+
+How many request per/second?
+How many request fails?
+Latency - actual performance of API 
+CPU - cpu utilization
+# no of users - how many use our system (no of unique users)
+# of sessions - total number of all user requests
+# Geographic Distribution - decide how to locallize and where to put resource
+# RAM - high may cause memory leak
+
+
+Mocking Tools
+
+-- Beeceptor (https://beeceptor.com/)
+--Postman
+
+--Application Insight of Azure (signup for azur and use)
+We can use application insight to monitor our local service 
+can be monitored from mulitple locations etc..
+
+
+
+
+# Performance of MS
+
+Use Async operation (apply to files, db,network etc)
+-calling method of async can continue on other operations
+
+
+Caching
+-------
+store freq accessed data close to API
+usually in memory
+set expiration and invalidation (deleted) - used to void stale
+
+
+Rate Limit
+-----------
+
+Limit max concurrent requests the API handles
+
+we put a Rate Limiter in front of API - this blocks >100 request and then allow
+
+
+Quota
+-----
+
+Limit number of requests a specific client can make 
+
+a quoto can be 50,000 erquests per project per day, which can be increased.
+10 queries per second per IP address
+
+
+
+# Advanced Topics in MS
+
+netflix.github.io/genie/docs/3.0.0/rest/#_get_a_job
+
+HATEOAS -
+
+- Each REST request returns related resources 
+- Client shoudl not have prior knowlege about other resource
+
+In the 1st request call's response we send additional links user may want to access
+so client need not just call any other request.
+
+for genie kind of app - we send job status, contact, and esclation etc in the response
+
+
+
+API Gateway & Discovery - 
+
+Discovery (Consol)
+
+If 6 services to do interactions between them then we need up with SpiderWeb
+We use discovery server like Consol where all service registers, then 
+each service to invoke the other service first goes to consul and get the url
+and invoke directly
+ 
+API Gateway
+
+Services dont know anybody other than  API Gateway, so service to invoke other
+service use api gateway and api gateway do  routing,etcetc
+
+
+API Gateway                                    Discovery
+
+Man in middle                                  External Service
+can provide                                    Provide mainly URLs & sometimes LB
+- authz and AuthN                               
+- Monitoring
+- Routing
+- Policies
+- Load Balacing
+
