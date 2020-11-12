@@ -41,7 +41,17 @@ from url,classpath, system folder
 
 Local : E:\learn_springframework5\spring-core-tutorial-master\spring-bean-lifecycle\src\main\java\net\javaguides\spring\Application.java
 
-
-
 3. Custom init() and destroy() methods in bean configuration file
 4. @PostConstruct and @PreDestroy annotations
+
+
+**Spring Dependency Injection**
+git : https://github.com/RameshMF/spring-core-tutorial
+
+https://www.javaguides.net/p/spring-tutorial-beginners-to-expert.html
+
+By Setter
+https://www.javaguides.net/2018/06/spring-dependency-injection-via-setter.html
+
+By Constructor
+https://www.javaguides.net/2018/06/spring-dependency-injection-via.html
