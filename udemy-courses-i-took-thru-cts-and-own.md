@@ -53,6 +53,7 @@ Couse i find it good - 22/10/2020
 27. Microservices Architecture complete guide - Memi Lavi
 28. The complete guide to become a software architect - Memi Lavi
 29. Software Architecture : REST API Design - The Complete Guide - Udemy - Memi Lavi
+30. spring microsevices indepth using domain driven design - udemy - Sivaprasad Valluru
 Your progress
 
 
