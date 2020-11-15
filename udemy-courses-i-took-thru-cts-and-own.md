@@ -55,8 +55,9 @@ Couse i find it good - 22/10/2020
 29. Software Architecture : REST API Design - The Complete Guide - Udemy - Memi Lavi
 30. spring microsevices indepth using domain driven design - udemy - Sivaprasad Valluru
 31. Spring boot security and OAuth2 deep dive - udemy - Sivaprasad Valluru
-Your progress
+32. Java Application Performance and memory management - udemy - Matt Greencroft
 
+Your progress
 
 OWN
 1. AWS Fargate with Java, Spring Boot and Docker Microservices - 28 mins
