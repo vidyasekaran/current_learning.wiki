@@ -265,7 +265,8 @@ the user for which this access token is granted.
 10. Resource server provides user profile to client app. 
 11. If the client app uses spring security it then creates  "principle" , "assign authrorities" , populate into auth object, populate security context 
 and put security context in security context holder and put in thread local. If a security context is present it means user is logged in.
-12. In this Case  the Resource Owner is able to login Quora Client App using Google Authenticatin server.
+12. In this Case  the Resource Owner is able to login Quora Client App using Google Authenticatin server. The resrouce owner provided partial authorities
+to the client to retrieve his profile. 
 
 
 
