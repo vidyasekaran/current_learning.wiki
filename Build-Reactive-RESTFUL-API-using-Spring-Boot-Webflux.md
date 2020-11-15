@@ -36,3 +36,6 @@ Flux.just("Spring", "spring boot","reactive")
 
 **project reactor flux**
 https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html
+
+**Mono**
+If you receive only one element from rest or from a database we will use Mono
