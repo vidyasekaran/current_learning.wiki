@@ -139,7 +139,7 @@ and this authication provides does the authentication  -- it invokes "UserDetail
 InMememoryUserDetails or JdbcUserDetailsManager, LdapUserDetailsManager.
 
 3.b. Authentication Filter once it comes 3.a. It loads the SecurityContext with "Authentication Object" which 
-is populated with principles and authorities.
+is populated with principles and authorities and "Authentication Object" is stored in Thread Local so that current thread can access it.
 
 4.     Remember me Filter - Flow in - checks if this is a remember me request?
 
@@ -150,3 +150,29 @@ is populated with principles and authorities.
        user is not authenticated - it throws AuthenticationException.
 
 NOTE: Since user is not logged in an trying to acess secured resource - "Filter Security Interceptor" throws AuthenticationException and "Exception Translation Filter" redirects it to Login Page.
+
+
+# User is trying to hit secured Resource after login with Required Role
+
+
+In this Scenario the action occurs while control flow return backward
+
+1.     SecurityContext Persistence filter- 
+		Flow In - Is there be any Security Context in session already present? Yes So it 
+fetches SecurityContext and keeps it in SecurtyContextHolder and it stores it in current "ThreadLocal". So that
+services present across different layers "BusinessLogicLayer", "DataAccessLayer" can access "ThreadLocal".
+when ever we want securitycontext we can use it from SecurityContextholder.getSecurityContext() looks into "ThreadLocal"
+
+2.     logout filter - Flow in -  checks if its a logout request? no
+
+3.     Authentication Filter - Flow in - 
+			       Flow out -
+
+4.     Remember me Filter - Flow in - checks if this is a remember me request?
+
+5.     Exception Translation Filter - Flow in - checks if this is an exception translation filter?
+			              Flow out - Authentication Entry redirects to login page.
+
+6.     Filter Security Interceptor  --> flow in - Logged user access try accessing page which needs login role.
+					checkes logged in user has admin role --> to check this it invokes
+	AccessDecisionManager -- checks admin role and filter security interceptor grants present access is allowed.
