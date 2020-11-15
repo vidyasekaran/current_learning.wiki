@@ -240,6 +240,13 @@ from Google.  Quora is a client application who want to access our google detail
 "Google Contacts" upon registration Google Authorization which provide clientid and client secret, redirect uri (used by google to redirect upon successful authentication. After this registration process Quora can provide a link to login via google authentication. If Quora uses  Spring Security
 with its filter when user login it redirects to google URL 
 
+
+1. am a user having google account -  google has multiple resource servers each exposing a resource example; google contacts, google photos etc.
+
+                 Resource Owner -----------------> Resource Servers Exposing ----------------> Resources (google photo, contact etc.)
+
+                                                   Authorization Server 
+
 Flow. 
 
 1. Quora provides a link and user click on the link.
@@ -251,13 +258,15 @@ owner and Redirect  to client with auth code  (redirect to an url set during reg
 cannot access  resources in resource server.
 6.  Client App "Request Access Token " to Google Authorization Server, client app sends Auth code, Client Id and Client Secret to Google Authorization server and gets Access token 
 
+7. google authorization server returns access token to client app.
+8. client app sends access token as request  to Resource Server - request for profile. 
+9. Resource Server validates this  "access token" to Authorization Server which upon validation returns JWT TOKEN which contains the details of 
+the user for which this access token is granted.
+10. Resource server provides user profile to client app. 
+11. If the client app uses spring security it then creates  "principle" , "assign authrorities" , populate into auth object, populate security context 
+and put security context in security context holder and put in thread local. If a security context is present it means user is logged in.
+12. In this Case  the Resource Owner is able to login Quora Client App using Google Authenticatin server.
 
 
-
-1. am a user having google account -  google has multiple resource servers each exposing a resource example; google contacts, google photos etc.
-
-                 Resource Owner -----------------> Resource Servers Exposing ----------------> Resources (google photo, contact etc.)
-
-                                                   Authorization Server 
 
 
