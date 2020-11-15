@@ -125,3 +125,9 @@ C1 and C2 are compilers, Code compiled using C2 is put in Code Cache which is ea
 optimized the compiled code should be. VM doesnot optimize to run with C2 as there is a trade off. Only frequently run is optimized. 
 VM may assign no 3 first and if accessed very much then move to 4 and code cache.
 
+
+# Remotely Monitoring the code cache using JConsole
+
+Jconsole reads the process from this folder so this folder should be writable  C:\Users\shant\AppData\Local\Temp\hsperfdata_shant - provide full access
+by using Jconsole to check code cache size jconsole will itself add 2mb of memory.
+
