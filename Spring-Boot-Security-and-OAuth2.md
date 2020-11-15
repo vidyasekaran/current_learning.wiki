@@ -268,7 +268,7 @@ and put security context in security context holder and put in thread local. If 
 12. In this Case  the Resource Owner is able to login Quora Client App using Google Authenticatin server. The resrouce owner provided partial authorities
 to the client to retrieve his profile. Here the grants are provided to the client based on "Authorization Code". In this case the client app is getting
 access code by using  access token. this is called Authorization Code Grant.
-
+since request is dacing between multiple actors so its called Oauth dance.
 
 
 
