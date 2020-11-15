@@ -39,3 +39,13 @@ https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html
 
 **Mono**
 If you receive only one element from rest or from a database we will use Mono
+
+Mono.just("Spring")
+.map(s -> s.concat("flux"))
+.subscribe(System.out::println;
+
+
+Section 6: Project Setup
+Gradle project is set here, we can use maven also
+
+-reactive web, reactive mongodb, lombok, embedded mongodb (for writing test cases).
