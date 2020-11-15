@@ -202,5 +202,62 @@ when ever we want securitycontext we can use it from SecurityContextholder.getSe
 
 6.     Filter Security Interceptor  --> flow in - Logged user access try accessing page which needs login role.
 					checkes logged in user has admin role --> to check this it invokes
-	AccessDecisionManager -- checks admin role is present since loged in user doesnot have admin role 
+	AccessDecisionManager -- checks admin role is present since logged in user doesn't have admin role 
 it throws AccessDeniedException and filter security interceptor grants present access is denied.
+
+
+# OAUTH2
+--------
+
+1. Oauth2 is a protocol which allows access to grant limited access to their resources on one site to another site without having to expose their credentials. I don't want to give Quora  full access to read everything from google example my google mail, i want to give partial access to Quora
+on google. I can just authorize or Grant Quora to read at least my contacts  so.....OAUTH2 is a protocol that allows resource owner to provide partial
+authorities to retrieve a resource without giving full access.
+
+Example:  Many luxury car comes with valet key which allow driver to drive 1 or 2 kms to just park, cannot open car trunk. so we give restricted access.
+Same like this we give restricted access to google not full access.
+
+# 4 GRANT TYPES IN OAUTH2
+
+1. Authorization code grant.
+2. Client credential grant.
+3. Resource Owner password grant.
+4. Implicit code grant
+
+
+# We now see  "Authorization code grant"
+
+1. We have 4 actors  
+
+a. Resource Owner
+b. Client application (who want access to our resources)
+c. Authorization Server
+d. Resource Server
+
+
+Example: If you want to access Quora you need not register but authentication via Google, Quora will take your authentication or you profile 
+from Google.  Quora is a client application who want to access our google detail. Quora internally uses authorization code grant.
+1st Quora needs to register with Google Authorization Server informing Scopes i.e permissions that it need it can be to access "Google photos" or
+"Google Contacts" upon registration Google Authorization which provide clientid and client secret, redirect uri (used by google to redirect upon successful authentication. After this registration process Quora can provide a link to login via google authentication. If Quora uses  Spring Security
+with its filter when user login it redirects to google URL 
+
+Flow. 
+
+1. Quora provides a link and user click on the link.
+2. Link redirects him to login page of google authentication. (think Quora uses spring security)
+3. User submits with correct credentials 
+4. Google shows a page to user and  seek accept Scopes or users permission saying the client app wants access to such and such and you are ready to authroze?? If user submits ok google understand it want to provide client app a partial access.
+5. Google generates  "AUTHORIZATION CODE" or "AUTH CODE". Google stores  this auth code is given to which client and for what scopes granted by resource
+owner and Redirect  to client with auth code  (redirect to an url set during registration time by client app owner). with just this "auth code" client
+cannot access  resources in resource server.
+6.  Client App "Request Access Token " to Google Authorization Server, client app sends Auth code, Client Id and Client Secret to Google Authorization server and gets Access token 
+
+
+
+
+1. am a user having google account -  google has multiple resource servers each exposing a resource example; google contacts, google photos etc.
+
+                 Resource Owner -----------------> Resource Servers Exposing ----------------> Resources (google photo, contact etc.)
+
+                                                   Authorization Server 
+
+
