@@ -1,4 +1,4 @@
-the core modules that will be dealt here are:
+**The core modules that will be dealt here are:**
 
 reactor-core
 reactor-test
@@ -13,25 +13,26 @@ impl of reactive streams spec
 java 8
 
 
-reactive streams spec
----------------------
+**Reactive streams spec**
+**---------------------**
 
-Flux and Mono are 2 classes dealt in project reactor
+# Flux and Mono are 2 classes dealt in project reactor
 
-Flux - represents 0 to N element.
-Mono - represents 0 to 1 element.
+_Flux - represents 0 to N element._
+_Mono - represents 0 to 1 element._
 
 When to use mono and flux
 
 Flux - 
 
-one way to create Flux usually data come from DB
+_**one way to create Flux usually data come from DB**_
 
-Here we are concatting flux to all elements in just and printing in console
+**Here we are concatting flux to all elements in just and printing in console**
 
 Flux.just("Spring", "spring boot","reactive")
 .map(s -> s.concat("flux"))
 .subscribe(System.out::println);
 
 
-project reactor flux
+**project reactor flux**
+https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html
