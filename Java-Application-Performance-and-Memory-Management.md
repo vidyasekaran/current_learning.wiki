@@ -8,4 +8,120 @@ https://stackoverflow.com/questions/95635/what-does-a-just-in-time-jit-compiler-
 
 **A Just-In-Time (JIT) compiler is a feature of the run-time interpreter, that instead of interpreting bytecode every time a method is invoked, will compile the bytecode into the machine code instructions of the running machine, and then invoke this object code instead**
 
+# **Run Java program with -XX:+PrintCompilation as argument**
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1\bin>java -XX:+PrintCompilation Main 10
+ 59   31     n 0       jdk.internal.misc.Unsafe::getReferenceVolatile (native)
+     59   27       3       java.util.Objects::equals (23 bytes)
+     60   33   !   3       java.util.concurrent.ConcurrentHashMap::putVal (432 bytes)
+     60   36     n 0       jdk.internal.misc.Unsafe::compareAndSetLong (native)
+     62   38     n 0       jdk.internal.misc.Unsafe::compareAndSetReference (native)
+
+
+n - refers native method
+s - synchronized method
+! - exception handling going on
+% - means code has been natively compiled and runs in special part of memory called "Code Cache". Also means code is run in optimal way possible.
+
+---
+Comment Sysout and run above program with 5000 as argument
+
+     106  102 %     4       PrimeNumbers::isPrime @ 5 (35 bytes)
+     84   81     n 0       java.lang.Module::addExportsToAllUnnamed0 (native)   (static)
+     57   37     n 0       java.lang.Object::hashCode (native)   
+     57   35       3       java.util.KeyValueHolder::<init> (21 bytes)
+     57   38       3       jdk.internal.module.ModuleReferenceImpl::hashCode (56 bytes)
+     57   39       3       java.util.HashMap::hash (20 bytes)
+     57   41   !   3       java.util.concurrent.ConcurrentHashMap::putVal (432 bytes)
+     58   45     n 0       jdk.internal.misc.Unsafe::compareAndSetLong (native)   
+     58   46     n 0       jdk.internal.misc.Unsafe::compareAndSetReference (native) 
+
+4th column where u see 0 to 4 meaning what type of compilation has occured it shows
+
+0 - no compilation
+4 - highest level of compilation been done and the code is placed in "Code Cache"
+
+
+The compiler  puts this number 0 to 4 based on how often the method is run and how much lines of code present etc. This is called Profiling.
+
+
+public String myMethod({   -----------------> C1 -------> Native Level 1, Native Level 2, Native Level 3
+                           -----------------> C2 -------> Native Level 2, Native Level 4.
+}
+
+C1 and C2 are compilers, Code compiled using C2 is put in Code Cache which is easily accesible and fast by JVM. Higher the compilation tier the more
+optimized the compiled code should be. VM doesnot optimize to run with C2 as there is a trade off. Only frequently run is optimized. 
+VM may assign no 3 first and if accessed very much then move to 4 and code cache.
+
+# Run with below to write jvm strategy which uses 1 to 4 for compilation and other arguments..
+# For our case the hotspot log file is created in below 
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1>
+15-11-2020  17:57           317,213 hotspot_pid11388.log
+
+
+# -XX:+UnlockDiagnosticVMOptions -XX:+LogCompilation
+
+
+# Tuning Code Cache Size
+-------------------------
+
+On Knowing about C1 and C2 compiler and options such as % which places code in code cache. We also know the size of code cache is limited.
+Some code based on usage will keep compiled and put in code cache frequently so to avoid this and improve perf we can increase the 
+Code Cache Size - 
+
+You may see below warning 
+
+VM warning: CodeCache is full. Compiler has been disabled. This tells its better to run code in native machie code by C4 but not possible due to code cache full.
+
+-XX:+PrintCodeCache  - Prints code cache size
+
+------------------
+
+CodeHeap 'non-profiled nmethods': size=120064Kb used=29Kb max_used=29Kb free=120034Kb
+ bounds [0x0000018e397c0000, 0x0000018e39a30000, 0x0000018e40d00000]
+CodeHeap 'profiled nmethods': size=120000Kb used=151Kb max_used=151Kb free=119848Kb
+ bounds [0x0000018e32290000, 0x0000018e32500000, 0x0000018e397c0000]
+CodeHeap 'non-nmethods': size=5696Kb used=1006Kb max_used=1020Kb free=4689Kb
+ bounds [0x0000018e31d00000, 0x0000018e31f70000, 0x0000018e32290000]
+ total_blobs=416 nmethods=105 adapters=162
+ compilation: enabled
+              stopped_count=0, restarted_count=0
+ full_count=0
+
+
+We can set code cache size with below parameter
+
+InitialCodeCachesize
+ReserverCodeCacheSize
+CodeCacheExpansionSize
+
+**ReserverCodeCacheSize**
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1\bin>**java -XX:ReservedCodeCacheSize=28m -XX:+PrintCodeCache Main 5000**
+
+CodeCache: size=28672Kb used=1189Kb max_used=1203Kb free=27482Kb bounds [0x000001a3b6a80000, 0x000001a3b6cf0000, 0x000001a3b8680000]
+ total_blobs=417 nmethods=106 adapters=162 
+compilation: enabled
+stopped_count=0, restarted_count=0
+full_count=0
+
+
+
+
+
+-------------
+
+n - refers native method
+s - synchronized method
+! - exception handling going on
+% - means code has been natively compiled and runs in special part of memory called "Code Cache". Also means code is run in optimal way possible.
+
+public String myMethod({   -----------------> C1 -------> Native Level 1, Native Level 2, Native Level 3
+                           -----------------> C2 -------> Native Level 2, Native Level 4.
+}
+
+C1 and C2 are compilers, Code compiled using C2 is put in Code Cache which is easily accesible and fast by JVM. Higher the compilation tier the more
+optimized the compiled code should be. VM doesnot optimize to run with C2 as there is a trade off. Only frequently run is optimized. 
+VM may assign no 3 first and if accessed very much then move to 4 and code cache.
 
