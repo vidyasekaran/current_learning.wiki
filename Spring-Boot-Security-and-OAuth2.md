@@ -66,11 +66,10 @@ The flow in and flow out from 1 to 6 and 6 to 1 performing some activity at each
 
 # User trying to access Secured resource prior to login
 
-In this Scenario the action occurs while control flow return backward
+**In this Scenario the action occurs while control flow return backward**
 
-1.     SecurityContext Persistence filter- 
-		Flow In - will there be any Security Context already present? No So Create empty 		SecurtyContextHolder and set in SecurityContext
-                Flow out - Check if the SecurityContext is unmodified if yes removes SecurityContext
+1.     SecurityContext Persistence filter- Flow In - will there be any Security Context already present? No So Create empty 		SecurtyContextHolder and set in SecurityContext.
+                                           Flow out - Check if the SecurityContext is unmodified if yes removes SecurityContext
 
 2.     logout filter - Flow in -  checks if its a logout request? no
 
@@ -84,5 +83,70 @@ In this Scenario the action occurs while control flow return backward
 6.     Filter Security Interceptor  --> flow in - checks resource to figure auth required - Yes, since
        user is not authenticated - it throws AuthenticationException.
 
-NOTE: Since user is not logged in an trying to acess secured resource - "Filter Security Interceptor" throws AuthenticationException and "Exception Translation
-Filter" redirects it to Login Page.
+NOTE: Since user is not logged in an trying to acess secured resource - "Filter Security Interceptor" throws AuthenticationException and "Exception Translation Filter" redirects it to Login Page.
+
+**User Submitting login credentials**
+
+**In this Scenario the action occurs while control flow return backward**
+
+1.     SecurityContext Persistence filter- 
+		Flow In - will there be any Security Context already present? No So Create empty SecurtyContextHolder and set in SecurityContext
+                Flow out - Check if the SecurityContext is unmodified if yes removes SecurityContext
+
+2.     logout filter - Flow in -  checks if its a logout request? no
+
+3.     Authentication Filter - Flow in - checks if this is an authentication request? Yes - > Now Authentication filter tries to authenticate request by delegating request to a bean "Authentication Manager" ( takes care of authentcation manager). Authentication filter creates an "Authentication" object and tries to invoke AuthenticationManager  which takes Authentication object as input.
+
+Authentication Object created by "Authentication Filter" - prior to invoked AuthenticationManager
+
+Authentication request
+
+class Authentication
+Authenticated: False
+Principle:Username
+Credentials:Password
+Authorities:
+
+
+**Authentication Object after it is authenticated by AuthenticationManager**
+
+Authentication principle
+
+class Authentication
+Authenticated: True
+Principle:Username
+Credentials:
+Authorities:Roles e.g. ADMIN
+
+
+https://docs.spring.io/spring-security/site/docs/4.2.19.RELEASE/apidocs/org/springframework/security/core/Authentication.html
+
+        public interface Authentication extends Principal, Serializable {
+	Collection<? extends GrantedAuthority>	getAuthorities() - Set by an AuthenticationManager to indicate the authorities that the principal has been granted.
+	Object	getCredentials() - The credentials that prove the principal is correct.
+	Object	getDetails() - Stores additional details about the authentication request.
+	Object	getPrincipal() - The identity of the principal being authenticated.
+	boolean	isAuthenticated() - Used to indicate to AbstractSecurityInterceptor whether it should present the authentication token to the AuthenticationManager.
+	void	setAuthenticated(boolean isAuthenticated) - See isAuthenticated() for a full description.
+       } 
+
+        public interface AuthenticationManager {
+        	Authentication authenticate(Authentication authentication) throws AuthenticationException;
+	}
+
+3.a. AuthenticationManager doesnot authenticate user instead it sends the request to "Authencation Provider" 
+and this authication provides does the authentication  -- it invokes "UserDetails Service" by calling loadUserByUsername -- returns UserDetails -- its an interface - where we need to configure any of the bean such as 
+InMememoryUserDetails or JdbcUserDetailsManager, LdapUserDetailsManager.
+
+3.b. Authentication Filter once it comes 3.a. It loads the SecurityContext with "Authentication Object" which 
+is populated with principles and authorities.
+
+4.     Remember me Filter - Flow in - checks if this is a remember me request?
+
+5.     Exception Translation Filter - Flow in - checks if this is an exception translation filter?
+			              Flow out - Authentication Entry redirects to login page.
+
+6.     Filter Security Interceptor  --> flow in - checks resource to figure auth required - Yes, since
+       user is not authenticated - it throws AuthenticationException.
+
+NOTE: Since user is not logged in an trying to acess secured resource - "Filter Security Interceptor" throws AuthenticationException and "Exception Translation Filter" redirects it to Login Page.
