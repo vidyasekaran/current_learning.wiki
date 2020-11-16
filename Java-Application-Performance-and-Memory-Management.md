@@ -53,7 +53,7 @@ C1 and C2 are compilers, Code compiled using C2 is put in Code Cache which is ea
 optimized the compiled code should be. VM doesnot optimize to run with C2 as there is a trade off. Only frequently run is optimized. 
 VM may assign no 3 first and if accessed very much then move to 4 and code cache.
 
-# Run with below to write jvm strategy which uses 1 to 4 for compilation and other arguments..
+# Run with below to write jvm strategy which uses 1 to 4 tiers for compilation and other arguments..
 # For our case the hotspot log file is created in below 
 
 D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1>
@@ -131,3 +131,50 @@ VM may assign no 3 first and if accessed very much then move to 4 and code cache
 Jconsole reads the process from this folder so this folder should be writable  C:\Users\shant\AppData\Local\Temp\hsperfdata_shant - provide full access
 by using Jconsole to check code cache size jconsole will itself add 2mb of memory.
 
+# Selecting the JVM
+
+32 bit
+
+- might be faster if heap < 3GB
+- max heap size = 4 GB
+- C1 (client) compiler only - start - run - finish (short run pgms) we call it client program.
+
+64 bit
+
+- faster if you use  long / double
+- necessary if heap >  4 GB
+- max heap size - os dependent
+- C1 and C2 (client and server ) compilers (run for longer duration - like webservers)
+
+https://blog.joda.org/2011/08/printcompilation-jvm-flag.html
+
+The PrintCompilation flag exists to show basic information on when Hotspot compiles methods.
+
+**java -client -XX:+PrintCompilation Main 1500**
+
+# Specifying which compiler to use @ runtime
+
+-client - instructs  JVM to use  C1 compiler only
+-server -
+-d64 - 
+
+
+# Figure out how many threads are running and threshold for native compilation (number of threads that run a program determine performance -
+more threads its faster right?)
+
+a) How Threads are present to run this application
+
+
+b) What is the threshold for native compilation ( how many times does a method need to 
+get run before java decides that method should be compiled).
+
+we can use flags to choose both of it
+
+
+1 No of threads choose depends on the CPU - 
+
+To find default for your computer
+
+2 ways -  To get a default settings 
+
+java -XX:+PrintFlagsFinal
