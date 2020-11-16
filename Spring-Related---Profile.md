@@ -1,3 +1,4 @@
+From java brain - https://www.youtube.com/watch?v=9dhZ7MEtsrs
 
 Spring profile  - we can think of profile as a preset of config values go together in a group to form a profile.
 by default - whatever config is present in application.yml is default profile.
@@ -58,5 +59,19 @@ Output : helloworld from qa
 
 Check log file to make sure specific profile is active
 
+# Reading Values from Config files
+
+Using the environment object in spring boot
+
+Environment is a bean we can autowire and access config values like active profile, its value etc..
+
+@Autowire
+private Environment env;
+
+@GetMapping("/envdetails")
+public String envDetails()
+{
+  return env.toString();
+}
 
 
