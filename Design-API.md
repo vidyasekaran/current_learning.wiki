@@ -509,4 +509,88 @@ Table 3-1. Response status code categories
 500 Internal Server Error Tells the client that the API is having problems of its own
 
 
+**# Chapter 4 : Metadata Design**
+
+**HTTP Headers**
+
+Various forms of metadata may be conveyed through the entity headers contained within HTTP’s request and response messages. 
+HTTP defines a set of standard headers, **some of which provide information about a requested resource**. 
+Other headers indicate something about the representation carried by the message. 
+Finally, a few headers serve as directives to control intermediary caches.
+
+> GET /greeting HTTP/1.1
+> User-Agent: curl/7.20.1
+> Host: api.example.restapi.org
+> Accept: */*
+< HTTP/1.1 200 OK
+< Date: Sat, 20 Aug 2011 16:02:40 GMT
+< Server: Apache
+< Expires: Sat, 20 Aug 2011 16:03:40 GMT
+< Cache-Control: max-age=60, must-revalidate
+< ETag: text/html:hello world  -- **Rule: ETag should be used in responses**
+< Content-Length: 130  -->  ****Rule: Content-Length should be used****
+< Last-Modified: Sat, 20 Aug 2011 16:02:17 GMT --> **Rule: Last-Modified should be used in responses**
+< Vary: Accept-Encoding
+< Content-Type: text/html    --> ****Rule: Content-Type must be used****
+<!doctype html><head><meta charset="utf-8"><title>Greeting</title></head>
+<body><div id="greeting">Hello World!</div></body></html>
+
+**Rule: Content-Type must be used** - Clients and servers rely on this header’s value to tell them how to process the sequence of bytes in a message’s body.
+
+**Rule: Content-Length should be used** - The Content-Length header gives the size of the entity-body in bytes. In responses, this
+header is important for two reasons. First, a client can know whether it has read the correct number of bytes from the connection. Second, a client can make a HEAD request to find out how large the entity-body is, without downloading it.
+
+**Rule: Last-Modified should be used in responses** - The Last-Modified header applies to response messages only. The value of this response
+header is a timestamp that indicates the last time that something happened to alter the representational state of the resource. Clients and cache intermediaries may rely on this header to determine the freshness of their local copies of a resource’s state representation. This header should always be supplied in response to GET requests.
+
+**Rule: ETag should be used in responses** -  need to analyse dont get
+
+**Rule: Stores must support conditional PUT requests ** - 
+
+**Rule: Location must be used to specify the URI of a newly created resource**
+
+**Rule: Location must be used to specify the URI of a newly created resource**
+
+**Rule: Cache-Control, Expires, and Date response headers should be used to**
+**encourage caching**
+
+**Rule: Cache-Control, Expires, and Date response headers should be used to**
+**encourage caching**
+
+**Media Types**
+
+The two examples below demonstrate a Content-Type header value that references a
+media type with a single charset parameter:
+Content-type: text/html; charset=ISO-8859-4
+Content-type: text/plain; charset="us-ascii"
+
+
+# Some commonly used registered media types are listed below:
+
+**text/plain** - A plain text format with no specific content structure or markup.
+**text/html** - Content that is formatted using the HyperText Markup Language (HTML).
+**image/jpeg** - An image compression method that was standardized by the Joint Photographic Experts Group (JPEG).
+**application/xml** - Content that is structured using the Extensible Markup Language (XML).
+**application/atom+xml** -  Content that uses the Atom Syndication Format (Atom), which is an XML-based format that structures data into lists known as feeds.
+**application/javascript** - Source code written in the JavaScript programming language.†
+**application/json** -The JavaScript Object Notation (JSON) text-based format that is often used by programs to exchange structured data.
+
+
+# Media Type Design
+
+Client developers are encouraged to rely on the self-descriptive features of a REST API.
+
+**Rule: Application-specific media types should be used** - REST APIs treat the body of an HTTP request or response as part of an application specific interaction. While the body may be formatted using languages such as JSON or XML, it usually has semantics that require special processing beyond simply parsing the language’s syntax.
+
+# Chapter 5 : Representation Design -Refer books some rules are present
+
+
+
+
+
+
+
+
+
+
 
