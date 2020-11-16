@@ -5,7 +5,7 @@ Below excerts are from URL : https://restfulapi.net/
 https://restfulapi.net/rest-architectural-constraints/
 https://restfulapi.net/security-essentials/
 
-# What is REST - REST is acronym for Representational State Transfer. It is architectural style for distributed hypermedia systems and was first presented by Roy Fielding in 2000 in his famous dissertation.
+**What is REST - REST is acronym for Representational State Transfer.** It is architectural style for distributed hypermedia systems and was first presented by Roy Fielding in 2000 in his famous dissertation.
 
 # Rest Constraints - Rest Architectural Constraints
 ---------------------------------------------------
