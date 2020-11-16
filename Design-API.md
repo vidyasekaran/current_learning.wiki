@@ -14,7 +14,7 @@ REST defines 6 architectural constraints which make any web service – a true R
 
 1. **Uniform Interface** - A resource should have only one logical URI, and that should provide a way to fetch related or additional data. It is better to synonymize a resource with a web page. Any single resource should not be too large and contain each and everything in its representation. Whenever relevant, a resource should contain links (HATEOAS) pointing to relative URIs to fetch related information.
 
-**Keyword :** One uri, HATEOAS
+   **Keyword :** One uri, HATEOAS
 
 2. **Client Server** - Servers and clients may also be replaced and developed independently, as long as the interface between them is not altered.
 
@@ -23,12 +23,12 @@ REST defines 6 architectural constraints which make any web service – a true R
 3. **StateLess** - No client context shall be stored on the server between requests. The client is responsible for managing the state of the application.
 Server will treat every request as new. No session, no history.
 
-**Keyword :** No session , no history.
+   **Keyword :** No session , no history.
 
 
 4. **Cacheable**  - Caching can be implemented on the server or client-side. Caching improving scalability and performance.
 
-**Keyword :**  - Scalability, Performance.
+   **Keyword :**  - Scalability, Performance.
 
 5. **Layered **  - REST allows you to use a layered system architecture where you deploy the APIs on server A, and store data on server B and authenticate requests in Server C, for example. A client cannot ordinarily tell whether it is connected directly to the end server or an intermediary along the way.
 
