@@ -1,14 +1,31 @@
 
-Spring profile  - we can think of profile as a preset of config values go together in
-a group to form a profile.
+Spring profile  - we can think of profile as a preset of config values go together in a group to form a profile.
+by default - whatever config is present in application.yml is default profile
 
 In spring boot project create "application-test.yml"  or "application-qa.yml"
 
+application-test.yml
 my:
- greeting: helloworld from application-test
+  greeting: helloworld from test
+
+application-qa.yml
+my:
+  greeting: helloworld from qa
+
 
 In application.yml - specify the profile name which is property file name "application"   -test, or -qaand you see that profile specific result
 
-spring.profiles.active: test
-spring.profiles.active: qa
+spring.profiles.active: **qa**
+
+In program 
+
+@Value("${my.greeting}")
+String greet;
+
+Output : helloworld from qa
+
+
+Check log file to make sure specific profile is active
+
+
 
