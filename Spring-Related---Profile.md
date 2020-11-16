@@ -6,6 +6,8 @@ You can have multiple active profiles - the order we specify it takes precedence
 
 In spring boot project create "application-test.yml"  or "application-qa.yml"
 
+Put common properties  in common yml and specific ones in other profiles.
+
 application-test.yml
 my:
   greeting: helloworld from test
