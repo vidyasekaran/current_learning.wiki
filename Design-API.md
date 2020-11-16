@@ -174,11 +174,9 @@ For simplicity sake, we will consider only two resources i.e.
 Devices
 Configurations
 
-
-
 2. **Create Model URIs**
 
-These resource URIs are endpoints for RESTful services.
+Now when the object model is ready, it’s time to decide the resource URIs. At this step, while designing the resource URIs – **focus on the relationship between resources and its sub-resources**. These resource URIs are endpoints for RESTful services.
 
 In our application, a device is a top-level resource. And configuration is sub-resource under the device. Let’s write down the URIs.
 
@@ -287,7 +285,7 @@ Having two links is essential as you can provide access to a device- specific co
 
 So our resource URIs and their representation are fixed now. Let’s decide the possible operations in the application and map these operations on resource URIs. A user of our network application can perform browse, create, update, or delete operations. So let’s assign them.
 
-**Browse all devices or configurations [Primary Collection]**
+**Browse all devices or configurations [**Primary Collection**]**
 
 HTTP GET /devices
 HTTP GET /configurations
@@ -386,6 +384,9 @@ So far, we have designed only object models, URIs and then decided HTTP methods 
 In the next article, we will create this application in java to get a more detailed understanding.
 
 
+# REST API Security Essentials
+
+https://restfulapi.net/security-essentials/
 -------------------------------------------------------
 
 # Excerpts from Rest API design rule book
