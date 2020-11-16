@@ -1,6 +1,6 @@
 # REST Architectural Constraints
 
-Below excerts are from URL : https://restfulapi.net/
+Below excerpts are from URL : https://restfulapi.net/ (this is a very good resource for all references)
 
 https://restfulapi.net/rest-architectural-constraints/
 https://restfulapi.net/security-essentials/
@@ -137,6 +137,26 @@ In above examples, 1 and 2 are same but 3 is not as it uses My-Folder in capital
 File extensions look bad and do not add any advantage. Removing them decreases the length of URIs as well. No reason to keep them.
 http://api.example.com/device-management/managed-devices.xml  /*Do not use it*/
 http://api.example.com/device-management/managed-devices 	/*This is correct URI*/
+
+**Never use CRUD function names in URIs instead HTTP request methods should be used to indicate which CRUD function is performed**
+
+URIs should not be used to indicate that a CRUD function is performed. URIs should be used to uniquely identify resources and not any action upon them. HTTP request methods should be used to indicate which CRUD function is performed.
+
+HTTP GET http://api.example.com/device-management/managed-devices  //Get all devices
+HTTP POST http://api.example.com/device-management/managed-devices  //Create new Device
+
+HTTP GET http://api.example.com/device-management/managed-devices/{id}  //Get device for given Id
+HTTP PUT http://api.example.com/device-management/managed-devices/{id}  //Update device for given Id
+HTTP DELETE http://api.example.com/device-management/managed-devices/{id}  //Delete device for given Id
+
+**Use query component to filter URI collection**
+
+Many times, you will come across requirements where you will need a collection of resources sorted, filtered or limited based on some certain resource attribute. For this, do not create new APIs – rather enable sorting, filtering and pagination capabilities in resource collection API and pass the input parameters as query parameters. e.g.
+
+http://api.example.com/device-management/managed-devices
+http://api.example.com/device-management/managed-devices?region=USA
+http://api.example.com/device-management/managed-devices?region=USA&brand=XYZ
+http://api.example.com/device-management/managed-devices?region=USA&brand=XYZ&sort=installation-date
 
 
 
