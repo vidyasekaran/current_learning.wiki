@@ -177,4 +177,51 @@ To find default for your computer
 
 2 ways -  To get a default settings 
 
-java -XX:+PrintFlagsFinal
+1. java -XX:+PrintFlagsFinal
+
+- Check  "CICompilerCount " - its 3 (so there are 3 threads available for compiling our code )
+
+
+
+2. We can  jinfo comes with JVM to figure out what is it using to run i.e number of threads
+memory etc..
+
+Find process id of running program
+
+$jps
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1>jps
+11188
+11860 BootLanguagServerBootApp
+8760 Jps
+
+
+jinfo -flag CICompilerCount 11188
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1>jinfo -flag CICompilerCount 11188
+-XX:CICompilerCount=3
+
+
+
+We got the same CICompilerCount we got above
+
+
+# Increasing numer of threads i.e -XX:CICompilerCount=
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1>java -XX:+PrintCompilation Main
+
+
+Run with default CICompilerCount i.e 3
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1> java -XX:+PrintCompilation Main 1500
+
+Execution time in milliseconds : 547
+
+# Increasing numer of threads i.e -XX:CICompilerCount=6
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1>java -XX:CICompilerCount=6 -XX:+PrintCompilation Main 1500
+
+
+Execution time in milliseconds : 408
+
+You can see significant decrease in execution time.
