@@ -387,5 +387,73 @@ In the next article, we will create this application in java to get a more detai
 # Excerpts from Rest API design rule book
 ------------------------------------------
 
+Chapter 1 : Introduction refer - REST API Design Rulebook
+
+Chapter 2 : Identifier Design with URIs (for more details refer above the "Rest Constraints - Rest Architectural Constraints" or below URL https://restfulapi.net/rest-architectural-constraints/ )
+
+Chapter 3 : Interaction Design with HTTP - 
+
+REST APIs embrace all aspects of the HyperText Transfer Protocol, version 1.1* (HTTP/1.1) including its request methods, response codes, and message headers. This book divides its coverage of HTTP between two chapters, with this chapter discussing request methods and response status codes. Incorporating metadata in a REST API design, with HTTP’s request and response headers, is the subject of Chapter 4.
+
+**Request Methods** - Clients specify the desired interaction method in the Request-Line part of an HTTP
+request message. Request-Line = Method SP Request-URI SP HTTP-Version CRLF
+
+Each HTTP method has specific, well-defined semantics within the context of a REST API’s resource model. 
+
+**The purpose of **
+
+**GET ** is to retrieve a representation of a resource’s state. 
+**HEAD ** is used to retrieve the metadata associated with the resource’s state. 
+**PUT ** should be used to add a new resource to a store or update a resource. 
+**DELETE ** removes a resource from its parent. 
+**POST ** should be used to create a new resource within a collection and execute controllers.
+
+
+**Rule: **GET and POST must not be used to tunnel other request methods. 
+Rule: GET must be used to retrieve a representation of a resource 
+
+A REST API client uses the GET method in a request message to retrieve the state of a
+resource, in some representational form. A client’s GET request message may contain
+headers but no body
+
+
+**$ curl -v http://api.example.restapi.org/greeting**  --> A command prompt showing the curl command. GET is curl’s default method, so it doesn’t need to be specified explicitly. The -v option makes the curl command’s output more verbose.
+
+> **GET /greeting HTTP/1.1**   --> The request message’s Request-Line indicates that the GET method was used on the greeting resource.
+> **User-Agent: curl/7.20.1**  --> The request message’s list of headers starts here.
+>** Host: api.example.restapi.org**
+> Accept: */*
+
+< **HTTP/1.1 200 OK ** --> The response message starts here, with the Status-Line discussed in “Response Status Codes” on page 28. The 200 OK status code tells curl that its request was successful.
+
+< Date: Sat, 20 Aug 2011 16:02:40 GMT  --> The response message’s list of headers starts here.
+< Server: Apache
+< Expires: Sat, 20 Aug 2011 16:03:40 GMT
+< Cache-Control: max-age=60, must-revalidate
+< ETag: text/html:hello world
+< Content-Length: 130
+< Last-Modified: Sat, 20 Aug 2011 16:02:17 GMT
+< Vary: Accept-Encoding
+< Content-Type: text/html
+<!doctype html><head><meta charset="utf-8"><title>Greeting</title></head>  --> The response message’s body starts here. 
+<body><div id="greeting">Hello World!</div></body></html>   --> In this example the body contains an HTML-formatted representation of a greeting message.
+
+
+**Rule: HEAD should be used to retrieve response headers**
+
+ curl --head http://api.example.restapi.org/greeting
+
+HTTP/1.1 200 OK - The 200 OK status code tells curl that its request was successful.
+Date: Sat, 20 Aug 2011 16:02:40 GMT - The response message’s list of headers starts here.
+Server: Apache
+Expires: Sat, 20 Aug 2011 16:03:40 GMT
+Cache-Control: max-age=60, must-revalidate
+ETag: text/html:hello world
+Content-Length: 130
+Last-Modified: Sat, 20 Aug 2011 16:02:17 GMT
+Vary: Accept-Encoding
+Content-Type: text/html
+
+Like GET, a HEAD request message may contain headers but no body
 
 
