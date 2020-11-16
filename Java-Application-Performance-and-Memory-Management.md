@@ -243,3 +243,33 @@ Decrease compiler threshold
 java -XX:CICompilerCount=6 -XX:CompileThreshold=1000 -XX:+PrintCompilation  Main 1500
 
 Execution time in milliseconds : 404  (lower than 408 which is for CompileThreshold=10000)
+
+
+# Java Memory
+
+**How memory works in Java**
+
+- Minimizing need of garbage collection improves system performance
+
+
+**How Stack and Heap Works**
+
+- Memory is divided into Stack - Heap - and MetaSpace
+
+how variable scoping works - in  below code for all variables it goes into the stack in LIFO - when JVM encounters } then all variables pertaining to that function is removed.
+
+public class main{
+ p s v main(String args[])
+ {
+   int value=7;
+   value = calculate(value);
+ }
+
+ public static int calculate(int data)
+ {
+   int tempValue = data +3;
+   int newValue = tempValue * 2;
+   return newValue;
+ }
+}
+
