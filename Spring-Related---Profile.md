@@ -2,7 +2,7 @@
 Spring profile  - we can think of profile as a preset of config values go together in a group to form a profile.
 by default - whatever config is present in application.yml is default profile.
 
-You can have multiple active profiles - the order we specify it takes precedence.
+You can have multiple active profiles - the order we specify it takes precedence. Treat like extension of configuration. 
 
 In spring boot project create "application-test.yml"  or "application-qa.yml"
 
@@ -10,6 +10,30 @@ Put common properties  in common yml and specific ones in other profiles.
 
 you can pass profiles as part of java command line as below.
 java -jar spring-boot-config-0.0.1-SNAPSHOT.jar --spring.profiles.active=test
+
+
+# Selecting beans by profile
+
+You can specify a profile in a program also - say you have 2 db config files 1 that connects to prod and another dev. 
+
+However you should have only only one @Profile active else end in error
+
+@Repository
+@Profile("dev")
+public class LocalDataSourceBean{
+
+}
+
+
+@Repository
+@Profile("prod")
+public class ProdDataSourceBean{
+
+}
+
+If no @Profile added then  it is  @Profile("default")
+
+---------------------------------------------
 
 application-test.yml
 my:
