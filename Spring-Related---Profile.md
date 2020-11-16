@@ -1,6 +1,8 @@
 
 Spring profile  - we can think of profile as a preset of config values go together in a group to form a profile.
-by default - whatever config is present in application.yml is default profile
+by default - whatever config is present in application.yml is default profile.
+
+You can have multiple active profiles - the order we specify it takes precedence.
 
 In spring boot project create "application-test.yml"  or "application-qa.yml"
 
