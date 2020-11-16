@@ -37,7 +37,7 @@ Server will treat every request as new. No session, no history.
 "All the above constraints help you build a truly RESTful API, and you should follow them. Still, at times, you may find yourself violating one or two constraints. Do not worry; you are still making a RESTful API – but not “truly RESTful.”
 
 
-# Rest Resource Naming Guide 
+**Rest Resource Naming Guide **
 
 **REST APIs use Uniform Resource Identifiers (URIs) to address resources**. REST API designers should create URIs that convey a **REST API’s resource model** to its potential client developers. When resources are named well, an API is intuitive and easy to use. If done poorly, that same API can feel difficult to use and understand.
 
