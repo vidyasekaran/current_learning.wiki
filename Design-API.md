@@ -159,7 +159,231 @@ http://api.example.com/device-management/managed-devices?region=USA&brand=XYZ
 http://api.example.com/device-management/managed-devices?region=USA&brand=XYZ&sort=installation-date
 
 
+# how to apply REST principles in design process
 
+https://restfulapi.net/rest-api-design-tutorial-with-example/
+
+**Steps in designing REST Services**
+
+1. **Identify Object Model** - identifying the objects which will be presented as resources.
+For a network-based application, object modeling is pretty much more straightforward
+
+There can be many things such as devices, managed entities, routers, modems, etc. 
+For simplicity sake, we will consider only two resources i.e.
+
+Devices
+Configurations
+
+
+
+2. **Create Model URIs**
+
+These resource URIs are endpoints for RESTful services.
+
+In our application, a device is a top-level resource. And configuration is sub-resource under the device. Let’s write down the URIs.
+
+/devices
+/devices/{id}
+ 
+/configurations
+/configurations/{id}
+ 
+/devices/{id}/configurations
+/devices/{id}/configurations/{id}
+
+
+Notice that these URIs do not use any verb or operation. It’s crucial not to include any verb in URIs. URIs should all be nouns only.
+
+3. **Determine Representations**
+
+Now when resource URIs have been decided, let’s work on their representations. Mostly representations are defined in either XML or JSON format.
+
+**Collection of Device Resource**
+
+When returning a collection resource, include only the most important information about resources. This will keep the size of payload small, and so will improve the performance of REST APIs.
+
+<devices size="2"> 
+
+ <device id="12345"> 
+        <link rel="self" href="/devices/12345"/>
+        <deviceFamily>apple-es</deviceFamily> 
+</device> 
+
+  <device id="556677"> 
+        <link rel="self" href="/devices/556677"/>
+        <deviceFamily>apple-es</deviceFamily> 
+</device> 
+
+</devices>
+
+
+**Single Device Resource**
+
+Opposite to collection URI, here include complete information of a device in this URI. Here, also include a list of links for sub-resources and other supported operations. This will make your REST API HATEOAS driven.
+
+<device id="12345"> 
+    <link rel="self" href="/devices/12345"/>
+ 
+    <id>12345</id> 
+    <deviceFamily>apple-es</deviceFamily> 
+
+<configurations size="2">
+        <link rel="self" href="/configurations" />
+ 
+        <configuration id="42342">
+            <link rel="self" href="/configurations/42342" />
+        </configuration>
+ <method href="/devices/12345/exec-rpc" rel="rpc"/> 
+    <method href="/devices/12345/synch-config"rel="synch device configuration"/> 
+</device>
+
+**Configuration Resource Collection**
+
+Similar to device collection representation, create configuration collection representation with only minimal information.
+
+**Single Configuration Resource**
+
+Now, single configuration resource representation must have all possible information about this resource – including relevant links.
+<configuration id="42342">
+    <link rel="self" href="/configurations/42342" />
+    <content><![CDATA[...]]></content>
+    <status>active</status>
+    <link  rel="raw configuration content" href="/configurations/42342/raw" /> 
+</configuration>
+
+**Configuration Resource Collection Under Single Device**
+
+<configurations size="2">
+    <link rel="self" href="/devices/12345/configurations" />
+ 
+    <configuration id="53324">
+        <link rel="self" href="/devices/12345/configurations/53324" />
+        <link rel="detail" href="/configurations/53324" />
+    </configuration>
+ 
+    <configuration id="333443">
+        <link rel="self" href="/devices/12345/configurations/333443" />
+        <link rel="detail" href="/configurations/333443" />
+    </configuration>
+</configurations>
+
+Notice that this subresource collection has two links. One for its direct representation inside sub-collection i.e. /devices/12345/configurations/333443 and other pointing to its location in primary collection i.e. /configurations/333443.
+
+Having two links is essential as you can provide access to a device- specific configuration in a more unique manner, and you will have the ability to mask some fields (if design requires it), which shall not be visible in a secondary collection.
+
+
+**Resource URIs are all nouns.**
+**URIs are usually in two forms – collection of resources and singular resource.**
+**Collection may be in two forms primary collection and secondary collection. Secondary collection is sub-collection from a primary collection only.**
+**Each resource/collection contain at least one link i.e. to itself.**
+**Collections contain only most important information about resources.**
+**To get complete information about a resource, you need to access through its specific resource URI only.**
+**Representations can have extra links (i.e. methods in single device). Here method represent a POST method. You can have more attributes or form links in altogether new way also.**
+**We have not talked about operations on these resources yet.**
+
+
+
+4.** Assign HTTP Methods**
+
+So our resource URIs and their representation are fixed now. Let’s decide the possible operations in the application and map these operations on resource URIs. A user of our network application can perform browse, create, update, or delete operations. So let’s assign them.
+
+**Browse all devices or configurations [Primary Collection]**
+
+HTTP GET /devices
+HTTP GET /configurations
+
+**If the collection size is large, you can apply paging and filtering as well. e.g., Below requests will fetch the first 20 records from collection.**
+
+HTTP GET /devices?startIndex=0&size=20
+HTTP GET /configurations?startIndex=0&size=20
+
+
+**Browse all devices or configurations [Secondary Collection]**
+HTTP GET /devices/{id}/configurations
+It will be mostly a small size collection – so no need to enable filtering or soring here.
+
+**Browse single device or configuration [Primary Collection]**
+To get the complete detail of a device or configuration, use GET operation on singular resource URIs.
+
+HTTP GET /devices/{id}
+HTTP GET /configurations/{id}
+
+Browse single device or configuration [Secondary Collection]
+HTTP GET /devices/{id}/configurations/{id}
+
+
+Subresource representation will be either same as or a subset of primary presentation.
+
+
+**Create a device or configuration**
+
+Create is not idempotent operation, and in HTTP protocol – POST is also not idempotent. So use POST.
+
+HTTP POST /devices
+HTTP POST /configurations
+
+
+Please note that request payload will not contain any id attribute, as the server is responsible for deciding it. The response to create request will look like this:
+
+HTTP/1.1 201 Created
+Content-Type: application/xml
+Location: http://example.com/network-app/configurations/678678
+ 
+<configuration id="678678">
+    <link rel="self" href="/configurations/678678" />
+    <content><![CDATA[...]]></content>
+    <status>active</status>
+    <link  rel="raw configuration content" href="/configurations/678678/raw" /> 
+</configuration>
+
+
+**Update a device or configuration**
+Update operation is an idempotent operation and HTTP PUT is also is idempotent method. So we can use PUT method for update operations.
+
+HTTP PUT /devices/{id}
+HTTP PUT /configurations/{id}
+
+PUT response may look like this.
+
+HTTP/1.1 200 OK
+Content-Type: application/xml
+ 
+<configuration id="678678">
+    <link rel="self" href="/configurations/678678" />
+    <content><![CDATA[. updated content here .]]></content>
+    <status>active</status>
+    <link  rel="raw configuration content" href="/configurations/678678/raw" /> 
+</configuration>
+
+
+**Remove a device or configuration**
+Removing is always a DELETE operation.
+
+HTTP DELETE /devices/{id}
+HTTP DELETE /configurations/{id}
+
+A successful response SHOULD be 202 (Accepted) if resource has been queues for deletion (async operation), or 200 (OK) / 204 (No Content) if resource has been deleted permanently (sync operation).
+
+
+**Applying or Removing a configuration from a device**
+
+In a real application, you will need to apply the configuration on the device – OR you may want to remove the configuration from the device (not from the primary collection). You shall use PUT and DELETE methods in this case, because of its idempotent nature.
+
+//Apply Configuration on a device
+HTTP PUT /devices/{id}/configurations       
+ 
+//Remove Configuration on a device  
+HTTP DELETE /devices/{id}/configurations/{id}    
+
+5. **More Actions**
+
+So far, we have designed only object models, URIs and then decided HTTP methods or operations on them. You need to work on other aspects of the application as well:
+
+1) Logging
+2) Security
+3) Discovery etc.
+
+In the next article, we will create this application in java to get a more detailed understanding.
 
 
 -------------------------------------------------------
