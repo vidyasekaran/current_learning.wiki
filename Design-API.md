@@ -92,6 +92,56 @@ Use “verb” to denote controller archetype.
 http://api.example.com/cart-management/users/{id}/cart/checkout
 http://api.example.com/song-management/users/{id}/playlist/play
 
+
+**Consistency is the key**
+
+Use consistent resource naming conventions and URI formatting for minimum ambiguily and maximum readability and maintainability. You may implement below design hints to achieve consistency:
+
+1.** Use forward slash (/) to indicate hierarchical relationships**
+
+The forward slash (/) character is used in the path portion of the URI to indicate a hierarchical relationship between resources. e.g.
+
+http://api.example.com/device-management
+http://api.example.com/device-management/managed-devices
+
+2. **Do not use trailing forward slash (/) in URIs**
+
+http://api.example.com/device-management/managed-devices/
+http://api.example.com/device-management/managed-devices 	/*This is much better version*/
+
+3. **Use hyphens (-) to improve the readability of URIs**
+
+http://api.example.com/inventory-management/managed-entities/{id}/install-script-location  //More readable
+http://api.example.com/inventory-management/managedEntities/{id}/installScriptLocation  //Less readable
+
+4. **Do not use underscores ( _ )**
+
+To avoid this confusion, use hyphens (-) instead of underscores ( _ ).
+
+http://api.example.com/inventory-management/managed-entities/{id}/install-script-location  //More readable
+http://api.example.com/inventory_management/managed_entities/{id}/install_script_location  //More error prone
+
+5. **Use lowercase letters in URIs**
+
+When convenient, lowercase letters should be consistently preferred in URI paths.
+
+RFC 3986 defines URIs as case-sensitive except for the scheme and host components. e.g.
+
+http://api.example.org/my-folder/my-doc  //1
+HTTP://API.EXAMPLE.ORG/my-folder/my-doc  //2
+http://api.example.org/My-Folder/my-doc  //3
+In above examples, 1 and 2 are same but 3 is not as it uses My-Folder in capital letters.
+
+6. **Do not use file extentions**
+
+File extensions look bad and do not add any advantage. Removing them decreases the length of URIs as well. No reason to keep them.
+http://api.example.com/device-management/managed-devices.xml  /*Do not use it*/
+http://api.example.com/device-management/managed-devices 	/*This is correct URI*/
+
+
+
+
+
 -------------------------------------------------------
 
 # Excerpts from Rest API design rule book
