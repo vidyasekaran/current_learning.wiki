@@ -1,5 +1,11 @@
-https://www.youtube.com/watch?v=_YlYuNMTCc8
+file:///E:/techbooks/REST%20API%20Design%20Rulebook%20(%20PDFDrive%20).pdf
 
+Excerpts of book REST API rule book is below.
+
+
+
+
+https://www.youtube.com/watch?v=_YlYuNMTCc8 - experts below
 API - a function that external people can call, and it is just a contract not how you are going to do it but what it is doing to do.
 
 API have function name, parameters, return type and exceptions it can throw.
