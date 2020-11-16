@@ -225,3 +225,21 @@ D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter
 Execution time in milliseconds : 408
 
 You can see significant decrease in execution time.
+
+
+# Native Compilation Tuning
+
+-XX:CompileThreashold =n
+
+
+Find out default copiler threashold
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 02\PerformanceExample1\src>jinfo -flag CompileThreshold 11188
+-XX:CompileThreshold=10000
+
+
+Decrease compiler threshold
+
+java -XX:CICompilerCount=6 -XX:CompileThreshold=1000 -XX:+PrintCompilation  Main 1500
+
+Execution time in milliseconds : 404  (lower than 408 which is for CompileThreshold=10000)
