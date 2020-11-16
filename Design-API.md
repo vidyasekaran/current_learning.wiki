@@ -1,9 +1,14 @@
 # REST Architectural Constraints
 
-https://restfulapi.net/rest-architectural-constraints/
+Below excerts are from URL : https://restfulapi.net/
 
-# Architectural Constraints
----------------------------
+https://restfulapi.net/rest-architectural-constraints/
+https://restfulapi.net/security-essentials/
+
+# What is REST - REST is acronym for Representational State Transfer. It is architectural style for distributed hypermedia systems and was first presented by Roy Fielding in 2000 in his famous dissertation.
+
+# Rest Constraints - Rest Architectural Constraints
+---------------------------------------------------
 
 **REST defines 6 architectural constraints which make any web service – a true RESTful API.**
 
@@ -11,11 +16,9 @@ https://restfulapi.net/rest-architectural-constraints/
 
 **Keyword :** One uri, HATEOAS
 
-
 2. **Client Server** - Servers and clients may also be replaced and developed independently, as long as the interface between them is not altered.
 
 **Keyword :** Contract based interface, Loose Coupling.
-
 
 3. **StateLess** - No client context shall be stored on the server between requests. The client is responsible for managing the state of the application.
 Server will treat every request as new. No session, no history.
@@ -27,18 +30,68 @@ Server will treat every request as new. No session, no history.
 
 **Keyword :**  - Scalability, Performance.
 
-
 5. **Layered **  - REST allows you to use a layered system architecture where you deploy the APIs on server A, and store data on server B and authenticate requests in Server C, for example. A client cannot ordinarily tell whether it is connected directly to the end server or an intermediary along the way.
-
-
 
 6. **On demand code ** (optional) - Well, this constraint is optional. Most of the time, you will be sending the static representations of resources in the form of XML or JSON. But when you need to, you are free to return executable code to support a part of your application, e.g., clients may call your API to get a UI widget rendering code. It is permitted.
 
 "All the above constraints help you build a truly RESTful API, and you should follow them. Still, at times, you may find yourself violating one or two constraints. Do not worry; you are still making a RESTful API – but not “truly RESTful.”
 
 
+# Rest Resource Naming Guide 
 
-# 
+**REST APIs use Uniform Resource Identifiers (URIs) to address resources**. REST API designers should create URIs that convey a **REST API’s resource model** to its potential client developers. When resources are named well, an API is intuitive and easy to use. If done poorly, that same API can feel difficult to use and understand.
+
+The constraint of a **uniform interface **is partially addressed by the combination of URIs and HTTP verbs and using them in line with the standards and conventions.
+
+**In REST**, primary data representation is called **Resource**. Having a strong and consistent REST resource naming strategy – will prove one of the best design decisions in the long term.
+
+**A resource can be a singleton or a collection.** - For example, “customers” is a collection resource and “customer” is a singleton resource (in a banking domain). We can identify “customers” collection resource using the URI “/customers”. We can identify a single “customer” resource using the URI “/customers/{customerId}”.
+
+**A resource may contain sub-collection resources** also. For example, sub-collection resource “accounts” of a particular “customer” can be identified using the URN “/customers/{customerId}/accounts” (in a banking domain). Similarly, a singleton resource “account” inside the sub-collection resource “accounts” can be identified as follows: “/customers/{customerId}/accounts/{accountId}”.
+
+# REST Resource Naming Best Practices - Use nouns to represent resources
+
+**RESTful URI should refer to a resource that is a thing (noun) instead of referring to an action (verb)** because nouns have properties which verbs do not have – similar to resources have attributes. Some examples of a resource are:
+
+For more clarity, let’s divide the resource archetypes into four categories (document, collection, store and controller) **and then you should always target to put a resource into one archetype and then use it’s naming convention consistently**. For uniformity’s sake, resist the temptation to design resources that are hybrids of more than one archetype.
+
+
+# A REST API is composed of 4 distinct resource archetypes: document, collection, store and controller.
+
+1. **document**  - A document resource is a singular concept that is akin to an object instance or database record. In REST, you can view it as a single resource inside resource collection. 
+
+**Use “singular” name to denote document resource archetype.**
+
+http://api.example.com/device-management/managed-devices/{device-id}
+http://api.example.com/user-management/users/{id}
+http://api.example.com/user-management/users/admin
+
+2. **Collection** - A **collection resource is a server-managed directory of resources**. Clients may propose new resources to be added to a collection. However, it is up to the collection to choose to create a new resource or not. A collection resource chooses what it wants to contain and also decides the URIs of each contained resource.
+
+**Use the “plural” name to denote the collection resource archetype**.
+
+http://api.example.com/device-management/managed-devices
+http://api.example.com/user-management/users
+http://api.example.com/user-management/users/{id}/accounts
+
+
+3. **Store ** - A store is a client-managed resource repository. A store resource lets an API client put resources in, get them back out, and decide when to delete them. A store never generates new URIs. Instead, each stored resource has a URI. The URI was chosen by a client when it was initially put into the store.
+
+Use “plural” name to denote store resource archetype.
+
+http://api.example.com/song-management/users/{id}/playlists
+
+4. **Controller** - A controller resource models a procedural concept. Controller resources are like executable functions, with parameters and return values; inputs and outputs.
+
+Use “verb” to denote controller archetype.
+
+http://api.example.com/cart-management/users/{id}/cart/checkout
+http://api.example.com/song-management/users/{id}/playlist/play
+
+-------------------------------------------------------
+
+# Excerpts from Rest API design rule book
+------------------------------------------
 
 
 -------------------------------------------------------
