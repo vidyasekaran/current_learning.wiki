@@ -456,4 +456,57 @@ Content-Type: text/html
 
 Like GET, a HEAD request message may contain headers but no body
 
+**Rule: PUT must be used to both insert and update a stored resource**
+
+**Rule: PUT must be used to update mutable resources**
+Clients must use the PUT request method to make changes to resources. The PUT request message may include a body that reflects the desired changes.
+
+**Rule: POST must be used to create a new resource in a collection**
+
+**Rule: POST must be used to execute controllers**
+
+**Rule: DELETE must be used to remove a resource from its parent**
+
+**Rule: OPTIONS should be used to retrieve metadata that describes a resource’s available interactions**
+Clients may use the OPTIONS request method to retrieve resource metadata that includes an Allow header value. For example:
+Allow: GET, PUT, DELETE
+
+Response Status Codes
+
+Table 3-1. Response status code categories
+
+**Category        Description**
+-------------------------------------------------------------------------------
+**1xx:**          Informational Communicates transfer protocol-level information.
+**2xx:**          Success Indicates that the client’s request was accepted successfully.
+**3xx:**          Redirection Indicates that the client must take some additional action in order to complete their request.
+**4xx:**          Client Error This category of error status codes points the finger at clients.
+**5xx:**          Server Error The server takes responsibility for these error status codes.
+
+
+**HTTP response success code summary**
+
+**Code Name Meaning**
+200 OK Indicates a nonspecific success
+201 Created Sent primarily by collections and stores but sometimes also by controllers, to indicate that a new resource has been created
+202 Accepted Sent by controllers to indicate the start of an asynchronous action
+204 No Content Indicates that the body has been intentionally left blank
+301 Moved Permanently Indicates that a new permanent URI has been assigned to the client’s requested resource
+303 See Other Sent by controllers to return results that it considers optional
+304 Not Modified Sent to preserve bandwidth (with conditional GET)
+307 Temporary Redirect Indicates that a temporary URI has been assigned to the client’s requested resource
+
+**Code Name Meaning**
+400 Bad Request Indicates a nonspecific client error
+401 Unauthorized Sent when the client either provided invalid credentials or forgot to send them
+402 Forbidden Sent to deny access to a protected resource
+404 Not Found Sent when the client tried to interact with a URI that the REST API could not map to a resource
+405 Method Not Allowed Sent when the client tried to interact using an unsupported HTTP method
+406 Not Acceptable Sent when the client tried to request data in an unsupported media type format
+409 Conflict Indicates that the client attempted to violate resource state
+412 Precondition Failed Tells the client that one of its preconditions was not met
+415 Unsupported Media Type Sent when the client submitted data in an unsupported media type format
+500 Internal Server Error Tells the client that the API is having problems of its own
+
+
 
