@@ -256,7 +256,9 @@ Execution time in milliseconds : 404  (lower than 408 which is for CompileThresh
 
 - Memory is divided into Stack - Heap - and MetaSpace
 
-how variable scoping works - in  below code for all variables it goes into the stack in LIFO - when JVM encounters } then all variables pertaining to that function is removed.
+how variable scoping works - Only primitives are stored in stack and too local variables.
+
+in  below code for all **local variables** it goes into the stack in LIFO - when JVM encounters } then all variables pertaining to that function is removed.
 
 public class main{
  p s v main(String args[])
@@ -272,4 +274,81 @@ public class main{
    return newValue;
  }
 }
+
+# How Heap Works
+
+Objects are stored in heap 
+
+**One heap is shared across all the threads and the number of stacks one for each thread**
+
+**Refer below the primitive is stored in Stack and pointer to heap if its an Object here String and Value stored in heap **
+**and also the pointer "name" is stored in Stack.**
+
+int age =21;
+String name="Hello";
+
+Stack  |	|
+       |	|  
+name --|------->|   String | Hello
+       |	|
+age=21 |	|
+
+**Java Memory - The Rules**
+
+**Objects are stored on the heap**
+**Variables are a reference to the object**
+**Local variables are stored on the stack**
+
+
+
+public static void main(String args[]){
+
+	List<String> myList = new ArrayList<String>();  --> Actual myList is stored in heap and reference pointer in Stack
+	myList.add("one");
+	printList(myList);
+}
+
+public static void printList(List<String> data){        --> data refeence is stored in stack and it points to already available myList
+	S.o.p(data);
+
+	String value = data.get(0);                     --> value ref created in stack points to myList String("one")
+	data.add("Four");
+	S.o.p(value);
+}
+
+# Pass by value means what?
+
+
+
+**what happens when we create a method and pass object as argument**
+
+Pass a value as method argument copies the value of the varible . this is know as passing variable by value.
+
+public static void main(String args[]){
+    
+    int localValue=5;                    -- stored in stack as localValue=5
+    calculate(localValue);
+    S.o.p(localValue);    -- print 5
+}
+
+public static void calculate(int calcValue){
+
+	calcValue = calcValue * 100;    -- stored in stack as calcValue =500
+}
+
+# Pass Object as parameter 
+
+For objects passed into methods, the REFERENCE to the object is passed by value
+
+public static void main(String args[]){
+
+	Customer c = new Customer("Sally");   - customer object and string created in heap; a reference is created in stack "c"
+	rename(c);	- object pass by value -   a new reference is copied from already existing in stack and it points to customer object in heap
+	s.o.p(c.getName());                  - prints  "diane".
+}
+
+public static void rename(Customer cust){
+	cust.setName("diane");                    -- creates a new string "diane" and older is releived for gc and cust points to this..cust poped from stack on completion of funtion.
+}
+
 
