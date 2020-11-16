@@ -71,7 +71,9 @@ http://api.example.com/user-management/users/admin
 **Use the “plural” name to denote the collection resource archetype**.
 
 http://api.example.com/device-management/managed-devices
+
 http://api.example.com/user-management/users
+
 http://api.example.com/user-management/users/{id}/accounts
 
 
