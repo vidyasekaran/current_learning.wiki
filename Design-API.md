@@ -384,11 +384,6 @@ So far, we have designed only object models, URIs and then decided HTTP methods 
 In the next article, we will create this application in java to get a more detailed understanding.
 
 
-# REST API Security Essentials
-
-https://restfulapi.net/security-essentials/
--------------------------------------------------------
-
 # Excerpts from Rest API design rule book
 ------------------------------------------
 
