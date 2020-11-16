@@ -8,6 +8,9 @@ In spring boot project create "application-test.yml"  or "application-qa.yml"
 
 Put common properties  in common yml and specific ones in other profiles.
 
+you can pass profiles as part of java command line as below.
+java -jar spring-boot-config-0.0.1-SNAPSHOT.jar --spring.profiles.active=test
+
 application-test.yml
 my:
   greeting: helloworld from test
