@@ -63,7 +63,9 @@ For more clarity, let’s divide the resource archetypes into four categories (d
 **Use “singular” name to denote document resource archetype.**
 
 http://api.example.com/device-management/managed-devices/{device-id}
+
 http://api.example.com/user-management/users/{id}
+
 http://api.example.com/user-management/users/admin
 
 2. **Collection** - A **collection resource is a server-managed directory of resources**. Clients may propose new resources to be added to a collection. However, it is up to the collection to choose to create a new resource or not. A collection resource chooses what it wants to contain and also decides the URIs of each contained resource.
