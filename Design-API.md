@@ -7,10 +7,10 @@ https://restfulapi.net/security-essentials/
 
 **What is REST - REST is acronym for Representational State Transfer.** It is architectural style for distributed hypermedia systems and was first presented by Roy Fielding in 2000 in his famous dissertation.
 
-# Rest Constraints - Rest Architectural Constraints
+Rest Constraints - Rest Architectural Constraints
 ---------------------------------------------------
 
-**REST defines 6 architectural constraints which make any web service – a true RESTful API.**
+REST defines 6 architectural constraints which make any web service – a true RESTful API.
 
 1. **Uniform Interface** - A resource should have only one logical URI, and that should provide a way to fetch related or additional data. It is better to synonymize a resource with a web page. Any single resource should not be too large and contain each and everything in its representation. Whenever relevant, a resource should contain links (HATEOAS) pointing to relative URIs to fetch related information.
 
