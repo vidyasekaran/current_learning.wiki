@@ -16,6 +16,8 @@ This API is supposed to list all the tweets published by the authenticated user 
 
 All the Twitter APIs are secured for legitimate access with OAuth 1.0 (which is discussed in detail in Chapter 6). Even with proper access credentials, you can’t invoke the API as you wish. Twitter enforces a **rate limit ** on each API call: within a given time window, **you can only invoke a Twitter API a fixed number of times.** This precaution is required for all public-facing APIs to minimize any **possible denial of service (**DoS**) attacks (flooding).** In addition to securing and rate-limiting its APIs, Twitter also closely monitors them. Twitter API Health (https://dev.twitter.com/status) shows the current status of each API. Security, rate limiting (**throttling**), and monitoring are key aspects of a managed business API. It also must have the ability to scale up and down for high availability based on traffic.
 
+Rate limiting is used to control the amount of incoming and outgoing traffic to or from a network. For example, let's say you are using a particular service's API that is configured to allow 100 requests/minute. If the number of requests you make exceeds that limit, then an error will be triggered.
+
 Life-cycle management is another key differentiator between a naked API and a managed API. A managed API has a life cycle from its creation to its retirement. A typical API life cycle might flow through Created, Published, Deprecated, and Retired stages, as illustrated in Figure 1-3. To complete each life-cycle stage, there can be a checklist to be verified. For example, to promote an API from Created to Published, you need to make sure the API is secured properly, the documentation is ready, throttling rules are enforced, and so on. A naked business API, which only worries about business functionalities, can be turned into a managed API by building these quality-of-service aspects around it.
 
 https://helpx.adobe.com/coldfusion/api-manager/throttling-and-rate-limiting.html
@@ -263,5 +265,107 @@ call history, but it should not do so without a request from the corresponding u
 call history, this can be detected by proper audit trails. Audit trails also play a vital role in fraud detection. An
 administrator must define fraud-detection patterns, and the audit logs should be evaluated in near real time. Complex
 event processing is a popular technique used for fraud detection.
+
+
+# Security Patterns
+
+Patterns provide solutions for common problems in a way similar to sharing industry best practices. Having a broader
+understanding of security patterns can help you design solutions. The solutions proposed in security patterns are
+widely recognized and well tested; hence you need not worry about reinventing the wheel.
+
+
+**Direct Authentication Pattern** - An API can be open for anonymous access or protected for limited/restricted access. If it’s anonymous, you need not
+worry about authentication. Twitter API version 1.0 had a couple of open APIs. The https://api.twitter.com/1/ statuses/public_timeline.json API, which returned the public timeline of a given Twitter user, was an open API. 
+
+From version 1.1 onward, all Twitter APIs were made protected. If you make a public API open, be sure you enforce
+proper rate limits. Otherwise, this could be an invaluable source to carry out a DoS attack.
+
+A public API can be secured for authentication with HTTP Basic/Digest Authentication. Chapter 3 digs into more
+about HTTP Basic/Digest Authentication. Until then, it’s a way of accessing a protected API by sending a username
+and a password in the HTTP Authorization header, along with the API invocation request. The limitation here is, you
+need to own and maintain the user base or the user store. In other words, if your API is available for public access,
+you also need to have a registration process to bring users into the system, and you own and maintain that user store.
+HTTP Basic Authentication won’t work in a federated scenario where you want to give access to the users not owned
+by you. This pattern of authentication is known as Direct Authentication.
+
+Both public and private APIs can be secured with HTTP Basic/Digest Authentication. The difference is in the
+deployment, where you carry out the authentication check. In the case of a public API, you should carry out the
+authentication check inside the demilitarized zone (DMZ).
+
+In Figure 2-5, there are three firewalls used to overcome the challenge of enabling access to the user store or the
+LDAP from the DMZ. It’s a best practice to not to put any databases or user stores into the DMZ. The figure introduces
+another secured zone called the yellow zone. The user store is inside the yellow zone, which is protected by two
+firewalls. One firewall is between the DMZ and the yellow zone, and it only allows inbound connections from the API
+gateway in the DMZ to the yellow zone. The other one is between the green zone and the yellow zone. This only allows
+inbound connections from the green zone to the yellow zone. With this approach, you share the same user store,
+having both internal corporate users and external users, with the two API gateways in the DMZ and the green zone.
+But you never let a connection propagate from the DMZ to the green zone except through ports 80 and 443 to access
+the application server. The actual API implementation is hosted in the application server.
+
+Note A DMZ is a physical or logical separation between the internal network and the services exposed for a larger,
+untrusted environment—usually the Internet. In a typical setup, the DMZ has two firewalls: one between the DMZ and the
+public Internet and the other between the DMZ and the internal network (LAN).
+
+
+**Managing Credentials** 
+
+In a system protected with HTTP Basic Authentication, you need to be concerned about the confidentiality of
+credentials. Credentials can be leaked at two stages: while in transit and at rest. To secure credentials in transit,
+you must use an encrypted channel. For API calls carrying user credentials, you can use HTTP over TLS (HTTPS).
+Securing the API call isn’t sufficient. A system is secured only to the level of the strength of its weakest link. You also
+need to think about how the API gateway connects to the user store. In the case of LDAP, you should use LDAP over
+TLS (LDAPS); and in the case of JDBC, you should use JDBC over TLS.
+
+How do you store passwords? Ideally, passwords should only be known by the owners. They should not even be
+known by system administrators or people having full access to the system—at the database level. Passwords can be
+encrypted and stored in the user store. That prevents any attacker from getting access to the user store and seeing user
+credentials. But system administrators would be able to see passwords in cleartext, given that they have access to the
+key used to encrypt passwords. Using one-way hashing can prevent this. With hashing, you can pick whatever hashing
+algorithm you need and apply it to the password in cleartext. That results in a fixed-length hash, which isn’t reversible.
+In other words, given the hash and the hashing algorithm, you can’t derive the password. Also note that hashing
+doesn’t involve a key.
+How does this make your password safe? Anyone having access to the user store can see the hashes, but they can
+never derive passwords from them. Keep in mind—you can’t log in with a hashed password. But is this safe enough?
+A hacker who has access to the user store can still replace the hashed password with a hash calculated with a 
+cleartext known to the attacker. Then the attacker can log in to the corresponding account with the cleartext known to
+him or her—because it’s verified against the hash value the attacker replaced in the database.
+Hashing alone is never safe. Whenever you store anything in cleartext as a hashed value, you need to store it as
+a salted hash. In cryptography, a salt comprises random bits that are used as one of the inputs to a key-derivation
+function. The other input is usually a password or a passphrase in cleartext. The application calculates the hash
+value of both the password in cleartext and the salt value and stores the salted hash in the database. The application
+also has to store the salt value. As a best practice, the salt value should be kept secret, separate from the password
+database. When a user enters their password for login, the application retrieves the salt value, calculates the hash over
+both the salt and the entered password, and matches the result with the hash value stored in the password database.
+If a hacker has access to the database and replaces the user’s password with a hash value of a cleartext password
+known to the attacker, the password verification will fail, because the hash isn’t calculated with the password alone.
+It's from both the password and the salt value. In this case, if the hacker wants to gain access to user accounts, they
+must break into the database, which stores salt values as well. The bottom line is, hashing alone is never secure, and
+salted hashing is much more secure—but all that makes it is harder to break.
+
+
+
+**Biometric Authentication**
+
+
+**Sealed Green Zone Pattern**
+
+
+**Least Common Mechanism Pattern**
+
+
+**Brokered Authentication Pattern**
+
+
+# **Policy-Based Access Control Pattern**
+
+
+
+# Threat Modeling
+
+
+
+
+
+
 
 
