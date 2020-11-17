@@ -415,5 +415,5 @@ java -XX:MaxHeapSize=600m -XX:+UnlockDiagnosticVMOptions -XX:+PrintFlagsFinal
 
 You can lower your heap size by using this command (-XX:MaxHeapSize=600m ) and test if your application is running perfectly.
 
-# If you get out of memory error it means memory leak in program
-
+# If you get out of memory error it means memory leak in program (We figure out how fast memory fills and come up with intialheapsize)
+java -XX:InitialHeapSize=1g -XX:+PrintStringTableStatistics -XX:StringTableSize=120121 Main
