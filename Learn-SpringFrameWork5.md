@@ -55,3 +55,10 @@ https://www.javaguides.net/2018/06/spring-dependency-injection-via-setter.html
 
 By Constructor
 https://www.javaguides.net/2018/06/spring-dependency-injection-via.html
+
+
+# Annotations
+
+@ConditionalOnClass
+@ConditionaOnMissingBean
+
