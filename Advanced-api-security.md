@@ -731,7 +731,11 @@ security problems. All of the patterns are derived from the concepts and theorie
 
 **Direct Authentication with the Trusted Subsystem Pattern**
 
+Suppose a medium-scale enterprise has a limited number of RESTful APIs. Company employees are allowed to access these APIs via a single web application while they’re behind the company firewall. All user data is stored in a Microsoft Active Directory, and the web application is connected to it to authenticate users. The web application passes the logged-in user’s identifier to the back-end APIs, and it retrieves data related to the user.
+The problem is straightforward, and Figure 14-1 illustrates the solution. You need to use some kind of directauthentication pattern. User authentication happens at the front-end web application, and once the user is authenticated, the web application needs to access the back-end APIs. The catch here is that the web application passes the logged-in user’s identifier to the API. That implies that the APIs can be invoked in a user-aware manner by
+the web application.
 
+You need to worry not about authenticating the end user to the back-end API, but about authenticating them to the web application. This is the Trusted Subsystem pattern. The web application acts as the trusted subsystem. In such a scenario, the best way to secure APIs is through Transport Layer Security (TLS) mutual authentication. All requests generated from the web application are secured with TLS mutual authentication. In some scenarios, there is a resistance to using TLS due to the overhead it adds. In such cases, in a controlled environment, security between the application server and the container that hosts APIs can be achieved at the network level. Network-level security must provide the assurance that no component other than the web application server can talk to the container that hosts the APIs.
 
 
 **Single Sign-On with the Delegated Access Control Pattern**
