@@ -187,8 +187,81 @@ There are also DoS attacks carried out against JSON vulnerabilities. CVE-2013-02
 a carefully crafted JSON message can be used to trigger the creation of arbitrary Ruby symbols or certain internal
 objects, to result in a DoS attack.
 
+# Security Controls
+
+The CIA triad (**confidentiality, integrity, and availability**) is one of the core principles of information security. **In**
+**achieving CIA, authentication, authorization, nonrepudiation, and auditing play a vital role**
+
+# Authentication
+
+Authentication is the process of validating user-provided credentials to prove that users are who they claim to be.
+It can be single factor or multifactor. **Something you know, something you are, and something you have** are the
+well-known three factors of authentication. For multifactor authentication, a system should use a combination
+of at least two factors. Combining two techniques that fall under the same category isn’t considered multifactor
+authentication. For example, entering a username and a password and then a PIN number isn’t considered
+multifactor authentication.
+
+■ Note Google two-step verification falls under multifactor authentication. First you need to provide a username and a
+password (something you know), and then a PIN number is sent to your mobile phone. Knowing the PIN number verifies
+that the registered mobile phone is under your possession: it’s something you have.
+
+**Something You Know Passwords, passphrases, and PIN numbers belong to the category of something you know**
+
+**Something You Have**- **Certificates and smart card-based authentication **fall into the category of something you have. This is a much stronger
+form of authentication than something you know. SSL mutual authentication is the most popular way of securing APIs with client certificates.
 
 
+# Authorization
 
+**Authorization **is the process of validating what actions an authenticated user can perform in the system. Authorization
+happens with the assumption that the user is already authenticated. Discretionary Access Control (DAC) and
+Mandatory Access Control (MAC) are two modes to control access.
+
+**Discretionary Access Control (DAC) vs. Mandatory Access Control (MAC)**
+
+With DAC, the user can be the owner of the data and, at their discretion, can transfer rights to another user. Most
+operating systems support DAC, including Unix, Linux, and Windows. When you create a file in Linux, you can decide
+who should be able to read, write to, and execute it. Nothing prevents you from sharing it with any user or a group of
+users. There is no centralized control—which can easily bring security flaws into the system.
+With MAC, only designated users are allowed to grant rights. Once rights are granted, users can’t transfer them.
+SELinux, Trusted Solaris, and TrustedBSD are some of the operating systems that support MAC. 
+
+
+An authorization table is a three-column table with subject, action, and resource. The subject can be an
+individual user or a group. With access-control lists, each resource is associated with a list, indicating, for each
+subject, the actions that the subject can exercise on the resource. With capabilities, each subject has an associated list
+called a capability list, indicating, for each resource, the actions that the user is allowed to exercise on the resource.
+A locker key can be considered a capability: the locker is the resource, and the user holds the key to the resource. 
+
+At the time the user tries to open the locker with the key, you only have to worry about the capabilities of the key—not
+the capabilities of its owner. An access-control list is resource driven, whereas capabilities are subject driven.
+These three types of representations are very coarse grained. One alternative is to use policy-based access
+control. With **policy-based access control**, you can have authorization policies with fine granularity. In addition,
+capabilities and access-control lists can be dynamically derived from policies. eXtensible Access Control Markup
+Language (XACML) is the de facto standard for policy-based access control.
+
+# Nonrepudiation - Whenever you do a business transaction via an API by proving your identity, later you should not be able to reject it
+or repudiate it. 
+
+**Note** TLS ensures authentication (by verifying the certificates), confidentiality (by encrypting the data with a secret
+key), and integrity (by digesting the data), but not the nonrepudiation. In TLS, the Message Authentication Code (MAC)
+value of the data transmitted is calculated with a shared secret key, known to both the client and the server. Shared keys
+can’t be used to achieve nonrepudiation.
+
+**Digital signatures** provide a strong binding between the user (who initiates the transaction) and the transaction
+the user performs. A key known only to the user should sign the complete transaction, and the server (or the service)
+should be able to verify the signature through a trusted broker that vouches for the legitimacy of the user’s key. This
+trusted broker can be a certificate authority (CA). Once the signature is verified, the server knows the identity of the
+user and can guarantee the integrity of the data. For nonrepudiation purposes, the data must be stored securely for
+any future verification.
+
+
+# Auditing - There are two aspects of auditing: keeping track of all legitimate access attempts, to facilitate nonrepudiation; and
+keeping track of all illegal access attempts, to identify possible threats. There can be cases where you’re permitted to
+access a resource, but it should be with a valid purpose. For example, a mobile operator is allowed to access a user’s
+call history, but it should not do so without a request from the corresponding user. If someone frequently accesses a user’s 
+call history, this can be detected by proper audit trails. Audit trails also play a vital role in fraud detection. An
+administrator must define fraud-detection patterns, and the audit logs should be evaluated in near real time. Complex
+event processing is a popular technique used for fraud detection.
 
 
