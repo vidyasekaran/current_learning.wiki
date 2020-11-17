@@ -597,47 +597,123 @@ In the next chapter, we are going to discuss** HTTP basic and digest authenticat
 
 # Chapter 3: HTTP Basic/Digest Authentication
 
-
+HTTP Basic Authentication and Digest Authentication are popular for protecting resources on the web. Both are
+based on usernames and passwords. HTTP/1.0 includes the specification for the Basic Access Authentication scheme,
+which takes the username and password over the network in cleartext. Hence it isn’t considered to be a secured way
+of authenticating users, unless it’s used over an externally secured system such as Transport Level Security (TLS).
+RFC 2617 defines the specification for HTTP’s authentication framework (the original Basic Access Authentication
+scheme) and Digest Access Authentication, which is based on cryptographic hashes. Unlike Basic Authentication,
+Digest Authentication doesn’t take the user’s password over the wire in cleartext.
 
 
 # Chapter 4 : Mutual Authentication with TLS
 
+Transport Layer Security (TLS) mutual authentication, also known as client authentication or two-way Secure Socket
+Layer (SSL), is part of the TLS handshake process. In one-way TLS, only the server proves its identity to the client; this
+is mostly used in e-commerce to win consumer confidence by guaranteeing the legitimacy of the e-commerce vendor.
+In contrast, mutual authentication authenticates both parties—the client and the server
 
 
 
 # Chapter 5: Identity Delegation
 
+Identity delegation plays a key role in enterprise security. You could be the owner but not the direct consumer of
+the API. There may be a third party who wants to access it on your behalf. Sharing credentials with a third party
+who wants to access a resource you own on your behalf is an anti-pattern. Most web-based applications and APIs
+developed prior to 2006 utilized credential sharing to facilitate identity delegation. Post-2006, many vendors started
+developing their own proprietary ways to address this concern without credential sharing. Yahoo BBAuth, Google
+AuthSub, and Flickr Authentication are some of the implementations that became popular.
+Any identity-delegation model has three main roles: delegator, delegate, and service provider. The delegator owns
+the resource and is also known as the resource owner. The delegate wants to access a service on behalf of the delegator.
+The delegator delegates a limited set of privileges to the delegate to access the service. The service provider hosts the
+protected service and validates the legitimacy of the delegate. The service provider is also known as the resource server.
 
 
 
 # Chapter 6: OAuth 1.0
 
+As discussed in the last section of Chapter 5, OAuth 1.0 was the first step toward the standardization of identity
+delegation. OAuth involves three parties in an identity delegation transaction. The delegator, also known as the user,
+assigns access to his or her resources to a third party. The delegate, also known as the consumer, accesses a resource
+on behalf of its user. The application that hosts the actual resource is known as the service provider. This terminology
+was introduced in the first release of the OAuth 1.0 specification under oauth.net. It changed a bit when the OAuth
+specification was brought into the IETF working group. In OAuth 1.0, RFC 5849, the user (delegator) is known as the
+resource owner, the consumer (delegate) is known as the client, and the service provider is known as
+the server. 
 
 
 
 # Chapter 7: OAuth 2.0
 
-
+OAuth 2.0 is a major breakthrough in identity delegation. It has its roots in OAuth 1.0, but OAuth WRAP primarily
+influenced it. T**he main difference between OAuth 1.0 and 2.0 is that OAuth 1.0 is a standard protocol for identity**
+**delegation, whereas 2.0 is a highly extensible framework.** OAuth 2.0 is already the de facto standard for API security
+and is widely used across leading web sites including Facebook, Google, LinkedIn, Microsoft (MSN, Live), PayPal,
+Instagram, Foursquare, GitHub, Yammer, Meetup, and many more. There is one popular exception: Twitter still uses
+OAuth 1.0. 
 
 
 # Chapter 8: OAuth 2.0 MAC Token Profile
 
+The OAuth 2.0 core specification doesn’t mandate any specific token type. It’s one of the extension points introduced
+in OAuth 2.0. Almost all public implementations use the OAuth 2.0 Bearer Token Profile. This came up with the OAuth
+2.0 core specification, but as an independent profile, documented under RFC 6750. Eran Hammer, who was the lead
+editor of the OAuth 2.0 specification by that time, introduced the MAC Token Profile for OAuth 2.0. (Hammer also
+led the OAuth 1.0 specification.) Since its introduction to the OAuth 2.0 IETF working group in November 2011, the
+MAC Token Profile has made a slow progress. The slow progress was mostly due to the fact that the working group was
+interested in building a complete stack around bearer tokens before moving into another token type. In this chapter,
+we will take a deeper look into the OAuth 2.0 MAC token profile and its applications.
 
 
 # Chapter 9: OAuth 2.0 Profiles
 
+OAuth 2.0 is a framework for delegated authorization. It doesn’t address all specific enterprise API security use cases.
+The OAuth 2.0 profiles built on top of the core framework work to build a security ecosystem to make OAuth 2.0 ready
+for enterprise grade deployments. OAuth 2.0 introduced two extension points via grant types and token types. The
+profiles for OAuth 2.0 are built on top of this extensibility. This chapter talks about four key OAuth 2.0 profiles for
+token introspection, chained API invocation, dynamic client registration, and token revocation.
 
 
 # Chapter 10: User Managed Access (UMA)
 
-
+User Managed Access (UMA, pronounced “OOH-mah”) is an OAuth 2.0 profile. OAuth 2.0 decouples the resource
+server from the authorization server. UMA takes one step forward: it lets you control a distributed set of resource
+servers from a centralized authorization server. It also enables the resource owner to define a set of policies at the
+authorization server, which can be evaluated at the time a client is granted access to a protected resource. This
+eliminates the need for the resource owner’s presence to approve access requests from arbitrary clients or requesting
+parties. The authorization server can make the decision based on the policies defined by the resource owner.
 
 # Chapter 11: Federation
 
+Recent research performed by Quocirca confirms that many businesses now have more external users who interact
+with enterprise applications than internal ones. In Europe, 58% of businesses transact directly with users from other
+firms and/or consumers. In the UK alone, the figure is 65%.
+If you look at recent history, most enterprises today grow via acquisitions, mergers, and partnerships. In the
+United States alone, the volume of mergers and acquisitions totaled $865.1 billion in the first nine months of 2013,
+according to Dealogic. That’s a 39 percent increase over the same period of the previous year, and the highest
+nine-month total since 2008. What does this mean for API security? It indicates that you need to have the ability to
+deal with multiple heterogeneous security systems across borders
 
+**Enabling Federation**
+
+Federation, in the context of API security, is about propagating user identities across distinct identity-management
+systems or distinct enterprises. Let’s start with a simple use case where you have an API exposed to your partners.
+How would you authenticate users from different partners? These users belong to the external partners and are
+managed by them. HTTP Basic Authentication won’t work. You don’t have access to the external users’ credentials
+and, at the same time, you don’t dare expose an LDAP or a JDBC connection outside your firewall to external parties.
+Asking for usernames and passwords simply doesn’t work in a federation scenario. Would OAuth 2.0 work? To access
+an API secured with OAuth, the client must present an access token issued by the owner of the API. Users from
+external parties have to authenticate first with the OAuth authorization server and then obtain an access token.
+Neither the Authorization Code grant type nor the Implicit grant type mandates how to authenticate users at the
+authorization server. It’s up to the authorization server to decide. If the user is local to the authorization server, then
+it can use a username and password or any other direct authentication protocol. If the user is from an external entity,
+then you have to use some kind of brokered authentication.
 
 # Chapter 12: OpenID Connect
 
+OpenID Connect was ratified as a standard by its membership on February 26, 2014. OpenID Connect provides a
+lightweight framework for identity interactions in a RESTful manner. It was developed under the OpenID Foundation
+and has its roots in OpenID, but it was greatly affected by OAuth 2.0.
 
 
 
@@ -647,6 +723,58 @@ In the next chapter, we are going to discuss** HTTP basic and digest authenticat
 
 # Chapter 14: Patterns and Practices
 
+
+Chapter 2 touched on some of the key patterns surrounding API security. This chapter expands on that discussion
+with more concrete details. Here we present ten API security patterns to address the ten most common enterprise
+security problems. All of the patterns are derived from the concepts and theories discussed in previous chapters.
+
+
+**Direct Authentication with the Trusted Subsystem Pattern**
+
+
+
+
+**Single Sign-On with the Delegated Access Control Pattern**
+
+
+
+
+**Single Sign-On with the Integrated Windows Authentication Pattern**
+
+
+
+
+**Identity Proxy with the Delegated Access Control Pattern**
+
+
+
+
+**Delegated Access Control with the JSON Web Token Pattern**
+
+
+
+
+**Nonrepudiation with the JSON Web Signature Pattern**
+
+
+
+
+**Chained Access Delegation Pattern**
+
+
+
+
+**Trusted Master Access Delegation Pattern**
+
+
+
+
+**Resource Security Token Service (STS) with the Delegated Access Control Pattern**
+
+
+
+
+**Delegated Access Control with the Hidden Credentials Pattern**
 
 
 
