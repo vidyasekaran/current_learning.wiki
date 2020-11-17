@@ -351,4 +351,44 @@ public static void rename(Customer cust){
 	cust.setName("diane");                    -- creates a new string "diane" and older is releived for gc and cust points to this..cust poped from stack on completion of funtion.
 }
 
+# Chapter 9 : MetaSpace and internal JVM memory optimizations
+
+Metaspace - contain detail about which code need to be converted to byte code and to native code. Metaspace is out of reach for us.
+static primitive is stored in metaspace where as static object is stored in heap but reference to it is stored in metaspace.
+
+static int globalvar =3       - stored in metaspace
+static Map<String,String> settings = new HashMap<String,String>  - map is stored in heap and setting pointer is stored in metaspace.
+
+**Note: Object from the heap which are referenced from metaspace is never garbage collected.**
+
+Metaspace is accessed by all.
+
+# Are objects always stored in heap?
+
+Java dont give a control for us to create object in stack or heap , but  JVM can store object in stack if it feels object is not shared between different
+methods.
+
+# String Pool  and intern (deduplicate string object)
+
+String one="hello"
+String two="hello"
+
+System.out.println(one.equals(two)) -- true
+System.out.println(one == two)  -- true
+
+Integer i=76;
+String three = i.toString();
+
+System.out.println(three.equals(four)); -- true
+System.out.println(three == four);   -- false
+
+Integer i=76;
+String three = i.toString().intern()
+
+System.out.println(three.equals(four)); -- true
+System.out.println(three == four);   -- true
+
+
+
+
 
