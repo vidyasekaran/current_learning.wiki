@@ -120,9 +120,72 @@ corrupt the shared state, it can then corrupt all the other components that depe
 
 
 
+# Confidentiality, Integrity, Availability (CIA)
+
+Confidentiality, integrity, and availability are three key factors used in benchmarking information systems security, as
+discussed next.
+
+**Confidentiality** - 
+
+**Confidentiality -** Confidentiality means protecting data from unintended recipients, both at rest and in transit. You achieve confidentiality by protecting transport channels and storage with encryption. For APIs, where the transport channel is HTTP, you can use Transport Level Security (TLS), which is HTTPS. For storage, you can use disk-level encryption or application-level encryption. Channel encryption or transport-level encryption isn’t 100% secure. In contrast, there is message-level encryption, which happens at the application level and has no dependency on the transport channel.
+If you secure data with message-level encryption, then you can use HTTP as the transport channel. Transport-level encryption only provides point-to-point protection and truncates from where the connection ends. As soon as data leaves the transport channel, it’s no longer secured. At the same time, when you connect to an API gateway through a proxy, the data could be in cleartext while inside the proxy.
+
+A TLS connection from the client to the gateway can be established in two ways: either with SSL bridging or with SSL tunneling. Almost all proxy servers support both modes. For a highly secured deployment, SSL tunneling is recommended. In **SSL bridging** (see Figure 2-1), **the initial connection truncates from the proxy server, and a new connection to the gateway is established from there.** That means the data is in cleartext in the proxy server. Any intruder who can plant malware in the proxy server can intercept traffic that passes through.** With SSL tunneling **(see Figure 2-2), the **proxy server facilitates creating a direct channel between the client machine and the gateway**. The data flow through this channel is invisible to the proxy server.
+
+Message-level encryption, on the other hand, is independent from the underlying transport. It’s the application developers’ responsibility to encrypt and decrypt messages. Because this is application specific, it hurts interoperability and builds tight couplings between the sender and the receiver. Each has to know how to encrypt/decrypt data beforehand—which will not scale up in a distributed system. To overcome this challenge, there have
+been some concentrated efforts to build standards around message-level encryption. XML Encryption is one such effort, led by the W3C. It standardizes how to encrypt an XML payload. Similarly, the IETF JavaScript Object Signing and Encryption (JOSE) working group is in the process of building a set of standards for JSON payloads. JSON Web Encryption and JSON Web Signature are discussed in Chapter 13.
+
+Transport-level security encrypts the entire message. Because it relies on the underlying channel for protection, application developers have no control over which part of the data to encrypt and which part not to. Partial encryption isn’t supported by transport-level security, but it is supported by message-level security. The Table 2-1 summarizes the key differences between transport-level security and message-level security.
+
+**Table 2-1. Transport-Level Security vs. Message-Level Security**
+
+Transport-Level Security               Message-Level Security
+Relies on the underlying transport     No dependency on the underlying transport
+Point-to-point                         End-to-end
+Partial encryption not supported       Partial encryption supported
+High performance                       Relatively less performance
+
+■ Note Secure Socket Layer (SSL) and Transport Layer Security (TLS) are often used interchangeably, but in pure
+technical terms they aren’t the same. TLS is the successor of SSL 3.0. TLS 1.0, which is defined under the IETF RFC
+2246, is based on the SSL 3.0 protocol specification, which was published by Netscape. The differences between TLS 1.0
+and SSL 3.0 aren’t dramatic, but they’re significant enough that TLS 1.0 and SSL 3.0 don’t interoperate.
 
 
+**Integrity** - Integrity is a guarantee of data’s correctness and trustworthiness and the ability to detect any unauthorized modifications. It ensures that data is **protected from unauthorized or unintentional alteration, modification, or**deletion**. The way to achieve integrity is twofold: **preventive measures and detective measures**. Both measures have to take care of data in transit as well as data at rest.
 
+To prevent data from alteration while in transit, you should use a **confidential channel** that only intended parties can read.** TLS is the recommended approach for transport-level encryption**. **TLS itself has a way of detecting data**modifications**. It sends a **message-authentication code** in each message from the **initial handshake**, **which can be**verified by the receiving party to make sure the data has not been modified while in transit**. For **data at rest**, you can**calculate the message digest periodically and keep it in a secured place**. **The audit logs, which can be altered by an**
+**intruder to hide suspicious activities, need to be protected for integrity.**
+
+■ **Note** : HTTP Digest Authentication with the quality of protection (**qop**) value set to **auth-int** can be used to protect
+messages for integrity. Chapter 3 discusses HTTP Digest Authentication in depth.
+
+**Availability** - 
+
+Making a system available for legitimate users to access all the time is the ultimate goal of any system design. Security
+isn’t the only aspect to look into, but it plays a major role in keeping the system up and running. The goal of the
+security design should be to make the system highly available by protecting it from illegal access attempts. Doing so is
+extremely challenging. Attacks, especially on a public API, can vary from an attacker planting malware in the system to
+a highly organized distributed denial of service (DDoS) attack.
+
+DDoS attacks are hard to eliminate fully, but with a careful design they can be minimized to reduce their impact.
+In most cases, DDoS attacks must be detected at the network perimeter level—so, the application code doesn’t need
+to worry too much. But vulnerabilities in the application code can be exploited to bring a system down. The research
+paper “A New Approach towards DoS Penetration Testing on Web Services” by Christian Mainka, Juraj Somorovsky,
+Jorg Schwenk, and Andreas Falkenberg (https://www.nds.rub.de/media/nds/veroeffentlichungen/2013/07/19/
+ICWS_DoS.pdf) discusses eight types of DoS attacks that can be carried out against SOAP based APIs with XML
+payloads
+
+
+Most of these attacks can be prevented at the application level. For CPU- or memory-intensive operations, you
+can keep threshold values. For example, to prevent a coercive parsing attack, the XML parser can enforce a limit on
+the number of elements. Similarly, if your application executes a thread for a longer time, you can set a threshold and
+kill it. Aborting any further processing of a message as soon as it’s found to be not legitimate is the best way to fight
+against DoS attacks. This also highlights the importance of having authentication/authorization checks closest to the
+entry point of the system.
+
+There are also DoS attacks carried out against JSON vulnerabilities. CVE-2013-0269 explains a scenario in which
+a carefully crafted JSON message can be used to trigger the creation of arbitrary Ruby symbols or certain internal
+objects, to result in a DoS attack.
 
 
 
