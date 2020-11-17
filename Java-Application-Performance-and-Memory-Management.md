@@ -390,5 +390,30 @@ System.out.println(three == four);   -- true
 
 
 
+# Jvm Tuning - Flags
 
+Tuning the size of string pool
+
+program for benchmark
+
+List<String> pool=new ArrayList<String>()
+for (int i=0;i<100000;i++)
+ 
+
+
+java -XX:+PrintStringTableStatistics -XX:StringTableSize=120121 Main
+
+For programs having intensive string usage increasing the StringTableSize improves the performance
+
+
+# Prints all options - check to see Heap Size here
+java -XX:+UnlockDiagnosticVMOptions -XX:+PrintFlagsFinal
+
+
+# Setting a heap size
+java -XX:MaxHeapSize=600m -XX:+UnlockDiagnosticVMOptions -XX:+PrintFlagsFinal
+
+You can lower your heap size by using this command (-XX:MaxHeapSize=600m ) and test if your application is running perfectly.
+
+# If you get out of memory error it means memory leak in program
 
