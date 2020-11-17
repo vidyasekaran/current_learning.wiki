@@ -14,14 +14,13 @@ curl https://api.twitter.com/1.1/statuses/home_timeline.json
 This API is supposed to list all the tweets published by the authenticated user and his or her followers. If you just invoke it, it returns an error code, specifying that the request isn’t authenticated:
 {"errors":[{"message":"Bad Authentication data","code":215}]}
 
-All the Twitter APIs are secured for legitimate access with OAuth 1.0 (which is discussed in detail in Chapter 6). Even with proper access credentials, you can’t invoke the API as you wish. Twitter enforces a **rate limit ** on each
-API call: within a given time window, **you can only invoke a Twitter API a fixed number of times.** This precaution is required for all public-facing APIs to minimize any **possible denial of service (DoS) attacks (flooding).** In addition to securing and rate-limiting its APIs, Twitter also closely monitors them. Twitter API Health (https://dev.twitter.com/status) shows the current status of each API. Security, rate limiting (throttling), and monitoring are key aspects of a managed business API. It also must have the ability to scale up and down for high availability based on traffic.
+All the Twitter APIs are secured for legitimate access with OAuth 1.0 (which is discussed in detail in Chapter 6). Even with proper access credentials, you can’t invoke the API as you wish. Twitter enforces a **rate limit ** on each API call: within a given time window, **you can only invoke a Twitter API a fixed number of times.** This precaution is required for all public-facing APIs to minimize any **possible denial of service (**DoS**) attacks (flooding).** In addition to securing and rate-limiting its APIs, Twitter also closely monitors them. Twitter API Health (https://dev.twitter.com/status) shows the current status of each API. Security, rate limiting (**throttling**), and monitoring are key aspects of a managed business API. It also must have the ability to scale up and down for high availability based on traffic.
 
 Life-cycle management is another key differentiator between a naked API and a managed API. A managed API has a life cycle from its creation to its retirement. A typical API life cycle might flow through Created, Published, Deprecated, and Retired stages, as illustrated in Figure 1-3. To complete each life-cycle stage, there can be a checklist to be verified. For example, to promote an API from Created to Published, you need to make sure the API is secured properly, the documentation is ready, throttling rules are enforced, and so on. A naked business API, which only worries about business functionalities, can be turned into a managed API by building these quality-of-service aspects around it.
 
 https://helpx.adobe.com/coldfusion/api-manager/throttling-and-rate-limiting.html
 
-Api throttling rules: Throttling is a process that is used to control the usage of APIs by consumers during a given period. You can define throttling at the application level and API level. Throttling limit is considered as cumulative at API level. For example, you can limit the number of total API requests as 10000/day.
+**Api throttling rules**: Throttling is a process that is **used to control the usage of APIs by consumers during a given period**. You can define throttling at the **application level and API level**. Throttling limit is considered as **cumulative at API level**. For example, you can limit the number of total API requests as **10000/day**.
 
 **Summary**
 
@@ -79,7 +78,7 @@ are **all insider attacks**. **Both Snowden and Bradley Manning were insiders wh
 from external intruders; but approximately **60% to 80% of network misuse incidents originate from inside the network**,
 according to the Computer Security Institute (CSI) in San Francisco.
 
-**Security by Obscurity** : **Kerckhoffs, Principle1 emphasizes that a system should be secured by its design, not because the design is unknown**
+**Security by Obscurity** : **Kerckhoffs, Principle emphasizes that a system should be secured by its design, not because the design is unknown**
 **to an adversary**.** Microsoft’s NTLM design was kept secret for some time**, but at the point (to support interoperability
 between Unix and Windows) Samba engineers reverse-engineered it, they discovered **security vulnerabilities caused**
 **by the protocol design itself**. **In a proper security design, it’s highly recommended not to use any custom-developed**
@@ -89,8 +88,8 @@ forum. Every time you have to deviate from a standard, should think twice—or m
 # Design Principles
 
 Jerome Saltzer and Michael Schroeder produced one of the most widely cited research papers in the information
-security domain.2 The paper, “The Protection of Information in Computer Systems,” put forth eight design principles
-for securing information in computer systems, as described in the following sections.
+security domain.2 The paper, “**The Protection of Information in Computer Systems,” put forth eight design principles**
+**for securing information in computer systems, as described in the following sections**.
 
 **Least Privilege** - The principle of least privilege states that an entity **should only have the required set of permissions** to perform the
 **actions for which they are authorized, and no more**. Permissions can be added as needed and should be revoked when no longer in use. 
@@ -99,8 +98,8 @@ This limits the damage that can result from an accident or error.
 **Fail-Safe Defaults** - **This principle highlights the importance of making a system safe by default**. A user’s default access level to any
 resource in the system should be “**denied**” unless they’ve been granted a “**permit**” explicitly. The **Java Security Manager implementation** follows this **principle—once engaged**, **none of the components in the system can perform **any privileged operations **unless explicitly permitted**.
 
-**Economy of Mechanism**- **This principle highlights the value of simplicity**. The design should be as simple as possible. All the component
-interfaces and the interactions between them should be simple enough to understand.
+**Economy of Mechanism**- **This principle highlights the value of simplicity**. The design should be as simple as possible. **All the component**
+**interfaces and the interactions between them should be simple enough to understand**.
 
 **Complete Mediation **- With complete mediation, a** system should validate access rights to all its resources to ensure that they’re allowed**.
 Most systems do this once at the entry point to **build a cached permission matrix**. Each subsequent operation validates the resource permission 
@@ -115,6 +114,10 @@ against the **permission matrix**. If the access level to a** given resource is 
 
 **Least Common Mechanism -** The principle of least common mechanism concerns **the risk of sharing state among different components**. If one can
 corrupt the shared state, it can then corrupt all the other components that depend on it. 
+
+**Psychological Acceptability** - The principle of psychological acceptability states that** security mechanisms should not make the resource more**
+**difficult to access than if the security mechanisms were not present**. Microsoft introduced **Information Cards** in 2006 as a new paradigm for **authentication to fight against phishing**. But the **user experience was bad**, with a high setup cost, for people who were addicted to username/password-based authentication. It went down in history as another **unsuccessful initiative from Microsoft**
+
 
 
 
