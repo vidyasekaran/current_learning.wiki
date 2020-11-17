@@ -242,6 +242,31 @@ control. With **policy-based access control**, you can have authorization polici
 capabilities and access-control lists can be dynamically derived from policies. eXtensible Access Control Markup
 Language (XACML) is the de facto standard for policy-based access control.
 
+
+These three types of representations are very coarse grained. One alternative is to use policy-based access
+control. With policy-based access control, you can have authorization policies with fine granularity. In addition,
+capabilities and access-control lists can be dynamically derived from policies. eXtensible Access Control Markup
+Language (XACML) is the de facto standard for policy-based access control.
+
+XACML provides a reference architecture (see Figure 2-4), a request response protocol, and a policy language.
+Under the reference architecture, it talks about a Policy Administration Point (PAP), a Policy Decision Point (PDP),
+a Policy Enforcement Point (PEP), and a Policy Information Point (PIP). This is a highly distributed architecture in
+which none of the components are tightly coupled with each other. The PAP is the place where you author policies.
+The PDP is the place where policies are evaluated. While evaluating policies, if there is any missing information that
+can’t be derived from the XACML request, the PDP calls the PIP. The role of the PIP is to feed the PDP any missing
+information, which can be user attributes or any other required details. The policy is enforced through the PEP, which
+sits between the client and the service and intercepts all requests. From the client request, it extracts certain attributes
+such as the subject, the resource, and the action; then it builds a standard XACML request and calls the PDP. Then it
+gets a XACML response from the PDP. That is defined under the XACML request/response model. The XACML policy
+language defines a schema to create XACML policies for access control.
+
+
+**Note** With the increasing popularity and adaptation of APIs, it becomes crucial for XACML to be easily understood
+in order to increase the likelihood it will be adopted. XML is often considered too verbose. Developers increasingly
+prefer a lighter representation using JSON, the JavaScript Object Notation. The profile “Request / Response Interface
+Based on JSON and HTTP for XACML 3.0” aims at defining a JSON format for the XACML request and response.
+See https://www.oasis-open.org/committees/document.php?document_id=47775.
+
 # Nonrepudiation - Whenever you do a business transaction via an API by proving your identity, later you should not be able to reject it
 or repudiate it. 
 
@@ -342,29 +367,285 @@ It's from both the password and the salt value. In this case, if the hacker want
 must break into the database, which stores salt values as well. The bottom line is, hashing alone is never secure, and
 salted hashing is much more secure—but all that makes it is harder to break.
 
-
-
 **Biometric Authentication**
+
+Biometric authentication implements the Direct Authentication pattern. Let’s take a fingerprint time-clock attendance
+recorder as an example (see Figure 2-6). This scans the user’s fingerprint and calls an API at the backend system to
+authenticate the user. Once the user is authenticated, the recorder has to update another backend system with the date
+and the time. This also can be done in a single step. The fingerprint scanner directly calls the API of the time-recording
+system with the fingerprint. The fingerprint goes as binary data on the wire. When it hits the API gateway, it extracts
+the fingerprint and calls the API of the biometric system to validate the fingerprint. If all goes well, the user’s time is
+recorded, and the user is granted access to the building.
+
+To prevent any sort of spoofing between the fingerprint scanner and the biometric system, you need to make
+sure the channel between the scanner and the API gateway, as well as the channel between the API gateway and the
+biometric system, are on TLS. The API gateway should connect to a biometric database or to a biometric system to
+complete the authentication process. There are vendors who specifically focus on building biometric systems for
+authentication, and they do expose APIs that other systems can call.
 
 
 **Sealed Green Zone Pattern**
 
+In Figure 2-5, given the way the deployment is layered, the DMZ has an open connection to the green zone via ports
+80/443. Some system administrators are extremely strict about connections between the DMZ and the green zone,
+whereas others don’t worry about opening ports 443 and 80 to the green zone. For extremely tight security, you should
+not open any inbound ports to the green zone. That leaves you with a challenge: how do you access any services
+running in the green zone from the DMZ?
+In Figure 2-7, no ports are open toward the green zone. That restricts anyone from making connections into the
+green zone. To facilitate communication between API gateway in the DMZ and the application server in the green
+zone, you use a message broker. The message broker has a queue, and whenever the API gateway gets a request, it
+authenticates the request first and publishes the message into the queue. The application server from the green zone
+subscribes to the same queue to receive messages. This is possible because it’s okay to open outbound connections
+from the green zone to the DMZ. A similar channel is used to send back the responses to the API gateway in the DMZ
+
 
 **Least Common Mechanism Pattern**
+
+In Figure 2-5, both the internal and external user accounts are in the same user store. It’s always recommended that
+you keep external user accounts in a different user store. Ideally, this should be a separate physical user store, as in
+Figure 2-7. Then you don’t need a connection between the green zone and the yellow zone, because you can keep
+the user store with internal users in the green zone. The principle of least common mechanism concerns the risk of
+sharing infrastructure among different components. 
 
 
 **Brokered Authentication Pattern**
 
+Password-based authentication only facilitates the Direct Authentication pattern, where you need to have control
+over the user store under you. Certificate-based authentication supports both the Direct Authentication pattern as
+well as the Brokered Authentication pattern. In direct authentication, each user in your system has a certificate stored
+in the user store against their name. Once the validation process (or the handshake) in SSL mutual authentication is
+completed, the system checks whether it has a user with that given certificate. The system looks for each individual
+certificate during the authentication process. With the Brokered Authentication pattern, you don’t need to look for
+each individual certificate. You only go through the validation process in SSL mutual authentication and then check
+whether the CA that signed the client certificate is trusted. If the certificate is from a trusted CA, the system lets the
+user in. Figure 2-8 illustrates the Brokered Authentication pattern with certificates.
+
+
 
 # **Policy-Based Access Control Pattern**
 
+The deployment in Figure 2-9 illustrates how to enforce XACML-based authorization on APIs. Just as with
+authentication, for external inbound calls, you also need to enforce authorization checks in the DMZ. That makes sure
+only legitimate requests pass through to the green zone.
+
+The request from the end user hits the API gateway first and completes the authentication process to identify the
+user who invokes the API. Then it creates a XACML request using the identified user as the subject, the context
+of the API as the resource, and the HTTP method as the action, and calls the XACML PDP. The XACML PDP evaluates
+the request against the policies loaded from the XACML Policy Store. After the evaluation, it returns the decision in a
+XACML response.
+
+Listing 2-1. Sample XACML Request
+
+<Request>
+ <Attributes Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject">
+ <Attribute AttributeId="urn:oasis:names:tc:xacml:1.0:subject:subject-id">
+ <AttributeValue
+ DataType=http://www.w3.org/2001/XMLSchema#string>foo</AttributeValue>
+ </Attribute>
+ <Attributes>
+ <Attributes Category="urn:oasis:names:tc:xacml:3.0:attribute-category:action">
+ <Attribute AttributeId="urn:oasis:names:tc:xacml:1.0:action:action-id">
+ <AttributeValue
+ DataType="http://www.w3.org/2001/XMLSchema#string">GET</AttributeValue>
+ </Attribute>
+ </Attributes>
+
+<Attributes Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource">
+ <Attribute AttributeId="urn:oasis:names:tc:xacml:1.0:resource:resource-id">
+ <AttributeValue
+ DataType="http://www.w3.org/2001/XMLSchema#string">
+ http://api.gateway/bar
+ </AttributeValue>
+ </Attribute>
+ </Attributes>
+</Request>
+
+Listing 2-2 shows a sample XACML response generated from the XACML PDP. The result is “Permit”.
+Listing 2-2. Sample XACML Response
+<Response>
+ <Result>
+ <Decision>Permit</Decision>
+ </Result>
+</Response>
+
+Listing 2-3 shows the sample XACML policy corresponding to the previous XACML request and response. The
+policy returns “Permit” for any user doing a GET on http://api.gateway/bar. All other actions will be denied.
+
+Listing 2-3. Sample XACML Policy
+<Policy>
+ <Target>
+ <AnyOf>
+ <AllOf>
+ <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+ <AttributeValue
+ DataType="http://www.w3.org/2001/XMLSchema#string">
+ http://api.gateway/bar</AttributeValue>
+ <AttributeDesignator MustBePresent="false"
+ Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource"
+ AttributeId="urn:oasis:names:tc:xacml:1.0:resource:resource-id"
+ DataType=http://www.w3.org/2001/XMLSchema#string />
+ </Match>
+ </AllOf>
+ </AnyOf>
+ </Target>
+ <Rule RuleId="permit_rule" Effect="Permit">
+ <Target>
+ <AnyOf>
+ <AllOf>
+ <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+ <AttributeValue
+ DataType="http://www.w3.org/2001/XMLSchema#string">
+ GET</AttributeValue>
+
+<AttributeDesignator MustBePresent="false"
+ Category="urn:oasis:names:tc:xacml:3.0:attribute-category:action"
+ AttributeId="urn:oasis:names:tc:xacml:1.0:action:action-id"
+ DataType=http://www.w3.org/2001/XMLSchema#string />
+ </Match>
+ </AllOf>
+ </AnyOf>
+ </Target>
+ </Rule>
+ <Rule RuleId="deny_rule" Effect="Deny">
+ </Rule>
+</Policy>
+
+When you’re building authorization policies, there are two main concepts you should take into consideration:
+the principle of least privilege and segregation of duties. When giving users access rights to resources in the system,
+you should give them only the bare minimum set of permissions to perform the expected actions, and no more.
+With segregation of duties, you need to make sure the ability to complete a critical task is divided between more
+than one person. For example, the person responsible for adding users to the system should be different from the
+person responsible for approving such actions. Being compliant with these two concepts will minimize security
+vulnerabilities that could creep into the system due to human errors.
+
+■ Note Everything discussed so far has been related to direct access control. There is another derivation from this:
+delegated access control. OAuth is the de facto standard for delegated access control. Chapter 7 talks more about OAuth
+and how XACML can be integrated with it. Delegated access control is all about giving someone else access to a resource
+you own so that they can perform actions on your behalf.
 
 
 # Threat Modeling
 
+Threat modeling is a methodical, systematic approach to identifying possible security threats and vulnerabilities in a
+system deployment. First you need to identify all the assets in the system. Assets are the resources you have to protect
+from intruders. These can be user records/credentials stored in an LDAP, data in a database, files in a file system, CPU
+power, memory, network bandwidth, and so on. Identifying assets also means identifying all their interfaces and the
+interaction patterns with other system components. For example, the data stored in a database can be exposed in
+multiple ways. Database administrators have physical access to the database servers. Application developers have
+JDBC-level access, and end users have access to an API.
+
+Once you identify all the assets in the system to be protected and all the related interaction patterns, you need to
+list all possible threats and associated attacks. Threats can be identified by observing interactions, based on the CIA
+triad. In Figure 2-10, you see three communication links or interactions. From the application server to the database
+is a JDBC connection. A third party can eavesdrop on that connection to read or modify the data flowing through it.
+That’s a threat. How does the application server keep the JDBC connection username and password? If they’re kept
+in a configuration file, anyone having access to the application server’s file system can find them and then access the
+database over JDBC. That’s another threat. The JDBC connection is protected with a username and password, which
+can potentially be broken by carrying out a brute-force attack. Another threat.
+
+Administrators have direct access to the database servers. How do they access the servers? If access is open for
+SSH via username/password, then a brute-force attack is likely a threat. If it’s based on SSH keys, where those keys are
+stored? Are they stored on the physical personal machines of administrators or uploaded to a key server? Losing SSH
+keys to an intruder is another threat. How about the ports? Have you opened any ports to the database servers, where
+some intruder can telnet and get control or carry out an attack on an open port to exhaust system resources? Can
+the physical machine running the database be accessed from outside the corporate network? Is it only available over
+VPN? All these questions lead you to identifying possible threats against the database server.
+
+End users have access to the data via the API. This is a public API, which is exposed from the corporate firewall.
+A brute-force attack is always a threat if the API is secured with HTTP Basic/Digest Authentication. Having broken the
+authentication layer, anyone could get free access to the data. Another possible threat is an attacker getting access to
+the confidential data that flows through the transport channels. Executing a man-in-the-middle attack can do this.
+DoS is also a possible threat. An attacker can send carefully crafted, malicious, extremely large payloads to exhaust
+server resources.
+
+STRIDE is a popular technique to identify threats associated with a system in a methodical manner. STRIDE
+stands for Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Escalation of privileges.
+Table 2-2 compares STRIDE with the security properties discussed at the start of the chapter.
+
+**Table 2-2. Security Properties vs. Threats**
+
+**Security Properties             Threats**
+---------------------------------------------
+Authentication                  Spoofing
+Integrity                       Tampering
+Nonrepudiation                  Repudiation
+Confidentiality                 Information disclosure
+Availability                    Denial of service
+Authorization                   Escalation of privileges
+
+Once you’ve identified all the possible threats and associated attacks, you can start planning attacks. This
+requires tooling support. You have to identify what tools would be used to carry out a brute-force attack, a DoS attack,
+and so on. Once the test matrix is planned against all possible threats, you can begin executing. At the end of the test,
+you can identify all possible vulnerabilities in your system. Then you need to think about countermeasures to
+mitigate them.
+
+Threat modeling is an exercise that must be carried out against any serious enterprise deployment before moving
+to production. A proper threat-modeling exercise includes business analysts, solution architects, system architects,
+developers, and testers. Each one has a role to play. The challenge faced by the moderator is to capture all the bits
+and pieces, resolve any contradictions, and come up with all possible data-flow diagrams. A single missing data-flow
+diagram could easily put your company on the news the day after you move to production—which could result in a
+huge loss in customer confidence.
+
+**Summary**
+
+This chapter focused on building a solid foundation for the rest of the book by introducing core security principles.
+It covered **security principles, design challenges, security patterns and best practices, security properties, and**
+**threat-modeling techniques**.
+
+In the next chapter, we are going to discuss** HTTP basic and digest authentication** as means of securing APIs for legitimate access.
+
+
+# Chapter 3: HTTP Basic/Digest Authentication
 
 
 
+
+# Chapter 4 : Mutual Authentication with TLS
+
+
+
+
+# Chapter 5: Identity Delegation
+
+
+
+
+# Chapter 6: OAuth 1.0
+
+
+
+
+# Chapter 7: OAuth 2.0
+
+
+
+
+# Chapter 8: OAuth 2.0 MAC Token Profile
+
+
+
+# Chapter 9: OAuth 2.0 Profiles
+
+
+
+# Chapter 10: User Managed Access (UMA)
+
+
+
+# Chapter 11: Federation
+
+
+
+# Chapter 12: OpenID Connect
+
+
+
+
+# Chapter 13: JWT, JWS, and JWE
+
+
+
+# Chapter 14: Patterns and Practices
 
 
 
