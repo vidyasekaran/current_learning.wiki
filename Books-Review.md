@@ -122,6 +122,96 @@ say about Jenkinsfiles throughout the book.
 
 ----------------------
 
+Book 3: Production-Ready Microservices: Building Standardized Systems Across an Engineering Organization
+
+**Chapter 1, Microservices**, is an introduction to microservices. It covers
+the basics of microservice architecture, covers some of the details of splitting a monolith into
+microservices, introduces the four layers of a microservice ecosystem, and concludes with a
+section devoted to illuminating some of the organizational challenges and trade-offs that
+come with adopting microservice architecture.
+
+**Chapter 2, Production-Readiness**, the challenges of microservice standardization are
+presented, and the** eight production-readiness standards**, all driven by microservice
+availability, are introduced.
+
+**Chapter 3, Stability and Reliability**, is all about the principles of building stable and reliable
+microservices. The development cycle, deployment pipeline, dealing with dependencies,
+routing and discovery, and stable and reliable deprecation and decommissioning of
+microservices are all covered here.
+
+**Chapter 4, Scalability and Performance**, narrows in on the requirements for building scalable
+and performant microservices, including knowing the growth scales of microservices, using
+resources efficiently, being resource aware, capacity planning, dependency scaling, traffic
+management, task handling and processing, and scalable data storage.
+
+
+**Chapter 5, Fault Tolerance and Catastrophe-Preparedness,** covers the principles of building
+fault-tolerant microservices that are prepared for any catastrophe, including common
+catastrophes and failure scenarios, strategies for failure detection and remediation, the ins and
+outs of resiliency testing, and ways to handle incidents and outages.
+
+**Chapter 6, Monitoring,** is all about the nitty-gritty details of microservice monitoring and how
+to avoid the complexities of microservice monitoring through standardization. Logging,
+creating useful dashboards, and appropriately handling alerting are all covered in this chapter.
+
+
+**Chapter 7, Documentation and Understanding**, which dives into appropriate microservice documentation 
+and ways to increase architectural and operational understanding in development teams and throughout 
+the organization, and also contains practical strategies for implementing production-readiness standards 
+across an engineering organization.
+
+
+There are two appendixes at the end of this book. Appendix A, Production-Readiness 
+Checklist, is the checklist described at the end of Chapter 7, Documentation and
+Understanding, and is a concise summary of all the production-readiness standards that are
+scattered throughout the book, along with their corresponding requirements. Appendix B,
+Evaluate Your Microservice, is a collection of all the “Evaluate Your Microservice” questions
+found in the corresponding sections at the end of Chapters 3-7.
+
+**Appendix A. Production-Readiness Checklist**
+
+This will be a checklist to run over all microservices — manually or in an automated way.
+
+A Production-Ready Service Is Stable and Reliable
+A Production-Ready Service Is Scalable and Performant
+A Production-Ready Service Is Fault Tolerant and Prepared for Any Catastrophe
+A Production-Ready Service Is Properly Monitored
+A Production-Ready Service Is Documented and Understood
+
+**Appendix B. Evaluate Your Microservice
+
+**Stability and Reliability**
+
+**Chapters 3–7 **conclude with a short list of questions associated with the production-readiness standard discussed. The questions are organized by topic, and correspond to the sections within each chapter. All of the questions from each chapter have been collected here for easy reference.
+
+**The Development Cycle**
+
+Does the microservice have a central repository where all code is stored?
+Do developers work in a development environment that accurately reflects the state of production (e.g., that accurately reflects the real world)?
+Are there appropriate lint, unit, integration, and end-to-end tests in place for the microservice?
+Are there code review procedures and policies in place?
+Is the test, packaging, build, and release process automated?
+
+**The Deployment Pipeline**
+
+Does the microservice ecosystem have a standardized deployment pipeline?
+Is there a staging phase in the deployment pipeline that is either full or partial staging?
+What access does the staging environment have to production services?
+Is there a canary phase in the deployment pipeline?
+Do deployments run in the canary phase for a period of time that is long enough to catch any failures?
+Does the canary phase accurately host a random sample of production traffic?
+Are the microservice’s ports the same for canary and production?
+Are deployments to production done all at the same time, or incrementally rolled out?
+Is there a procedure in place for skipping the staging and canary phases in case of an emergency?
+
+Dependencies
+What are this microservice’s dependencies?
+What are its clients?
+How does this microservice mitigate dependency failures?
+Are there backups, alternatives, fallbacks, or defensive caching for each dependency?
+
+
+
 
 
 
