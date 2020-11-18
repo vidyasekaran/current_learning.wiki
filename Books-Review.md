@@ -93,3 +93,30 @@ differentiate Jenkins 2 from “legacy” Jenkins. We’ll quickly survey a new 
 separate your code from Jenkins in a Jenkinsfile, a more structured approach to
 creating workflows with Declarative Pipelines, and an exciting new visual interface
 called Blue Ocean.
+
+The Jenkinsfile
+In Jenkins 2, your pipeline definition can now be separate from Jenkins itself. In past
+versions of Jenkins, your job definitions were stored in configuration files in the
+Jenkins home directory. This meant they required Jenkins itself to be able to see,
+understand, and modify the definitions (unless you wanted to work with the XML
+directly, which was challenging). In Jenkins 2, you can write your pipeline definition
+as a DSL script within a text area in the web interface. However, you can also take the
+DSL code and save it externally as a text file with your source code. This allows you
+to manage your Jenkins jobs using a file containing code like any other source code,
+including tracking history, seeing differences, etc.
+
+The filename that Jenkins 2 expects your job definitions/pipelines to be stored as is
+Jenkinsfile. You can have many Jenkinsfiles, each differentiated from the others by the
+project and branch it is stored with. You can have all of your code in the Jenkinsfile, or
+you can call out/pull in other external code via shared libraries. Also available are DSL
+statements that allow you to load external code into your script (more about these in
+Chapter 6).
+
+**The Jenkinsfile can also serve as a marker file, meaning that if Jenkins sees a**
+**Jenkinsfile as part of your project’s source code, it understands that this is a**
+**project/branch that Jenkins can run.** It also understands implicitly which source control
+management (SCM) project and branch it needs to work with. **It can then load and**
+**execute the code in the Jenkinsfile.** If you are familiar with the build tool Gradle, this
+is similar to the idea of the **build.gradle** file used by that application. I’ll have more to
+say about Jenkinsfiles throughout the book.
+
