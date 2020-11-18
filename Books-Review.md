@@ -1,0 +1,57 @@
+# Book1 : **Pro Continuous Delivery: With Jenkins 2.0**
+
+**What You'll Learn**
+
+Create a highly available, active/passive Jenkins server using CoreOS and Docker, and using Pacemaker and Corosync
+
+Use a Jenkins multi-branch pipeline to automatically perform continuous integration whenever there is a new branch in your source control system
+
+Describe your continuous delivery pipeline with Jenkinsfile
+
+Host Jenkins server on a cloud solution
+
+Run Jenkins inside a container using Docker
+
+Discover how the distributed nature of Git and the “merge before build” feature of Jenkins can be used to implement gated check-in
+
+Implement a scalable build farm using Docker and Kubernetes
+
+Who This Book Is For
+
+You have experience implementing continuous integration and continuous delivery using Jenkins freestyle Jobs and wish to use the new **Pipeline as a Code feature** introduced in Jenkins 2.0
+
+Your source code is on a Git-like version control system (Git, GitHub, GitLab, etc.) and you wish to leverage the advantages of a **multi-branch pipeline** in Jenkins
+
+Your infrastructure is on a Unix-like platform and you wish to create a scalable, distributed build/test farm using Docker or Kubernetes
+You are in need of a highly available system for your Jenkins Server using open source tools and technologies
+
+
+What This Book Covers
+Chapter 1, “Elements of Continuous Delivery.” A short talk on Continuous Delivery and its elements,
+which are the following: importance of branching strategy, manageable and reproducible pipelines,
+scalable build/test infrastructure, fungible build/test environment, and more. All the forthcoming chapters
+(Chapters 2–8) are the practical implementation of the concepts discussed in this chapter.
+Chapter 2, “HA Jenkins Setup Using Pacemaker, Corosync, and DRBD.” A step-by-step guide to
+implement a highly available setup for Jenkins using Pacemaker, Corosync, and DRBD.
+Chapter 3, “HA Jenkins Setup Using CoreOS, Docker, and GlusterFS.” A step-by-step guide to implement
+a highly available setup for Jenkins using CoreOS, Docker and GlusterFS.
+Chapter 4, “Setting Up Jenkins on Docker and Cloud.” A step-by-step guide to install Jenkins on various
+platforms such as Linux (Fedora, Ubuntu), Docker, and Cloud (AWS).
+Chapter 5, “Pipeline As a Code.” The chapter is all about the Jenkins pipeline, Jenkins multibranch
+pipeline, Jenkinsfile, and Jenkins improved integration with GitHub. All this using a practical example that
+involves creating a CI (build-test) pipeline for a Maven project.
+Chapter 6, “Using Containers for Distributed Builds.” A step-by-step guide to creating a scalable build
+farm using Docker alone and using Kubernetes.
+Chapter 7, “Pre-Tested Commits Using Jenkins.” A short note on Pre-tested commits (Gated Check-in)
+along with a step-by-step guide to achieve it using the distributed nature of Git and the “Merge before build
+feature” of Jenkins.
+Chapter 8, “Continuous Delivery Using Jenkins Pipeline.” A step-by-step guide to creating a continuous
+delivery pipeline using Jenkins pipeline Job along with the required DevOps tool chain. All this using a
+practical example that involves creating a CD pipeline for a Maven project
+
+
+Branching Strategy is also covered...
+Has details about Jmeter, Pipeline Code to Perform Static Code Analysis,
+Pipeline Code to Perform Integration Testing,Pipeline Code to Publish Build Artifacts to Artifactory
+
+*******************************************************************************************
