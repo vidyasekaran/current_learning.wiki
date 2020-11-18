@@ -27,6 +27,13 @@ Your source code is on a Git-like version control system (Git, GitHub, GitLab, e
 Your infrastructure is on a Unix-like platform and you wish to create a scalable, distributed build/test farm using Docker or Kubernetes
 You are in need of a highly available system for your Jenkins Server using open source tools and technologies
 
+**Setting Up a Kubernetes Cluster**
+
+There are various platforms on which we can set up Kubernetes. It can be Cloud, On-Premises VMs, and
+even Bare Metal. To keep this demonstration simple, I have chosen to set up Kubernetes on Vagrant. To
+Jenkins it does not matter where and how our Kubernetes Cluster runs.
+
+
 
 What This Book Covers
 Chapter 1, “Elements of Continuous Delivery.” A short talk on Continuous Delivery and its elements,
