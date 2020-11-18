@@ -12,4 +12,4 @@ https://www.baeldung.com/maven-integration-test
 #Load Testing using JMeter
 https://www.youtube.com/watch?v=394RaTosUvM
 
-ProContinous Delivery with Jenkins 2.0 book has details of using JMeter
+
