@@ -417,3 +417,6 @@ You can lower your heap size by using this command (-XX:MaxHeapSize=600m ) and t
 
 # If you get out of memory error it means memory leak in program (We figure out how fast memory fills and come up with intialheapsize)
 java -XX:InitialHeapSize=1g -XX:+PrintStringTableStatistics -XX:StringTableSize=120121 Main
+
+
+# Using a Profiler - used to see underneeth JVM to see whats occuring
