@@ -91,5 +91,38 @@ COPY . .
 CMD [“npm”,”start”]
 
 
+-----------
 
+Docker Performance
+-------------------
+
+use maven dependecny plugin - goal unpack help to cache the jar so if we make  a change to code it won't load again. 
+https://github.com/vidyasekaran/docker-crash-course/tree/master/01-hello-world-rest-api
+
+FROM openjdk:8-jdk-alpine
+ARG DEPENDENCY=target/dependency
+COPY ${DEPENDENCY}/BOOT-INF/lib /app/lib
+COPY ${DEPENDENCY}/META-INF /app/META-INF
+COPY ${DEPENDENCY}/BOOT-INF/classes /app
+ENTRYPOINT ["java","-cp","app:app/lib/*","com.in28minutes.rest.webservices.restfulwebservices.RestfulWebServicesApplication"]
+
+also refer file:///E:/docker_crash_course/Docker-in-Action.pdf
+
+
+How to provide auth for dockerhub in spotify
+
+https://github.com/spotify/docker-maven-plugin
+
+settings.xml file as part of the <servers></servers> block.
+
+<servers>
+  <server>
+    <id>docker-hub</id>
+    <username>foo</username>
+    <password>secret-password</password>
+    <configuration>
+      <email>foo@foo.bar</email>
+    </configuration>
+  </server>
+</servers>
 
