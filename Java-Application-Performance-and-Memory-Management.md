@@ -420,3 +420,32 @@ java -XX:InitialHeapSize=1g -XX:+PrintStringTableStatistics -XX:StringTableSize=
 
 
 # Using a Profiler - used to see underneeth JVM to see whats occuring
+
+
+
+Chapter 14 : Generational Garbage Collection : 
+
+**How the garbage collector works out what is the garbage?**
+
+when gc is running we get less processing power available for our application when gc is taking place, so efficient the gc is 
+lower the application impact. objects no longer reachable are removed is what we call garbage collection. Modern garbage collection algorithms
+know as garbage collectors use a clever mechanism for achieving it. 
+
+# Mark and Sweep
+
+garbage collectors collects the objects which are not eligible for garbage collection and it saves them. More the garbage the gc process is faster
+
+Mark collects live objects and put is in compact memory, while marking takes place application freezes no thread for app allowed , it is stop the world event. Sweep removes un live objects and removes. 
+
+# Why the heap is divided into generations
+
+Gc is efficient only when we have lots of object which are not pointed from stack, meaning lots of objects to garbage collection.
+ So to make GC efficient the heap is dividend into Young and old generation. GC running on young is minor gc and on old major gc (takes more time). Actually the objects swaps between S0 and S1 keep happening through out. Objects surving young garbage collection goes into Old space in heap. 
+
+
+# Internals of young generation
+
+Young generation is dividend into Eden | S0 | S1 - Objects which surive gc goes into S0 on subsequent gc goes to S1. Always S0 or S1 will be empty.Reason for this is the GC need not garbage collection while young generation space. After n number of gc surviving objects get moved into "Older generation"
+where the gc takes long time to get garbage collected.
+
+
