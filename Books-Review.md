@@ -5,6 +5,8 @@
 Create a highly available, active/passive Jenkins server using CoreOS and Docker, and using Pacemaker and Corosync
 
 Use a Jenkins multi-branch pipeline to automatically perform continuous integration whenever there is a new branch in your source control system
+NOTE: Multi-branch pipeline - When you create a new branch on the GitHub repo, Jenkins multibranch pipeline will automatically detect it
+and create a pipeline for it based on the Jenkinsfile. To see this in action, let’s create a new branch on Github.
 
 Describe your continuous delivery pipeline with Jenkinsfile
 
