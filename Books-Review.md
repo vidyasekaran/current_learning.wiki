@@ -64,3 +64,32 @@ Has details about Jmeter, Pipeline Code to Perform Static Code Analysis,
 Pipeline Code to Perform Integration Testing,Pipeline Code to Publish Build Artifacts to Artifactory
 
 *******************************************************************************************
+
+Book 2 : Jenkins 2 Up and Running
+Code Samples for book : https://resources.oreilly.com/examples/0636920064602
+
+What Is Jenkins 2?
+
+Jenkins 1.x versions for some time via plugins. (And, to be clear, Jenkins 2 gains much of its new functionality from major
+updates of existing plugins as well as entirely new plugins.)
+But Jenkins 2 represents more. It represents a shift to focusing on these features as the preferred, core way to
+interact with Jenkins. Instead of filling in web forms to define jobs for Jenkins, users can now write programs 
+using the Jenkins DSL and Groovy to define their pipelines and do other tasks.
+
+DSL here refers to Domain-Specific Language, the “programming language” for
+Jenkins. The DSL is Groovy-based and it includes terms and constructs that
+encapsulate Jenkins-specific functionality. An example is the node keyword that tells
+Jenkins that you will be programmatically selecting a node (formerly “master” or
+“slave”) that you want to execute this part of your program on.
+
+JENKINS AND GROOVY
+Jenkins has included a Groovy engine for a long time. This was used to allow advanced
+scripting operations and to provide access/functionality not available through the web
+interface.
+
+The DSL is a core piece of Jenkins 2. It serves as a building block that makes other
+key user-facing features possible. Let’s look at a few of these features to see how they
+differentiate Jenkins 2 from “legacy” Jenkins. We’ll quickly survey a new way to
+separate your code from Jenkins in a Jenkinsfile, a more structured approach to
+creating workflows with Declarative Pipelines, and an exciting new visual interface
+called Blue Ocean.
