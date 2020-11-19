@@ -77,5 +77,5 @@ scrape_configs:
     - targets: ['127.0.0.1:8080']
 
 3. download promethis which starts at localhost 9090.
-
+4. start up springboot project and hit microservies multiple times Example : http://localhost:8080/message
 4. build and start microservice and go to http://localhost:9090  to view graph.
