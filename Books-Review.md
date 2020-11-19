@@ -256,5 +256,36 @@ You will get a high-level idea of Mesosphere’s DC/OS, Docker Swarm, and Apache
 used to deploy microservices on a larger scale
 
 
+book 5 : OAuth2 in Action
+------------------------------------------
+
+This book is intended to be a comprehensive and thorough treatment of the OAuth 2.0 protocol and many of its surrounding technologies, including OpenID
+Connect and JOSE/JWT. We want you to come away from this book with a deep understanding of what OAuth can do, why it works the way that it does, and how to deploy it properly and securely in an unsafe internet. The target reader for this book is someone who’s probably used OAuth 2.0, or at
+least heard of it, but doesn’t really know how it works or why it works that way.
 
 
+**Chapter 1 **provides an overview of the OAuth 2.0 protocol, as well as the motivation behind its development, including approaches to API security that predates OAuth.
+
+**Chapter 2** goes into depth on the **authorization code grant type, the most common and canonical of OAuth 2.0’s core grant types**.
+
+Chapters **3 through 5 demonstrate how to build a simple but fully functional OAuth 2.0 client, protected resource server, and authorization server**
+(respectively).
+
+**Chapter 6** looks at the variations in the OAuth 2.0 protocol, including grant types other than the authorization code, as well as considerations for native applications.
+
+**Chapters 7** through 9 discuss common vulnerabilities in OAuth 2.0 clients, protected resources, and authorization servers (respectively) and how to prevent them.
+
+**Chapter 10** discusses vulnerabilities and attacks against OAuth 2.0 bearer tokens and authorization codes and how to prevent them.
+
+**Chapter 11** looks at JSON Web Tokens (JWT) and the JOSE mechanisms used in encoding them, as well as token introspection and revocation 
+to complete the token lifecycle.
+
+**Chapter 12 **looks at dynamic client registration and how that affects the characteristics of an OAuth 2.0 ecosystem.
+
+**Chapter 13** looks at how OAuth 2.0 is not an authentication protocol, and then proceeds to show how to build an authentication protocol on top of it using OpenID Connect.
+
+**Chapter 14** looks at the User Managed Access (UMA) protocol built on top of OAuth 2.0 that allows for user-to-user sharing, as well as the HEART and iGov profiles of OAuth 2.0 and OpenID Connect and how these protocols are applied in specific industry verticals.
+
+**Chapter 15** moves beyond the common bearer token of OAuth 2.0’s core specifications and describes how both Proof of Possession (PoP) tokens and TLS token binding work with OAuth 2.0.
+
+**Chapter 16** wraps everything up and directs the reader to how to apply this knowledge going forward, including a discussion of libraries and the wider OAuth 2.0 community.
