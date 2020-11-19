@@ -1,3 +1,64 @@
+# Performance Tuning Microservices
+https://www.youtube.com/watch?v=zjZ7-pmfezE&list=PLUTKeNksL7kp68S3aeTWSdZj2FkKIvZFx
+
+0. HazelCast, springboot, distributed etc
+https://www.javainuse.com/hazelcast
+
+https://hazelcast.com/blog/spring-boot/
+https://hazelcast.com/glossary/distributed-cache/
+
+0.1. Cahcing in Spring boot
+https://howtodoinjava.com/spring-boot2/spring-boot-cache-example/
+https://www.javainuse.com/spring/spring-boot-hazelcast
+
+
+1. **Look at MS code and improve ** - use JVisualVM to monitor, take heap dump and use Eclipse mat to figure out memory leaks and fix
+
+https://github.com/vidyasekaran/current_learning/wiki/Java-Application-Performance-and-Memory-Management
+
+2.** Check Database and see if indexes are in place, how much time it takes (JPA Caching)**
+
+https://vladmihalcea.com/jpa-hibernate-first-level-cache/
+https://www.developer.com/java/using-second-level-caching-in-a-jpa-application.html
+
+Fist level cache in hibernate is enabled by default and you do not need to do anything to get this functionality working. In fact, you can not disable it even forcefully. Similarly, first level cache associated with session object is available only till session object is live. It is available to session object only and is not accessible to any other session object in any other part of application.
+
+https://howtodoinjava.com/hibernate/understanding-hibernate-first-level-cache-with-example/ (Has examples to test)
+
+**Implementing Second Level Cache**
+
+package org.mano.dto;
+@Entity
+@Cacheable(true)
+public class Account{ 
+
+https://howtodoinjava.com/hibernate/how-hibernate-second-level-cache-works/
+It also means that once session factory is closed, all cache associated with it die and cache manager also closed down.
+
+
+Second level cache: This is apart from first level cache which is available to be used globally in session factory scope.
+
+NOTE: you will need to configure  ehCache or any other cache as a Second Level Cache 
+
+Hibernate EhCache Configuration Tutorial
+
+https://howtodoinjava.com/hibernate/hibernate-ehcache-configuration-tutorial/
+
+
+3. In UI if keep showing static data in Screen you use RedisCache or any distributed caches.
+
+https://programmerfriend.com/ultimate-guide-to-redis-cache-with-spring-boot-2-and-spring-data-redis/
+
+4. Improve on the capacity of the systems where it is deployed.
+
+5. Increasing number of instance of MS redundancy.
+
+6. Have a profiler and check all the time JVisualVM, EclipseAnalyser
+https://www.baeldung.com/java-profilers
+
+
+# Performance Tuning docker
+
 1) Find using docker stats the  docker container is consuming huge memory and cpu and utilisation of a docker container and u can proceed with further analysis as to why it’s causing issues.
 
 https://youtu.be/h1dum0193hA
