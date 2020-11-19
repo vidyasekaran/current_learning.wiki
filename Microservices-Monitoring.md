@@ -32,7 +32,7 @@ scrape_configs:
     - targets: ['127.0.0.1:9090']
 
   - job_name: 'spring-actuator'
-    metrics_path: '/actuator/prometheus'
+    metrics_path: '/actuator/prometheus'    # Promethis is going to pull the performance metric from app 127.0.0.1:8080/actuator/promethues
     scrape_interval: 5s
     static_configs:
     - targets: ['127.0.0.1:8080']
