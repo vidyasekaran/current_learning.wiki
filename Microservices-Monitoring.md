@@ -12,7 +12,10 @@ https://www.youtube.com/watch?v=2wr9njNdywk
 https://github.com/Java-Techie-jt/spring-boot-micrometer
 
 Copy prometheus.yml from prometheus software and copy it in springboot project "E:\build_complete_microservices\spring-boot-micrometer-master"
-and put server and port 127.0.0.1 and 9090 where prometheus server listens and also springboot server port number in -targets['127.0.01:8080']
+and put server and **port 127.0.0.1 and 9090 where prometheus server listens** and also **springboot server port number in -targets['127.0.01:8080']**
+
+1. prometheus server listens @ 127.0.0.1 and 9090
+2. Our application runs at 127.0.0.1:8080
 
 scrape_configs:
    The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
@@ -39,3 +42,40 @@ http://localhost:3000/login  - admin/Oranges1974
 6. add datasource as prometheus - copy query from promethus and create a dashboard and edit it and put this query there example : "go_memstats_gc_sys_bytes" and you can see the chart.
 
 
+
+# How to monitor microservices with promethis
+
+1. In the target microservice pom we need to have below deps
+
+<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-actuator</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-web</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>io.micrometer</groupId>
+			<artifactId>micrometer-registry-prometheus</artifactId>
+		</dependency>
+
+2. Need to have promethes.yml in resource withe config
+
+scrape_configs:
+  # The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
+  - job_name: 'prometheus'
+    # metrics_path defaults to '/metrics'
+    # scheme defaults to 'http'.
+    static_configs:
+    - targets: ['127.0.0.1:9090']
+
+  - job_name: 'spring-actuator'
+    metrics_path: '/actuator/prometheus'
+    scrape_interval: 5s
+    static_configs:
+    - targets: ['127.0.0.1:8080']
+
+3. download promethis which starts at localhost 9090.
+
+4. build and start microservice and go to http://localhost:9090  to view graph.
