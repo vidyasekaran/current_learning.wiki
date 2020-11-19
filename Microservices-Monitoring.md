@@ -3,6 +3,8 @@ Spring Boot - Monitoring Spring Boot Microservices using Promethius and Graffana
 
 https://www.youtube.com/watch?v=2wr9njNdywk
 
+In Tamil : https://www.youtube.com/watch?v=CyxhFWzpTsM
+
 
 1. https://prometheus.io/docs/prometheus/latest/getting_started/
 
