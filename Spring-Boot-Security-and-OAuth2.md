@@ -243,6 +243,10 @@ auth serer and gets "ACCESS_TOKEN" from Authorization Server.
 8. Using "ACCESS_TOKEN" quora  "requests for profile" to resource server.
 9. Resource Server need to figure out details of this  "ACCESS_TOKEN" so it send this "ACCESS_TOKEN" to authorization server and 
 gets details of the User in JWT format to whom this "ACCESS_TOKEN" is granted.
+10. Now quora Client gets the profile of the user got from authorization server from Step 9, this user profile will have
+users name, phone number, full name , last name -> quroa (if uses spring security) creates principle object - assign authorities, populate authentication object, set it in security context, put the security context in session. If security context present in session it means user is logged in.
+
+NOTE: **Here quora is getting the "ACCESS_TOKEN" by passing the "auth_code" so this grant type is called "Authorization Code Grant"**
 
 
 1. Oauth2 is a protocol which allows access to grant limited access to their resources on one site to another site without having to expose their credentials. I don't want to give Quora  full access to read everything from google example my google mail, i want to give partial access to Quora
