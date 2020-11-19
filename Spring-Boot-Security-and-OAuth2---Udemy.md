@@ -1,4 +1,12 @@
 This document is created based on the Udemy couse - spring Boot Security and Oauth2 by Siva Prasad Valluru
+
+Other sites checked:
+
+https://feedly.com/i/entry/jh/tWgMv2e4LXH4Ug1u0iurbUN6OLYq5FbGaLIjyqb4=_165ae79cc39:a6d3ee:3097813d
+https://oauth.io/
+
+
+
 UnderStanding Spring Security and how it uses its filters
 ----------------------------------------------------------
 
@@ -312,4 +320,31 @@ access code by using  access token. this is called Authorization Code Grant.
 since request is dacing between multiple actors so its called Oauth dance.
 
 
+----------------------------------------------------------------------------------------------------------
 
+Some external useful links from feedly on Oauth2 -
+
+We will compare the four OAuth2 grant types side-by-side. 
+
+Every OAuth2 grant type flow has the same goal: To obtain authorization key/access token, which represents a set of permissions, from the user, and perform something on her behalf
+
+https://feedly.com/i/entry/jh/tWgMv2e4LXH4Ug1u0iurbUN6OLYq5FbGaLIjyqb4=_165ae79cc39:a6d3ee:3097813d
+https://oauth.io/
+**Achieving this goal is a 2-part flow:**
+
+**Authorization Code Grant Type Flow**
+
+https://feedly.com/i/entry/jh/tWgMv2e4LXH4Ug1u0iurbUN6OLYq5FbGaLIjyqb4=_165ae79cc39:a6d3ee:3097813d
+
+You can easily tell that Authorization Code (3rd from left) grant type flow is the most involved, i.e., it has all 5 steps, and it is also the most secure as the key/access token is only issued to the App (backend), which is well-guarded (Step #5), thus reducing the attack surface of the system.
+
+
+**Get Access Token **- Acquire the authorization key/access token for the user from the OAuth provider, e.g., Twitter
+
+**Use Access Token** - Use the authorization key/access token to perform something by calling a protected API endpoint on behalf of the user, e.g., post a tweet
+
+Differences Between OAuth2 Grant Type Flow Diagrams
+
+**Every OAuth2 grant type flow differs only in the first part of the main flow:**
+
+**Get Token Acquisition**
