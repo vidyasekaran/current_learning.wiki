@@ -37,6 +37,7 @@ scrape_configs:
     static_configs:
     - targets: ['127.0.0.1:8080']
 
+4. Hit this url from postman 127.0.0.1:8080/actuator to see what end points exposed by spring actuator and you 127.0.0.1:8080/actuator/prometheus 
 
 4. start up springboot project and hit microservies multiple times @  http://localhost:8080/message
 5. go to http://localhost:9090/  select any stats and see result in promethus graph.
@@ -85,3 +86,25 @@ scrape_configs:
 3. download promethis which starts at localhost 9090.
 4. start up springboot project and hit microservies multiple times Example : http://localhost:8080/message
 4. build and start microservice and go to http://localhost:9090  to view graph.
+
+
+# Monitoring our app using Hystrix
+
+https://www.youtube.com/watch?v=ivtIQ0wc11w
+
+Sets to setup hystix dashboard
+http://www.munonye.com/microservices/hystrix-circuit-breaker-step-by-step-configuration-with-feign-client-part-4-hystrix-dashboard/
+
+
+**App taken for monitoring **
+Refer : https://github.com/vidyasekaran/current_learning/wiki/Hystrix-Circuit-Breaker-Pattern-%E2%80%93-Spring-Cloud
+We used the code in here : E:\build_complete_microservices\spring-hystrix-student-service
+
+directly hit student service http://localhost:8098/getStudentDetailsForSchool/abcschool
+
+
+To do the testing, fire up all the applications.
+
+Visit http://localhost:8090/hystrix
+
+You will see the Hystrix Dashboard as shown below:
