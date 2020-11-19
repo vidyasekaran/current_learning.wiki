@@ -449,3 +449,23 @@ Young generation is dividend into Eden | S0 | S1 - Objects which surive gc goes 
 where the gc takes long time to get garbage collected.
 
 
+# Chapter 13 : Analysing Heap Dump
+
+**Generating Heap Dump**
+
+**ways to generate heap dump**
+
+1) You can use JVisualVM
+2) Command line with options saying whenever the application crashes with out of memory error generate a heap dump
+
+
+-XX:+HeapDumpOnOutOfMemoryError
+-XX:HeapDumpPath=somefilepath
+
+Run Pgm D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 12\SoftLeaks\src\main\CustomerHarness.java
+
+with VM argument :  -Xmx50m
+
+Open JvisualVM and rightcliek on above process CustomerHarness and connect go to VisualGC and see heap etc
+
+
