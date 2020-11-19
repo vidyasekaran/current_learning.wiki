@@ -1,5 +1,9 @@
 Spring Boot - Monitoring Spring Boot Microservices using Promethius and Graffana - thru micrometer
 --------------------------------------------------
+We use spring actuator, promethius deps in pom. So here the spring actuator expose performance metrics and that is converted from spring actuator format
+to promethius by MicroMeter act like bridge.. Micrometer can convert to any monitor tool.
+
+ 
 
 https://www.youtube.com/watch?v=2wr9njNdywk
 
@@ -59,7 +63,7 @@ http://localhost:3000/login  - admin/Oranges1974
 		</dependency>
 		<dependency>
 			<groupId>io.micrometer</groupId>
-			<artifactId>micrometer-registry-prometheus</artifactId>
+			<artifactId>micrometer-registry-prometheus</artifactId>   # Micrometer converts perf metrics to prometheus format
 		</dependency>
 
 2. Need to have promethes.yml in resource withe config
