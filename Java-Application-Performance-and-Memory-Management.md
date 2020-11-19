@@ -456,16 +456,40 @@ where the gc takes long time to get garbage collected.
 **ways to generate heap dump**
 
 1) You can use JVisualVM
+
 2) Command line with options saying whenever the application crashes with out of memory error generate a heap dump
 
+run CustomerHarness.java in STS by providing JVM options : -Xmx50m
+-XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=D:\\heapdump\\heap
+
+3) From Eclipseanalyser.exe - file - Acquire Heap dump -select live java process for which u need heap dump
 
 -XX:+HeapDumpOnOutOfMemoryError
 -XX:HeapDumpPath=somefilepath
 
+Generate HeapDump from JVisualVM
+--------------------------------
+
 Run Pgm D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\Starting Workspaces\java8\Chapter 12\SoftLeaks\src\main\CustomerHarness.java
-
 with VM argument :  -Xmx50m
+Open JvisualVM and rightcliek on above process CustomerHarness and connect go to VisualGC and see heap etc - check log of above pgm and when 
+it is about to hit out of memory error - click on HeapDump button in "Monitoring Tab" of visualGC - and note filename where heap dump is taken. (Info button click gave me file location)
 
-Open JvisualVM and rightcliek on above process CustomerHarness and connect go to VisualGC and see heap etc
+C:\Users\shant\AppData\Local\Temp\visualvm_shant.dat\localhost_11360\heapdump-1605777172209.hprof
+
+
+# Viewing Heap Dump
+-------------------
+
+Tool to analyse Heap dump - Eclipse Memory analyser Tool - download from (https://www.eclipse.org/mat/)
+
+download and click on -exe - MemoryAnalyser.exe - file - Open Heap dump -> location where heap dump is stored
+C:\Users\shant\AppData\Local\Temp\visualvm_shant.dat\localhost_11360\heapdump-1605777172209.hprof
+
+Click on either "component report" or "Leak Suspect" based on our need. You may click on Problem Suspect and 
+choose Shortest path to Accumulation point or Accumulated Objects in dominator tree. In these options you can see objects 
+that are retained in heap otherwise  objects which are not garbage collected.
+
+
 
 
