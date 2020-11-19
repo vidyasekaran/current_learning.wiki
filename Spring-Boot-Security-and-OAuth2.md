@@ -208,6 +208,15 @@ it throws AccessDeniedException and filter security interceptor grants present a
 
 # OAUTH2
 --------
+If u access Quora it will ask you to login using "google", if i provided google login id and password then quora will read my mails also that i dont want.
+
+## Oauth2 is a protocol that allows a resource owner to grant partial authorities to a client application to access resources in google or facebook etc.
+without granting full credentials.
+
+This is like providing a valet key instead of orignal key to a driver to park a car because  "with a valet key a car can travel only 1 or 2 kms". some valet key wont allow to open trunk. so with valet key we give restricted access to car. In the same way we give restricted access to an application 
+to access our resources. 
+
+access to my resources (google photo, google contacts but not google mail) an application (Quora) 
 
 1. Oauth2 is a protocol which allows access to grant limited access to their resources on one site to another site without having to expose their credentials. I don't want to give Quora  full access to read everything from google example my google mail, i want to give partial access to Quora
 on google. I can just authorize or Grant Quora to read at least my contacts  so.....OAUTH2 is a protocol that allows resource owner to provide partial
