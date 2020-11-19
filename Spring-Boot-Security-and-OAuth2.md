@@ -216,8 +216,33 @@ without granting full credentials.
 This is like providing a valet key instead of orignal key to a driver to park a car because  "with a valet key a car can travel only 1 or 2 kms". some valet key wont allow to open trunk. so with valet key we give restricted access to car. In the same way we give restricted access to an application 
 to access our resources. 
 
-**We have 4 actors in Oauth2** - Resource Owner, Authorization Server, Resource Server, Client App (ex:quora, who wants access to our resources).
-** 4 GRANT TYPES IN OAUTH2**  - Authorization Code grant, Client credential grant, resource owner password grant, implicit.
+**We have 4 actors in Oauth2** - Resource Owner, Authorization Server, Resource Server, Client App (ex: quora, who wants access to our resources).
+**4 GRANT TYPES IN OAUTH2**  - Authorization Code grant, Client credential grant, resource owner password grant, implicit.
+**If Quora wants to continue with google then Quora will registered with google and get CLIENT_ID and SECRET. Qurora is client here so it has to 
+give google the redirect URI where google will redirect after sucessful authentication of resource owner.
+
+Quora also wants to access Resource Owners Google details as resource owner is using google credentials to login Quora **to enable this** during
+registration with Google,** quora need to tell google the Permissions or Scopes required ** Example of Scope : Read Contact, read photos ...
+So the authorization server (google) knows the Permission on which resources the application (Quora) want.
+
+So think quora implmented spring security - now when a resource owner tries to access Quora - **one of the spring security filter** redirects client
+request to Google (Authorization server).
+
+**Steps **
+
+1. User clicks on quora 
+2. Quora redirects to google
+3. Resource owner submits credentials and credentials correct
+4. google present a consent page to us where you are willing to consent or scope or permission to the client app (grant partial authorities) 
+Google then generates "auth code" and may store detais like this **"auth_code" is provided to quora with what scopes the resource owner now granted **
+**permission**
+5. Google auth server redirects it to redirect URL provided by Quora during registration.
+6. quora cannot access  resource server with just "auth_code" it needs  "**ACCESS TOKEN**".
+7. To get "**ACCESS TOKEN**" from Authorization Server (google auth server) , quora application send "auth_code", "client_id", "secret" to google
+auth serer and gets "ACCESS_TOKEN" from Authorization Server.
+8. Using "ACCESS_TOKEN" quora  "requests for profile" to resource server.
+9. Resource Server need to figure out details of this  "ACCESS_TOKEN" so it send this "ACCESS_TOKEN" to authorization server and 
+gets details of the User in JWT format to whom this "ACCESS_TOKEN" is granted.
 
 
 1. Oauth2 is a protocol which allows access to grant limited access to their resources on one site to another site without having to expose their credentials. I don't want to give Quora  full access to read everything from google example my google mail, i want to give partial access to Quora
