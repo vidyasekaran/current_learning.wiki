@@ -216,7 +216,9 @@ without granting full credentials.
 This is like providing a valet key instead of orignal key to a driver to park a car because  "with a valet key a car can travel only 1 or 2 kms". some valet key wont allow to open trunk. so with valet key we give restricted access to car. In the same way we give restricted access to an application 
 to access our resources. 
 
-access to my resources (google photo, google contacts but not google mail) an application (Quora) 
+**We have 4 actors in Oauth2** - Resource Owner, Authorization Server, Resource Server, Client App (ex:quora, who wants access to our resources).
+** 4 GRANT TYPES IN OAUTH2**  - Authorization Code grant, Client credential grant, resource owner password grant, implicit.
+
 
 1. Oauth2 is a protocol which allows access to grant limited access to their resources on one site to another site without having to expose their credentials. I don't want to give Quora  full access to read everything from google example my google mail, i want to give partial access to Quora
 on google. I can just authorize or Grant Quora to read at least my contacts  so.....OAUTH2 is a protocol that allows resource owner to provide partial
