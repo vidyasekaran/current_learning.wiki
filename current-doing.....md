@@ -92,16 +92,26 @@ Help maintain code quality, organization, and automatization
 This completed so far to some extent
 
 1.Sound Knowledge and Usage of AWS and its AWS API to use Amazon S3, SQS, SNS and DynamoDB.
+
 2.Proficient in creating and managing AWS Infrastructure using cloudformation yaml templates.
+
 3.Good Experience in using AWS CodePipeline to setup CICD Pipeline in ECS Fargate or ECS EC2 clusters. 
 (I used In28minutes - udemy "Master AWS Fargate and ECS... course"
+
 4.Good Experience in using docker, Kubernetes, Jenkins and git for microservices development. 
+
 5. Create multiple projects and deploy in docker compose.
+
 6. CICD using Jenkins 
+
 7. Learn from udemy kalyan AWS EKS completed - know how to create kubernetes deployment and deploy in kubernetes
+
 8. join  github, java (brush up java versions and features) spring framework course and complete in udemy.
+
 9. Java performance tuning going on
+
 10. domain driven development and oauth2 impl using udemy siva valluru being done
+
 11. Rest API Design done
 
 
