@@ -289,3 +289,19 @@ to complete the token lifecycle.
 **Chapter 15** moves beyond the common bearer token of OAuth 2.0’s core specifications and describes how both Proof of Possession (PoP) tokens and TLS token binding work with OAuth 2.0.
 
 **Chapter 16** wraps everything up and directs the reader to how to apply this knowledge going forward, including a discussion of libraries and the wider OAuth 2.0 community.
+
+book 6 : Prometheus: Up & Running
+------------------------------------------
+
+This book describes in detail how to use the Prometheus monitoring system to moni‐tor, graph, and alert on the performance of your applications and infrastructure. This book is intended for application developers, system administrators, and everyone in between.
+
+**Expanding the Known**
+
+By performance I don’t only mean the response time of and CPU used by each
+request, but the broader meaning of performance. 
+
+a. How many requests to the data‐base are required for each customer order that is processed? 
+b. Is it time to purchase higher throughput networking equipment? 
+c. How many machines are your cache misses costing? 
+d. Are enough of your users interacting with a complex feature in order to justify its continued existence?
+
