@@ -145,4 +145,17 @@ Distributed:
 	useful for production deployment of connnectors
 
 
+============
+
+# Setup and launch Kafka Connect Cluster
+
+Login AWS-EC2 and install docker - login as root - create /home/kafka-connect | chmod 777 /home/kafka-connect 
+
+Use MoboXterm and copy source code we got from this course : D:\Kafka_Udemy_workspace\code_v3.3.0
+
+Review docker-compose.yml and run  docker-compose up kafka-cluster
+
+cd /home/kafka-connect/code_v3.3.0 > docker-compose up kafka-cluster
+
+
 
