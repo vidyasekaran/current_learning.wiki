@@ -119,6 +119,30 @@ Sinks   <-- connect Cluster  <-- Kafka Cluster   <-- Streams App3
 Cluster your connector and configuration and it will pull data from kafka cluster
 and write data to our sink.
 
+# Kafka Connect - Concepts
+
+- Kafka Connect Cluster has multiple loaded Connectors
+	Each Connector is a reusable piece of code 
+	Many connectors exist in the open source world, leverage them
+
+- Connectors + User Configuration ==> Tasks
+	A task is linked to a connector config
+	A job configuration may spawn multiple tasks
+
+- Tasks are executed by kafka connect workers (servers)
+	A worker is a single java process
+	A worker can be standalone or in a cluster
+
+Standalone - Single process runs your connector and tasks
+	     Configuration is bundled with your process
+	     Very easy to get started with, useful for dev and testing.
+             Not fault tolerant, no scalability, hard to monitor
+
+Distributed:
+	Multiple workers run your connectors and tasks
+	Configuration is submitted using REST API
+	Easy to scale and fault tolerant (rebalances in case worker dies)
+	useful for production deployment of connnectors
 
 
 
