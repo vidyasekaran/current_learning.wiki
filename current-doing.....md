@@ -5,8 +5,6 @@ Things to completed - 20/11/2020
 3. Cassandra, Kafka
 4. using promethius to monitor completed microservices eco
 
-reviewing this now - marked in bold means familiar or can do
-
 **Not Familiar**
 
 Minimum 3 end to end project execution experience in AWS Cloud environment and must have strong experience in Cloud migration from on-prem / hybrid environments. Good to have experience in AZURE Cloud environment.
@@ -14,8 +12,19 @@ Ability to evaluate cloud application requirements and make architectural recomm
 Ability to provide best practice guidance on the architectural design across multiple applications and projects of the enterprise
 Must have experience in AWS serverless services which includes SQS, SNS, AWS Lambda, Dynamo DB, API Gateway.
 Good to have experience in KONG API Gateway and messaging & **streaming platforms including KAFKA**.
+Designing and deploying cloud architecture on AWS. Evaluate cloud application requirements and make architectural recommendations for implementation, deployment, and provisioning applications on AWS
+Analyze and refractor the source code without disrupting the functionality.
+Ability to inspect the code and identify the issues and provide the best feasible fix.
+Translate designs and wireframes into high quality code
+Design, build and maintain high performance, reusable and reliable Java code.
+Ensure the best possible performance, quality and responsiveness of the application
+Identify and correct bottlenecks and fix bugs
+Help maintain code quality, organization, and automatization
 
-**Familiar**
+
+
+--------------------------
+**Familiar and can better ****
 
 **Able to design and architect application solution**, deploy in the containerized platform (Docker /Kubernetes). Should have understanding on CI/CD pipeline.
 **In-depth understanding of Public/Private/Hybrid Cloud Solutions and hands on expertise in designing and deploying cloud architecture on AWS which includes AWS Outpost, AWS Direct Connect.**
@@ -32,17 +41,6 @@ Good to have experience in KONG API Gateway and messaging & **streaming platform
 **Strong agile/scrum development experience.**
 **Strong collaboration and communication skills within distributed project teams.**
 **Excellent written and verbal communication skills.**
-
-**Responsibilities**
-
-Designing and deploying cloud architecture on AWS. Evaluate cloud application requirements and make architectural recommendations for implementation, deployment, and provisioning applications on AWS
-Analyze and refractor the source code without disrupting the functionality.
-Ability to inspect the code and identify the issues and provide the best feasible fix.
-Translate designs and wireframes into high quality code
-Design, build and maintain high performance, reusable and reliable Java code.
-Ensure the best possible performance, quality and responsiveness of the application
-Identify and correct bottlenecks and fix bugs
-Help maintain code quality, organization, and automatization
 
 
 
