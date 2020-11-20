@@ -157,5 +157,12 @@ Review docker-compose.yml and run  docker-compose up kafka-cluster
 
 cd /home/kafka-connect/code_v3.3.0 > docker-compose up kafka-cluster
 
+Add 3030 to allow access from every where in EC2 Security Group of the server. 
+
+Find the IP address and hit in browser >  http://IP:3030  (you will get to see landoop UI)
+
+This page gives an overview of Broker, topics, connectors are running
+
+You need to wait for few minutes for Connector to get 1 
 
 
