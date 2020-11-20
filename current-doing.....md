@@ -1,3 +1,11 @@
+Things to completed - 20/11/2020
+
+1. Breaking monolith into ms including patterns such as Strangler,Domain driven etc
+2. Patterns such as Saga, CRQS 
+3. Cassandra, Kafka
+4. using promethius to monitor completed microservices eco
+
+
 This completed so far to some extent
 
 1.Sound Knowledge and Usage of AWS and its AWS API to use Amazon S3, SQS, SNS and DynamoDB.
@@ -7,8 +15,12 @@ This completed so far to some extent
 4.Good Experience in using docker, Kubernetes, Jenkins and git for microservices development. 
 5. Create multiple projects and deploy in docker compose.
 6. CICD using Jenkins 
-7. Learn from udemy kalyan AWS EKS
+7. Learn from udemy kalyan AWS EKS completed - know how to create kubernetes deployment and deploy in kubernetes
 8. join  github, java (brush up java versions and features) spring framework course and complete in udemy.
+9. Java performance tuning going on
+10. domain driven development and oauth2 impl using udemy siva valluru being done
+11. Rest API Design done
+
 
 Git Complete: The definitive, step-by-step guide to Git
 Your progress
