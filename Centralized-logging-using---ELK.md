@@ -3,6 +3,13 @@
 In part 2 i was able to download and run zookeeper and kafka create a topic "test"  and run a consumer. 
 Refer Part 2 down for more details.
 
+Currently Part 2- Microservices can publish logs to kafka topic but need to configure ELK to pick log from kafka is pending.
+I need to combine Part I with Part II so that Logstash points to kafka and could see logs in ELK
+
+Refer this link for Logstash - Kafka integration - https://dzone.com/articles/deploying-kafka-with-the-elk-stack
+
+
+
 # Part I
 -------
 
@@ -93,3 +100,5 @@ Starging zookeper - D:\softwares\apache-zookeeper-3.5.8-bin.tar\apache-zookeeper
 
 Microservices can publish logs to kafka topic but need to configure ELK to pick log from kafka is pending.
 I need to combine Part I with Part II so that Logstash points to kafka and could see logs in ELK
+
+Refer this link for Logstash - Kafka integration - https://dzone.com/articles/deploying-kafka-with-the-elk-stack
