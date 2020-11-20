@@ -2,6 +2,38 @@
 
 **We are going to build a pipeline to ingest data from twitter in real time and sink them into elasticsearch and postgreSQL**
 
+# Kafka Fundamentals Briefly
+
+# Topics, Partitions and Offsets
+
+Topics a particular stream of data - similar to tables in db.
+
+Topics are split in partitions  0,1,2 (Each partition is ordered, 
+each message within a partition gets an incremental id, called offset
+
+
+Kafka topic  - partition 0  - messages - 0,1,2,3,4,5,9 1,1,1
+						       0,1,2
+
+	       partition 1 - message     0,1,2,3,4,5,6,7,8 -> writes
+
+Find message -  topicname.partition0.1,0 
+
+
+# Kafka Cluster has set of Broker
+
+Brokers - What holds a Topic and Partition it is a broker
+Kafka Cluster is composed of multiple brokers (servers)
+cluster - multiple machine
+broker - server (each broker identified by ID) - each broker contains certain topic partitions.
+
+if u are connected to a broker it means u are connected to whole cluster.
+You need to specify how many partition u need while creating topic
+
+Netflix uses kafka to apply recommendations in real time while your watching TV Shows
+Uber - gather user, taxi and trip data in real time to compute and forecast
+demand, and compute surge pricing in real time
+
 
 
 # Kafka Use Case
@@ -20,6 +52,9 @@ De-Coupling of system dependencies
 
 Integration with Spark, Flink, Storm,Hadoop and many other big data tech
 
+***************************************************************************************************************************************************
+
+# Kafka Connect
 
 **We are going to learn**
 
@@ -50,14 +85,12 @@ d. kafka connect sink api - hands on
 
 # 4 uses cases of Kafka Connect
 
-
 Source  --> Kafka    Producer API             Kafka Connect Source
 Kafka   --> Kafka    Consumer, Producer API   Kafka Streams 
 Kafka   --> Sink     Consumer API             Kafka Connect Sink  
 Kafka   --> App      Consumer API
 
 * Simplify and improve getting data in and out of Kafka
-
 
 # Kafka Connect
 
@@ -67,6 +100,24 @@ Use someone else Connector and use your configuration - thats the power of kafka
 Use TwitterConnector, ElasticSourceSink,jdbc and customer connector
 
 # Kafka Connect and Streams Architecture Design and how it fits my arch
+
+
+# Kakfa Connect
+
+**Source --> Connect Cluster  --> Kafka cluster  ---> Streams App1**
+
+**Connect Cluster** has set of Worker Node. worker get a connector and a configuration and then
+as first step they will pull data from sources and push it to Kafka cluster, Kafka Streams
+is used to transform that data , aggregate, some joins 
+
+Streams API or Spark etc
+
+# Kafka Sink
+
+Sinks   <-- connect Cluster  <-- Kafka Cluster   <-- Streams App3
+
+Cluster your connector and configuration and it will pull data from kafka cluster
+and write data to our sink.
 
 
 
