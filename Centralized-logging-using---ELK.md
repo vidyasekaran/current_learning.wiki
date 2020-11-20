@@ -1,6 +1,13 @@
+# Refer Part I and Part 2 
+-------------------------
+In part 2 i was able to download and run zookeeper and kafka create a topic "test"  and run a consumer. 
+Refer Part 2 down for more details.
+
+# Part I
+-------
+
 https://howtodoinjava.com/microservices/elk-stack-tutorial-example/
 https://www.youtube.com/watch?v=9g-h1biMn2E
-
 
 downloaded  elk in D:\softwares
 downloaded code and setup in STS D:\workspace\elk-example-spring-boot
@@ -64,4 +71,25 @@ Start ElasticSearch
 D:\softwares\elasticsearch-7.4.2-windows-x86_64\elasticsearch-7.4.2\bin>elasticsearch.bat
 
 
+==============================================================
 
+# Part 2
+------
+
+I downloaded code from https://examples.javacodegeeks.com/enterprise-java/logback/logback-kafka-appender-example/
+Code uses logback points to "test" topic and on running - the kafka consumer receives log messages. 
+
+This link has details on starting kafka, zookeeper, kafka consumer 
+https://dzone.com/articles/running-apache-kafka-on-windows-os
+
+Kafka downloaded and setup in : In kafka config i had to point to zookeeper ip :  0.0.0.0  
+Zookeeper downloaded and setup : 
+
+Starting kafka server - D:\softwares\kafka_2.12-2.6.0>.\bin\windows\kafka-server-start.bat .\config\server.properties
+
+Start kafka consumer : D:\softwares\kafka_2.12-2.6.0\bin\windows>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic test
+
+Starging zookeper - D:\softwares\apache-zookeeper-3.5.8-bin.tar\apache-zookeeper-3.5.8-bin\bin>zkserver
+
+Microservices can publish logs to kafka topic but need to configure ELK to pick log from kafka is pending.
+I need to combine Part I with Part II so that Logstash points to kafka and could see logs in ELK
