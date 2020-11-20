@@ -1,3 +1,11 @@
+Apache Kafka Series - Kafka Connect Hands-on Learning - Udemy - Stephan Maarek
+
+We are going to build a pipeline to ingest data from twitter in real time and sink them into elasticsearch and postgreSQL
+
+
+
+
+
 
 Stanard Ch -
 
