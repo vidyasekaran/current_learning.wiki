@@ -7,20 +7,37 @@ Download and Install Ubuntu Bash for Windows: https://docs.microsoft.com/en-us/w
 **Source code** : https://courses.datacumulus.com/downloads/kafka-security-a42/
 
 
-**Kafka Security **
+# Kafka Security
 
-**Encryption (SSL)**
+# Encryption (SSL)
+All data being sent is fully visible on network (encryption)
 
-**Authentication (SSL & SASL) **
+**Encryption - **   kafka producer/consumer -----Encrypted Data-----> kafka brokers (9093 SSL)
 
-**Authorisation (ACL)**
-
+# Authentication (SSL & SASL) **
 
 Currently any client can access your kafka cluster (authentication)
 
+**kafka producer/consumer** -----Authentication Data-----> kafka brokers (Verify and Authenticate kafka producer/consuemers) 
+
+
+**In this course we do SSL Auth and SASL Kerberos Auth**
+
+SSL Authentication : clients authenticate to kafka using SSL Certificates
+
+SASL Authentication :
+
+	PLAIN : clients auth using username/password (weak)
+	Kerberos : such as microsoft active directory (strong - hard to setup)
+	SCRAM : username /password (strong - medium to setup)
+
+
+
+# Authorisation (ACL)
+
 Clients can publish/consumer any topic data (authorisation)
 
-All data being sent is fully visible on network (encryption)
 
-Encryption -    kafka producer/consumer -----Encrypted Data-----> kafka brokers (9093 SSL)
+
+
 
