@@ -155,16 +155,23 @@ Comment already existing below config and enable value for both
 advertised.listeners=PLAINTEXT://##your-public-DNS##:9092
 zookeeper.connect=##your-public-DNS##:2181
 
-**Create Kafka Topic**
+# Start zookeeper and kafka
+
+[root@ip-172-31-39-218 bin]# /home/kafka/kafka_2.12-2.6.0/bin/zookeeper-server-start.sh /home/kafka/kafka_2.12-2.6.0/config/zookeeper.properties
+[root@ip-172-31-39-218 bin]# /home/kafka/kafka_2.12-2.6.0/bin/kafka-server-start.sh /home/kafka/kafka_2.12-2.6.0/config/server.properties
+
+
+# **Create Kafka Topic**
 
 ~/kafka/bin/kafka-topics.sh --zookeeper ec2-18-196-169-2.eu-central-1.compute.amazonaws.com:2181 --create --topic kafka-security-topic --replication-factor 1 --partitions 2
 
-**Create Kafka Consumer**
+# **Create Kafka Consumer**
 
 [root@ip-172-31-39-218 bin]# ./kafka-console-consumer.sh --bootstrap-server ec2-18-196-169-2.eu-central-1.compute.amazonaws.com:9092 --topic kafka-security-topic
 
-**Create Kafka Producer**
+# **Create Kafka Producer**
 
 [root@ip-172-31-39-218 bin]# ./kafka-console-producer.sh --broker-list ec2-18-196-169-2.eu-central-1.compute.amazonaws.com:9092 --topic kafka-security-topic
 
 
+> currently unable to send receive using producer/consuer.
