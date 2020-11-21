@@ -216,6 +216,7 @@ export SRVPASS=serversecret
 
 [root@ip-172-31-39-218 ssl]# keytool -genkey -keystore kafka.server.keystore.jks -validity 365 -storepass $SRVPASS -keypass $SRVPASS -dname "CN=ec2-15-206-248-73.ap-south-1.compute.amazonaws.com" -storetype pkcs12
 
+List the certificate preset in keystore
 keytool -list -v -keystore kafka.server.keystore.jks
 password = serversecret
 
@@ -233,6 +234,23 @@ openssl x509 -req -CA ca-cert -CAkey ca-key -in cert-file -out cert-signed -days
 
 -rw-r--r-- 1 root root 2126 Nov 21 10:12 cert-signed
 
+This is the signed file for our kafka broker
+
+
+keytool -printcert -v -file cert-signed (shows details of our signed key, owner and who signed it)
+
+[root@ip-172-31-39-218 ssl]# keytool -printcert -v -file cert-signed
+Owner: CN=ec2-15-206-248-73.ap-south-1.compute.amazonaws.com
+Issuer: CN=Kafka-Security-CA
+Serial number: a7ec8b8765ecc71b
+Valid from: Sat Nov 21 10:12:41 UTC 2020 until: Sun Nov 21 10:12:41 UTC 2021
+Certificate fingerprints:
+         MD5:  0C:BA:DA:DF:0D:20:6E:D3:CF:05:AD:12:7A:4C:2C:30
+         SHA1: B8:63:ED:4F:01:32:18:1A:22:BB:75:EE:C3:CE:1E:D7:95:4A:AF:C7
+         SHA256: A8:97:02:B8:E3:44:07:71:C4:C1:3C:AA:B0:B7:DE:3E:01:19:9E:6E:1D:BB:D0:3A:2B:BB:EF:40:D4:19:B7:1E
+Signature algorithm name: SHA256withRSA
+Subject Public Key Algorithm: 2048-bit DSA key
+Version: 1
 
 
 
