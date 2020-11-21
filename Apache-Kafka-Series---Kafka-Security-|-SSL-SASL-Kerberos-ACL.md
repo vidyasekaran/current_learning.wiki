@@ -37,7 +37,16 @@ SASL Authentication :
 
 Clients can publish/consumer any topic data (authorisation)
 
+Once Authenticated, Kafka can verfiy its identity
 
+It still needs to be combined with authorisation, so that kafka knows
+that 
+
+	User alice can view topic finance
+	User bob cannot view topic trucks
+
+ACL (Access Control Lists) have to be maintained by adminstrations and 
+onboard new users
 
 
 
