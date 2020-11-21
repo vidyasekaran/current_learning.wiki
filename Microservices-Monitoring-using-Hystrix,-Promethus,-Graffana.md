@@ -108,3 +108,52 @@ To do the testing, fire up all the applications.
 Visit http://localhost:8090/hystrix
 
 You will see the Hystrix Dashboard as shown below:
+
+
+***************************************************************************
+
+Learning Promethues
+
+https://stackabuse.com/monitoring-spring-boot-apps-with-micrometer-prometheus-and-grafana/
+
+Micrometer
+To solve this problem of being a vendor-neutral data provider, Micrometer came to be. It exposes Actuator metrics to external monitoring systems such as Prometheus, Netflix Atlas, AWS Cloudwatch, and many more.
+
+They quite correctly describe themselves as:
+
+Think SLF4J, but for metrics.
+
+Just as a refresher, SLF4J is a logging facade for other Java logging frameworks. SLF4J itself does not have any logging implementation. The idea is that you write code using SLF4J API's and the real implementation of it comes from the framework you choose. It could be any of the popular frameworks like log4j, logback, etc.
+
+Similarly, Micrometer automatically exposes /actuator/metrics data into something your monitoring system can understand. All you need to do is include that vendor-specific micrometer dependency in your application.
+
+Micrometer is a separate open-sourced project and is not in the Spring ecosystem, so we have to explicitly add it as a dependency. Since we will be using Prometheus, let's add it's specific dependency in our pom.xml:
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-actuator</artifactId>
+		</dependency>
+
+		<dependency>
+			<groupId>io.micrometer</groupId>
+			<artifactId>micrometer-registry-prometheus</artifactId>
+		</dependency>
+
+This will generate a new endpoint - /actuator/prometheus. Opening it, you will see data formatted specific for Prometheus:
+
+run app : E:\build_complete_microservices\spring-boot-micrometer-master
+
+add in below in prometheus.yml and run below cmd to start prometheus
+
+    # metrics_path defaults to '/metrics'
+    # scheme defaults to 'http'.
+  - job_name: 'spring_micrometer'
+    metrics_path: '/actuator/prometheus'
+    scrape_interval: 5s
+    static_configs:
+      - targets: ['localhost:8080']
+
+
+Click : http://localhost:9090/targets
+
+D:\softwares\prometheus-2.22.1.windows-amd64>prometheus --config.file=D:\\softwares\\prometheus-2.22.1.windows-amd64\\prometheus.yml			
+
