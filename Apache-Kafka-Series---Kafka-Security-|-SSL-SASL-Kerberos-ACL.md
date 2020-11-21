@@ -172,3 +172,14 @@ zookeeper.connect=##your-public-DNS##:2181
 # **Create Kafka Producer**
 
 [root@ip-172-31-39-218 bin]# ./kafka-console-producer.sh --broker-list ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9092 --topic kafka-security-topic
+
+
+# SSL Encryption in java
+
+We will setup a certificate authority 
+	setup a	broker certificate
+	sign  a broker certificate
+	setup a key store for kafka broker
+	setup a trust store for kafka client
+	reboot kafka broker with SSL mode (port 9093)
+	test our setup using secure SSL producer and consumer
