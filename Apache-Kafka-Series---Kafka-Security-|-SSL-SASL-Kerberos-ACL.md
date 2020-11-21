@@ -172,6 +172,9 @@ zookeeper.connect=##your-public-DNS##:2181
 # **Create Kafka Producer**
 
 [root@ip-172-31-39-218 bin]# ./kafka-console-producer.sh --broker-list ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9092 --topic kafka-security-topic
+
+Detailed Setup of SSL Diagram present in link below
+
 [Kafka SSL Archi](https://www.google.com/url?sa=i&url=http%3A%2F%2Fjohnzengtech.blogspot.com%2F2019%2F01%2Fkafka-security.html&psig=AOvVaw0tyyAqfajBNFkolSMKtqhf&ust=1606037475139000&source=images&cd=vfe&ved=2ahUKEwji_PD6qZPtAhUh2zgGHYThAz4QjRx6BAgAEAc)
 
 # SSL Encryption in java
