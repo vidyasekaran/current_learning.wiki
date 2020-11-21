@@ -24,7 +24,10 @@ downloaded code and setup in STS D:\workspace\elk-example-spring-boot
 
 Access it  http://localhost:5601/
 
+Refer : Microservice | Centralize Logging using ELK - Stack| PART-6 | Javatechie  (9:02) to Create Index in Kibana and point in logstash config
+
 In Kibana - Click on Management - Dev Tools - in Console put below json to create index and put dummy document
+
 
 PUT /javatechie
 {
@@ -35,6 +38,7 @@ PUT /javatechie
       }
     }
 }
+
 
 Put dummy document to above index
 
