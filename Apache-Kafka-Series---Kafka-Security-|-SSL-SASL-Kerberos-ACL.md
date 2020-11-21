@@ -254,6 +254,38 @@ Version: 1
 
 
 
+# Now Create Trust Store on our kafka broker
+
+import ca-cert into key store
+keytool -keystore kafka.server.truststore.jks -alias CARoot -import -file ca-cert -storepass $SRVPASS -keypass $SRVPASS -noprompt
+Certificate was added to keystore
+
+below file is created
+
+-rw-r--r-- 1 root root 1358 Nov 21 10:22 kafka.server.truststore.jks
+
+import cert-signed into key store
+
+[root@ip-172-31-39-218 ssl]# keytool -keystore kafka.server.keystore.jks -import -file cert-signed -storepass $SRVPASS -keypass $SRVPASS -noprompt
+Certificate reply was installed in keystore
+
+# Open /home/kafka/kafka_2.12-2.6.0/server.properties
+
+Copy the SSL file for kafka in here and paste it in /home/kafka/kafka_2.12-2.6.0/server.properties
+**Source code** : https://courses.datacumulus.com/downloads/kafka-security-a42/
+
+
+Change it to reflect ssl details
+
+listeners=PLAINTEXT://0.0.0.0:9092,SSL://0.0.0.0:9093
+advertised.listeners=PLAINTEXT://ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9092,SSL://ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9093
+zookeeper.connect=ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:2181
+
+ssl.keystore.location=/home/ssl/kafka.server.keystore.jks
+ssl.keystore.password=serversecret
+ssl.key.password=serversecret
+ssl.truststore.location=/home/ssl/kafka.server.truststore.jks
+ssl.truststore.password=serversecret
 
 
 
