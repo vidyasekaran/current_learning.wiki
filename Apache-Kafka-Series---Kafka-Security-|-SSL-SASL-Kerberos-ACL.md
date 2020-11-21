@@ -167,11 +167,8 @@ zookeeper.connect=##your-public-DNS##:2181
 
 # **Create Kafka Consumer**
 
-[root@ip-172-31-39-218 bin]# ./kafka-console-consumer.sh --bootstrap-server ec2-18-196-169-2.eu-central-1.compute.amazonaws.com:9092 --topic kafka-security-topic
+[root@ip-172-31-39-218 bin]# ./kafka-console-consumer.sh --bootstrap-server ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9092 --topic kafka-security-topic
 
 # **Create Kafka Producer**
 
-[root@ip-172-31-39-218 bin]# ./kafka-console-producer.sh --broker-list ec2-18-196-169-2.eu-central-1.compute.amazonaws.com:9092 --topic kafka-security-topic
-
-
-> currently unable to send receive using producer/consuer.
+[root@ip-172-31-39-218 bin]# ./kafka-console-producer.sh --broker-list ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9092 --topic kafka-security-topic
