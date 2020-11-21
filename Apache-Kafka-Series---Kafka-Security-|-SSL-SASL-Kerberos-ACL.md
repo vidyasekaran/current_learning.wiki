@@ -288,6 +288,55 @@ ssl.truststore.location=/home/ssl/kafka.server.truststore.jks
 ssl.truststore.password=serversecret
 
 
+Start Zookeeper and kafka broker
+
+[root@ip-172-31-39-218 config]# /home/kafka/kafka_2.12-2.6.0/bin/zookeeper-server-start.sh /home/kafka/kafka_2.12-2.6.0/config/zookeeper.properties
+[root@ip-172-31-39-218 bin]# /home/kafka/kafka_2.12-2.6.0/bin/kafka-server-start.sh /home/kafka/kafka_2.12-2.6.0/config/server.properties
+
+Addtional Check : 
+
+sudo grep -i "EndPoint" /home/kafka/kafka_2.12-2.6.0/logs/server.log
+
+[2020-11-21 10:42:53,263] INFO Registered broker 0 at path /brokers/ids/0 with addresses: PLAINTEXT://ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9092,SSL://ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9093, czxid (broker epoch): 343 (kafka.zk.KafkaZkClient)
+
+
+so our kafka broker is listening to our SSL endpoint so we need to add in EC2 security group port 90923
+
+
+# Connect to Kafka Brokerr endpoint thru SSL - Yes
+
+[root@ip-172-31-39-218 ssl]# openssl s_client -connect ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9093
+CONNECTED(00000003)
+depth=1 CN = Kafka-Security-CA
+verify error:num=19:self signed certificate in certificate chain
+---
+Certificate chain
+ 0 s:/CN=ec2-15-206-248-73.ap-south-1.compute.amazonaws.com
+   i:/CN=Kafka-Security-CA
+ 1 s:/CN=Kafka-Security-CA
+   i:/CN=Kafka-Security-CA
+---
+
+Check whether we are able to reach our kafka broker thru SSL port
+
+openssl s_client -connect ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9093
+
+ca-cert and ca-key are from Certificate Authority in real world these wont be here
+
+cert-file is kafka broker cert can be deleted
+ca-cert.srl related to signing of certificate
+
+
+cert-signed - we need to be imported this to key store
+kafka.server.truststore.jks need as various brokerrof kafka
+
+from sensitivity point - ca-key and kafka.server.keystore.jks  we never have to distribute to anybody.
+
+
+---
+
+ca-cert and cert-singed - can be distributed to client so they can import it to their keystore to communicate with 
+kafka broker thru SSL.
 
 
 
