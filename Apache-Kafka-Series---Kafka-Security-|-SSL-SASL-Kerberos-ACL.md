@@ -339,4 +339,50 @@ ca-cert and cert-singed - can be distributed to client so they can import it to 
 kafka broker thru SSL.
 
 
+# Configuration of Kafka Client
 
+export  CLIPASS=clientpass
+mkdir /home/client_ssl
+
+Create Trust Store for our clients this is need to verfiy ssl cerficate that client gets from kafka broker
+
+2 options
+
+a. chain of trust - import ca-public certificate to trust store that means we trusting any server certificate signed by this CA
+b. importing server public certificate - we trust just this single server instance 
+
+
+copy CA public certicate to /home/client_ssl
+
+[root@ip-172-31-39-218 client_ssl]# cp /home/ssl/ca-cert .
+[root@ip-172-31-39-218 client_ssl]# ls -ltr
+total 4
+-rw-r--r-- 1 root root 1809 Nov 21 11:08 ca-cert
+
+Create the KeyStore for Client
+
+keytool -keystore kafka.client.truststore.jks -alias CARoot -import -file ca-cert -storepass $CLIPASS -keypass $CLIPASS -noprompt
+
+print the details of kafka.client.truststore.jks
+keytool -list -v -keystore kafka.client.truststore.jks
+
+Property file for console consumer and client
+
+
+vi client.properties (you can find it in resource of this couse - D:\Kafka-Security-Udemy\code_v3\Kafka-Security-master\Setup-SSL\client)
+D:\Kafka-Security-Udemy\code_v3\Kafka-Security-master\Setup-SSL
+**Source code** : https://courses.datacumulus.com/downloads/kafka-security-a42/
+
+
+Start our client
+
+# **Create Kafka Consumer**
+cd /home/kafka/kafka_2.12-2.6.0/bin
+./kafka-console-consumer.sh --bootstrap-server ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9093 --topic kafka-security-topic 
+
+# **Create Kafka Producer**
+
+cd /home/kafka/kafka_2.12-2.6.0/bin
+cd /home/kafka/kafka_2.12-2.6.0/bin> ./kafka-console-producer.sh --broker-list ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9093 --topic kafka-security-topic /home/client_ssl/client.properties
+
+[2020-11-21 11:29:16,423] INFO [SocketServer brokerId=0] Failed authentication with /172.31.39.218 (SSL handshake failed) (org.apache.kafka.common.network.Selector)
