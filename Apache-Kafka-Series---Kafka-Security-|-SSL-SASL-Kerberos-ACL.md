@@ -139,3 +139,22 @@ sudo systemctl enable zookeeper
 sudo systemctl enable kafka
 
 
+# Producer / Consumer Test
+
+
+**Add below ports for zookeeper to EC2 instance**
+
+Custom TCP - ports : 2181 (zookeeper) - with myip (source) - description zookeeper
+Custom TCP - ports : 9092 (kafka) - with myip (source)- description kafka plain text port
+
+# Open /home/kafka/kafka_2.12-2.6.0/server.properties
+
+Modify the AWS public DNS for below configs in 
+Comment already existing below config and enable value for both 
+
+advertised.listeners=PLAINTEXT://##your-public-DNS##:9092
+zookeeper.connect=##your-public-DNS##:2181
+
+
+
+
