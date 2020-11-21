@@ -66,3 +66,25 @@ ACLs in Zookeeper
 
 
 
+1. Run EC2 we already had - I have created an assigned elastic ip
+2. download kafka from https://www.apache.org/dyn/closer.cgi?path=/kafka/2.5.1/kafka_2.12-2.5.1.tgz
+
+wget https://mirrors.estointernet.in/apache/kafka/2.5.1/kafka_2.12-2.5.1.tgz
+
+3. Starting zookeeperr 
+
+/home/kafka/kafka_2.12-2.6.0/bin> ./zookeeper-server-start.sh -daemon /home/kafka/kafka_2.12-2.6.0/config/zookeeper.properties
+Check logs tail -n 5 /home/kafka/kafka_2.12-2.6.0/logs/zookeeper.out
+
+4. Start kafka server and check logs
+/home/kafka/kafka_2.12-2.6.0/bin> ./kafka-server-start.sh -daemon /home/kafka/kafka_2.12-2.6.0/config/server.properties
+/home/kafka/kafka_2.12-2.6.0/logs>tail -n 10 ~/logs/kafkaServer.out
+
+**Utility Scripts to start/stop all available**
+
+Source : https://courses.datacumulus.com/downloads/kafka-security-a42/
+D:\Kafka-Security-Udemy\code_v3\Kafka-Security-master
+
+Refer "Service" file extension - files are setup files 
+For Zookeeper the setup script : D:\Kafka-Security-Udemy\code_v3\Kafka-Security-master\Setup-Zookeeper-Security\zookeeper
+
