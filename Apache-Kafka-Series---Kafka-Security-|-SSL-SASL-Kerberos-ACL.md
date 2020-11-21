@@ -1,5 +1,7 @@
 # Apache Kafka Series - Kafka Security | SSL SASL Kerberos ACL
 
+Kafka Security in 0.10 version
+
 Aditional s/w : 
 
 Download and Install Ubuntu Bash for Windows: https://docs.microsoft.com/en-us/windows/wsl/install-win10 MobaXterm for all the activities in the terminals if you want to have the setup Gerd has: https://mobaxterm.mobatek.net/https://github.com/simplesteph/kafka-security-manager
@@ -47,6 +49,20 @@ that
 
 ACL (Access Control Lists) have to be maintained by adminstrations and 
 onboard new users
+
+**Course Structure**
+
+Part 1 :  Encryption
+
+Setup Kafka in AWS   + SSL Encryption
+
+Part 2 : Authentication
+
+SSL Authentication + SASL Kerberos Authentication
+
+Part 3 : Authorisation
+
+ACLs in Zookeeper
 
 
 
