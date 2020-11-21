@@ -57,8 +57,8 @@ Couse i find it good - 22/10/2020
 31. Spring boot security and OAuth2 deep dive - udemy - Sivaprasad Valluru
 32. Java Application Performance and memory management - udemy - Matt Greencroft
 33. Ultimate Prometheus - Eldan Elias
+33. Apache Kafka Series - Kafka Security | SSL SASL Kerberos ACL - Stephen Maarek
 
-Your progress
 
 OWN
 1. AWS Fargate with Java, Spring Boot and Docker Microservices - 28 mins
