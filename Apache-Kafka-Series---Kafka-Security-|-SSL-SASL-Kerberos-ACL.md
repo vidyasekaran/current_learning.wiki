@@ -210,6 +210,34 @@ openssl req -new -newkey rsa:4096 -days 365 -x509 -subj "/CN=Kafka-Security-CA" 
 # once kafka is rebooted we will test the SSL certificates once again to make sure they are correctly applied.
 
 
+# Create kafka broker certificate
+
+export SRVPASS=serversecret
+
+[root@ip-172-31-39-218 ssl]# keytool -genkey -keystore kafka.server.keystore.jks -validity 365 -storepass $SRVPASS -keypass $SRVPASS -dname "CN=ec2-15-206-248-73.ap-south-1.compute.amazonaws.com" -storetype pkcs12
+
+keytool -list -v -keystore kafka.server.keystore.jks
+password = serversecret
+
+
+Sign a Certificate is a  2 step process 1st we need send a signing request to CA cerficate authority and then send the file (in our case -cert-file)
+
+Request CA to get a certificate signed - we get **cert-file** created
+keytool -keystore kafka.server.keystore.jks -certreq -file cert-file -storepass $SRVPASS -keypass $SRVPASS
+this command creates -> cert-file
+
+-rw-r--r-- 1 root root 1513 Nov 21 10:09 cert-file
+
+Send cert-file generated from previous command to CA and we get "cert-signed" file as output.
+openssl x509 -req -CA ca-cert -CAkey ca-key -in cert-file -out cert-signed -days 365 -CAcreateserial -passin pass:$SRVPASS
+
+-rw-r--r-- 1 root root 2126 Nov 21 10:12 cert-signed
+
+
+
+
+
+
 
 
 
