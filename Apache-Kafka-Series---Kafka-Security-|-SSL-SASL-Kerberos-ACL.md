@@ -155,6 +155,16 @@ Comment already existing below config and enable value for both
 advertised.listeners=PLAINTEXT://##your-public-DNS##:9092
 zookeeper.connect=##your-public-DNS##:2181
 
+**Create Kafka Topic**
 
+~/kafka/bin/kafka-topics.sh --zookeeper ec2-18-196-169-2.eu-central-1.compute.amazonaws.com:2181 --create --topic kafka-security-topic --replication-factor 1 --partitions 2
+
+**Create Kafka Consumer**
+
+[root@ip-172-31-39-218 bin]# ./kafka-console-consumer.sh --bootstrap-server ec2-18-196-169-2.eu-central-1.compute.amazonaws.com:9092 --topic kafka-security-topic
+
+**Create Kafka Producer**
+
+[root@ip-172-31-39-218 bin]# ./kafka-console-producer.sh --broker-list ec2-18-196-169-2.eu-central-1.compute.amazonaws.com:9092 --topic kafka-security-topic
 
 
