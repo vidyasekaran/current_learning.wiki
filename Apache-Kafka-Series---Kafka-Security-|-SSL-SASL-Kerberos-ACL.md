@@ -192,4 +192,24 @@ We will setup a certificate authority
 **we will create a certificate for our kafka broker**
 **we will verfiy the content of the SSL Certificates**
 
+# Steps to create certificate authority, 
+
+# Creating a private Certificate Authority
+
+**we are requesting new keys with rsa encryption with key length 4096 with 365 days valid as subject with command name 
+
+we receive 2 files "ca-key" (private key of ca) ca-cert (public key) used to import on trust store later on
+openssl req -new -newkey rsa:4096 -days 365 -x509 -subj "/CN=Kafka-Security-CA" -keyout ca-key -out ca-cert -nodes
+
+
+
+# configure  keystore and truststore for kafka broker
+
+# using certificate we have generated, we will setup kafka broker to use SSL on port 9093
+
+# once kafka is rebooted we will test the SSL certificates once again to make sure they are correctly applied.
+
+
+
+
 
