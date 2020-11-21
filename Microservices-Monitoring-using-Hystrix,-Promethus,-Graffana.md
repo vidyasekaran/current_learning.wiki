@@ -157,3 +157,4 @@ Click : http://localhost:9090/targets
 
 D:\softwares\prometheus-2.22.1.windows-amd64>prometheus --config.file=D:\\softwares\\prometheus-2.22.1.windows-amd64\\prometheus.yml			
 
+Go to : http://localhost:9090/  and check statis and graphs
