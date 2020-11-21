@@ -80,11 +80,62 @@ Check logs tail -n 5 /home/kafka/kafka_2.12-2.6.0/logs/zookeeper.out
 /home/kafka/kafka_2.12-2.6.0/bin> ./kafka-server-start.sh -daemon /home/kafka/kafka_2.12-2.6.0/config/server.properties
 /home/kafka/kafka_2.12-2.6.0/logs>tail -n 10 ~/logs/kafkaServer.out
 
-**Utility Scripts to start/stop all available**
+
+# **Utility Scripts to start/stop all available**
+
 
 Source : https://courses.datacumulus.com/downloads/kafka-security-a42/
 D:\Kafka-Security-Udemy\code_v3\Kafka-Security-master
 
 Refer "Service" file extension - files are setup files 
 For Zookeeper the setup script : D:\Kafka-Security-Udemy\code_v3\Kafka-Security-master\Setup-Zookeeper-Security\zookeeper
+
+To start stop 
+cd D:\Kafka-Security-Udemy\code_v3\Kafka-Security-master\Setup-Zookeeper-Security
+sudo systemctl enable zookeeper
+
+cd D:\Kafka-Security-Udemy\code_v3\Kafka-Security-master\Setup-Kafka
+sudo systemctl enable kafka 
+
+**NOTE: Copy the start/stop utility file to AWS EC2 or anywhere and use it.**
+
+**Stop Zookeeper**
+
+/home/kafka/kafka_2.12-2.6.0/bin
+[root@ip-172-31-39-218 bin]# ./zookeeper-server-stop.sh
+
+**Stop Kafka**
+
+/home/kafka/kafka_2.12-2.6.0/bin
+[root@ip-172-31-39-218 bin]# ./kafka-server-stop.sh
+
+
+stop kafka server and zookeeper-server.stop.sh
+
+/home/kafka/kafka_2.12-2.6.0/bin/kafka-server-stop
+/home/kafka/kafka_2.12-2.6.0/bin/zookeeper-server.stop.sh
+
+
+To automatically start /stop service in linix 
+
+you create a file /etc/systemd/system/zookeeper.service and place below content in there... same for kafka also
+
+[Unit]
+Description=Apache Zookeeper server
+Documentation=http://zookeeper.apache.org
+Requires=network.target remote-fs.target
+After=network.target remote-fs.target
+
+[Service]
+Type=simple
+ExecStart=/home/kafka/kafka_2.12-2.6.0/bin/zookeeper-server-start.sh /home/kafka/kafka_2.12-2.6.0/zookeeper.properties
+ExecStop=/home/kafka/kafka_2.12-2.6.0/bin/zookeeper-server-stop.sh
+
+[Install]
+WantedBy=multi-user.target
+
+once above process is done u can start stop kafka/zookeeper
+sudo systemctl enable zookeeper
+sudo systemctl enable kafka
+
 
