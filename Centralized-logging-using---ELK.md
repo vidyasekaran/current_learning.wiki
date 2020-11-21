@@ -1,5 +1,6 @@
 # Refer Part I and Part 2 
 -------------------------
+
 In part 2 i was able to download and run zookeeper and kafka create a topic "test"  and run a consumer. 
 Refer Part 2 down for more details.
 
