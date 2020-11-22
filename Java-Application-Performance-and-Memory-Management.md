@@ -692,4 +692,16 @@ After 1min i can now see the result of flight recording now....
 RED ones are the error....
 
 
+# Install Graalvm
+
+Download graalvm : https://github.com/graalvm/graalvm-ce-builds/releases
+
+GraalVM Benefits with respect to performance
+
+- Alternative JVM
+- Alternative Java Compiler
+- Native Compiler (no jvm reqired)
+
+cd /d/softwares/graalvm-ce-java8-windows-amd64-20.3.0/graalvm-ce-java8-20.3.0/bin
+
 
