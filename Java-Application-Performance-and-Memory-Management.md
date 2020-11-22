@@ -569,3 +569,40 @@ Below is the default for Java 9
 
 -XX:+UseConcMarkSweepGC
 -XX:+UseG1GC    (Default garbage collector for java 10)
+
+
+# Benchmarking with JMH 
+
+local code used : D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\End Of Chapter Workspaces\Chapter 18\jmhBenchmarking (Code came from this course)
+
+http://tutorials.jenkov.com/java-performance/jmh.html
+
+The easiest way to get started with JMH is to generate a new JMH project using the JMH Maven archetype. The JMH Maven archetype will generate a new Java project with a single, example benchmark Java class, and a Maven pom.xml file. The Maven pom.xml file contains the correct dependencies to compile and build your JMH microbenchmark suite.
+
+Here is the Maven command line needed to generate a JMH project template:
+mvn archetype:generate -DinteractiveMode=false  -DarchetypeGroupId=org.openjdk.jmh -DarchetypeArtifactId=jmh-java-benchmark-archetype 
+-DgroupId=com.jenkov -DartifactId=first-benchmark -Dversion=1.0
+
+You can Continue using this  
+http://tutorials.jenkov.com/java-performance/jmh.html
+--------------------------------------------------
+
+
+# I have taken a dirvertion - am following the course and benching marking using the code provided in the couse....
+cd D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\End Of Chapter Workspaces\Chapter 18\jmhBenchmarking
+
+mvn clean install
+
+Gives 2 artifact 
+
+test-1.0.jar (contain our @Benchmark method code we have written)
+benchmarks.jar  JMH Benching code  - we need to run this to bench mark our code)
+
+Run 
+---
+java 
+java -jar benchmarks.jar  (This will take 25 mins)..
+
+java -jar benchmarks.jar -h  (-h gives command line modes we can use)..
+
+
