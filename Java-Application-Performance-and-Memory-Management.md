@@ -535,8 +535,7 @@ provide the input to the progam
 Now run the program and check to see 
 >jps (shows process)
 
+Check using JVisualVM or jinfo to see if it works correctly
 jinfo -flag NewRatio 
-
-
 
 
