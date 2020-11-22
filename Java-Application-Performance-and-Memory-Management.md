@@ -556,4 +556,16 @@ jinfo -flag MaxTenuringThreshold 10940
 -XX:MaxTenuringThreshold=15 (Means jvm allows an object 15 times before moving it to old generation)
 
 
+# Choosing a Garbage Collector
 
+**Pre Java 9**
+
+3 Types of Garbage Collectors
+
+- Serial   (when gc hapens app is on hold)  -XX:+UseSerialGC
+- Parallel  (-XX:+UseParallelGC - default gc for Java 9; works on young generation, minor, if we have multiple process running and for larger dataset good)
+- Mostly Concurrent (app wont pause; while mark it pause; stop the world is stopped).
+Below is the default for Java 9
+
+-XX:+UseConcMarkSweepGC
+-XX:+UseG1GC
