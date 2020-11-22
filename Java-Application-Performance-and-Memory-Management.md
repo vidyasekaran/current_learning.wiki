@@ -491,5 +491,52 @@ choose Shortest path to Accumulation point or Accumulated Objects in dominator t
 that are retained in heap otherwise  objects which are not garbage collected.
 
 
+======================
+Used to verfiy how many times a garbage collection runs
+-Xmx10m -verbose:gc   (10mb provided and -verbose:gc to see how gc is running)
+
+Allocate 10 mb of heap and check garbage collection pattern
+
+We see output like this
+
+GC (Allocation Failure)     --> Minor GC
+[Full GC (Ergonomics) 7130K ->6310K(9216K) --> Major GC
+
+=======================================================================================================
+
+-XX:NewRatio=4  
+
+This means we want our older generation to be 4 times to young generation i.e if heap size =10mb then old generation == 8mb and young generation = 2mb
+
+-verbose:gc
+-XX: -UseAdaptiveSizePolicy
+
+> jps
+
+8960 Main
+8820 Jps
+10236 Main
+5100
+
+jinfo is used to apply some policy to running JVM process
+
+jinfo -flag UseAdaptiveSizePolicy 10236
+
+jinfo -flag NewRatio 10236
+-XX:NewRatio=2
+(Older generation will be twice as big as new generation)
+
+
+# Split the memory for equally for young and older generations
+
+provide the input to the progam 
+-Xmx20m -XX:NewRatio=1
+
+Now run the program and check to see 
+>jps (shows process)
+
+jinfo -flag NewRatio 
+
+
 
 
