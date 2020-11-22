@@ -544,7 +544,16 @@ jinfo -flag NewRatio
 Provides 1/5 of the Heap space allocated to Survior space
 
 
+# How many generations should an object survive before it becomes part of old generation. That is if we want the objects to live in young generation 
+longer 
 
+-XX:MaxTenuringThreshold =n
+
+check to see 
+
+jps
+jinfo -flag MaxTenuringThreshold 10940
+-XX:MaxTenuringThreshold=15 (Means jvm allows an object 15 times before moving it to old generation)
 
 
 
