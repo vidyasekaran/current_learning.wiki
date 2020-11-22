@@ -591,18 +591,100 @@ http://tutorials.jenkov.com/java-performance/jmh.html
 # I have taken a dirvertion - am following the course and benching marking using the code provided in the couse....
 cd D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\End Of Chapter Workspaces\Chapter 18\jmhBenchmarking
 
+# The benchmarks.jar File
+
+When you build your JMH benchmarks, Maven will always generate a JAR file named benchmarks.jar in the target directory (Maven's standard output directory). The benchmarks.jar file contains everything needed to run your benchmarks. It contains your compiled benchmark classes as well as all JMH classes needed to run the benchmark. If your benchmarks has any external dependencies (JAR files from other projects needed to run your benchmarks), declare these dependencies inside the Maven pom.xml, and they will be included in the benchmarks.jar too. Since benchmarks.jar is fully self contained, you can copy that JAR file to another computer to run your JMH benchmarks on that computer.
+
 mvn clean install
 
 Gives 2 artifact 
+----------------
 
 test-1.0.jar (contain our @Benchmark method code we have written)
 benchmarks.jar  JMH Benching code  - we need to run this to bench mark our code)
 
 Run 
 ---
-java 
-java -jar benchmarks.jar  (This will take 25 mins)..
 
+java -jar benchmarks.jar  (This will take 25 mins)..
 java -jar benchmarks.jar -h  (-h gives command line modes we can use)..
+
+from -h option we can now find average time it takes for each method
+java -jar benchmarks.jar -bm avgt
+
+# Performance and Benchmarking Excercise Using Java Mission Control
+
+We can use this if we use  openjdk or oraclejdk licensed version
+JMC is opensorce which is part of openjdk  - we can use flight mode etc in here which was licensed before.
+
+https://www.oracle.com/java/technologies/javase/products-jmc7-downloads.html
+downloaded : D:\softwares\jmc-7.1.2_windows-x64
+
+# How to run JMC
+D:\softwares\jmc-7.1.2_windows-x64\bin>jmc -vm "C:\Program Files\Java\jdk1.8.0_271\bin"
+
+# 2 modes - 
+
+mbean - Used to see live stats..
+flight mode - Run and check the stats later - 
+
+# MBean - Click on this..
+
+You have + symbols in Dashboard where you can see different Dials like Heap memory, CPU dials shows quick information of the system, where you can add new Dial, add additional attribute to processor or memory
+You can Press + Symbol to add new Dial (Example: Eden Space), Add new Graph (Example: Memory used)
+
+
+MBean Browser 
+-------------
+different way of viewing stats
+You can right click and visualize this meaning you can add to dashboard and other places...
+
+system, memory and diagnostic command tab
+------------------------------------------
+memory shows gc info
+diagnostic command tab - list of commands we can use against jvm - select the click on "Execute" - it shows the detail
+VM.version - shows our jvm version
+VM.flag shows all the flags STS uses when starting our program
+
+
+# Flight Recording
+
+You will need to run your progrm with below parameters
+
+-XX:+UnlockCommercialFeatures -XX:+FlightRecorder
+
+UnlockCommercialFeatures - for oracle jvm with license
+
+FlightRecorder - for openjdk
+
+
+
+
+
+Run the JMC 1st
+---------------
+
+We have used JVisualVM to check the heap and garbage collection etc but to need to focus on CPU behaviour, disk usage, network  so to how 
+what is happening in the jvm we need to use  a profiler. it is a seperate application that connects to java vm and so we can review. 
+It slows down jvm beware.
+
+
+JMC is a profiler used to 
+You can see application info, JVM internals etc.
+
+
+D:\softwares\jmc-7.1.2_windows-x64\bin>jmc -vm "C:\Program Files\Java\jdk1.8.0_271\bin"
+
+Import below project into workspace
+
+Run the main program in the below and in the JMC Start the Flight Recording for 1 minute - double click on main and flight recording....once it
+completes it will show result.
+
+D:\Udemy_App-Perf-MemoryMgmt\PracticalsAndCode\End Of Chapter Workspaces\Chapter 17\FibonnaciPrimesImproved
+
+After 1min i can now see the result of flight recording now....
+
+RED ones are the error....
+
 
 
