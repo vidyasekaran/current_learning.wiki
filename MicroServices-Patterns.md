@@ -34,3 +34,28 @@ high-level domain model - subdomains often have a key domain object
 
 https://microservices.io/patterns/refactoring/strangler-application.html
 
+
+# Saga MicroServices Pattern
+
+https://www.youtube.com/watch?v=WnZ7IcaN_JA
+
+
+2 Types of 
+
+- Choreography (Events based 
+	-evey ms registered 
+
+CONS
+----
+   - Can end up in deadlock if one ms fails
+   - lesser events better
+   - difficult to test
+
+- Orchestration (Orchestrator is central and it control whole flow)
+
+CONS
+----
+Single server so it need to have a mapping of each service and it knows all service - tightly coupled breaks
+MS.
+
+
