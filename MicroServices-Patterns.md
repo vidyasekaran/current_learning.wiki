@@ -59,3 +59,54 @@ Single server so it need to have a mapping of each service and it knows all serv
 MS.
 
 
+
+# Strangler Application Pattern
+https://www.youtube.com/watch?v=8h3moilCpQ4
+GitHub: https://github.com/TechPrimers or https://techprimers.github.io/
+
+Modernizing app by incrementally developing a new (strangler)
+application around the legacy application. The strangler
+application has a microservice architecture.
+
+
+GitHub: https://github.com/TechPrimers or https://techprimers.github.io/
+
+Pattern to migrate monoliths to Microservices
+
+Monolith to modular monoliths - easy to interact within app - easy to navigate in project and we can refactor 
+it is easy to migrate modular monoliths to microservices than non modular microservice.
+
+We can take each module and migrate into a strangler application
+
+what is strangler application pattern? - 
+
+monolith to ms case study using an ecomm app
+
+
+
+Case Study Ecommerce app
+------------------------
+
+Has - UI, Authentication, Products, Carts, Payment, Orders
+
+1) Segregate - Payments first as a seperate microservice and have a database for it and invoke it
+from Ecommerence monolith application.
+
+2) Segregate - Orders and have it as a seperate microservice and have a database for it and invoke it from Ecomm monolith app.
+
+3)Segregate - Authentication - 
+
+when all modules of monolith is segregated then 
+Auth service needs to be used by all services and UI need to 
+communicate with all microservice. 
+
+Add Discovery Service (redirect traffice from UI)
+
+Include API Gateway 
+
+
+
+UI --> API Gateway --> DiscoveryService ---> order --DB
+					---> product --db
+
+                          Authentication
