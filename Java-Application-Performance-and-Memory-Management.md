@@ -628,6 +628,11 @@ D:\softwares\jmc-7.1.2_windows-x64\bin>jmc -vm "C:\Program Files\Java\jdk1.8.0_2
 mbean - Used to see live stats..
 flight mode - Run and check the stats later - 
 
+**You can choose continous recording which we need to do in production system and we can dump the result to file and the analyse it and it opens 
+you can dump whole recoding or part
+.**
+
+
 # MBean - Click on this..
 
 You have + symbols in Dashboard where you can see different Dials like Heap memory, CPU dials shows quick information of the system, where you can add new Dial, add additional attribute to processor or memory
