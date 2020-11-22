@@ -538,4 +538,13 @@ Now run the program and check to see
 Check using JVisualVM or jinfo to see if it works correctly
 jinfo -flag NewRatio 
 
+# Split the size of heap between Young generation and Survivor space
+
+-Xmx20m -XX:NewRation=1 -XX:SurvivorRatio=5
+Provides 1/5 of the Heap space allocated to Survior space
+
+
+
+
+
 
