@@ -568,4 +568,4 @@ jinfo -flag MaxTenuringThreshold 10940
 Below is the default for Java 9
 
 -XX:+UseConcMarkSweepGC
--XX:+UseG1GC
+-XX:+UseG1GC    (Default garbage collector for java 10)
