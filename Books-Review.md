@@ -348,6 +348,7 @@ Chapter 8, Epilogue
 Finally, this chapter examines microservices and microservice architecture in atimeless context, and emphasizes the central theme of the book: adaptability to change.
 
 
+
 Best Practices
 
 These resources provide guidance on what to do—and what not to do—when it
@@ -374,3 +375,120 @@ Example Implementations - Refer in book
 • Gilt
 — http://www.infoq.com/presentations/microservices-dependencies
 — http://www.infoq.com/news/2015/04/scaling-microservices-gilt
+
+
+Chapter 3 : 
+
+In this chapter we will lay the groundwork for thinking about your application in a
+way that helps you unlock the potential value of a microservices system. The concepts
+introduced are rooted in some pretty big domains: design, complexity, and systems
+thinking. But you don’t need to be an expert in any of those fields to be a good micro‐
+service designer. Instead, we will highlight a model-driven way of thinking about
+your application that encapsulates the essential parts of complexity and systems
+thinking. Finally, at the end of this chapter we will introduce an example of a design
+process that can help promote a design-driven approach to microservices implemen‐
+tation.
+
+With that in mind, Figure 3-1 depicts a microservice design model comprised of five parts: Service, Solution, Process and Tools, Organization, and Culture
+
+**Service**
+Implementing well-designed microservices and APIs are essential to a microservice
+system. In a microservice system, the services form the atomic building blocks from
+which the entire organism is built. If you can get the design, scope, and granularity of
+your service just right you’ll be able to induce complex behavior from a set of compo‐
+nents that are deceptively simple.
+In Chapter 5 we’ll give you some guidance on designing effective microservices and
+APIs.
+
+**Solution**
+A solution architecture is distinct from the individual service design elements
+because it represents a macro view of our solution. When designing a particular
+microservice your decisions are bounded by the need to produce a single output—the
+service itself. Conversely, when designing a solution architecture your decisions are
+bounded by the need to coordinate all the inputs and outputs of multiple services.
+This macro-level view of the system allows the designer to induce more desirable sys‐
+tem behavior. For example, a solution architecture that provides discovery, safety, and
+routing features can reduce the complexity of individual services.
+We will dive into the patterns that you can employ to produce good microservice sys‐
+tem behavior in Chapter 6.
+
+**Process and Tools**
+Your microservice system is not just a byproduct of the service components that han‐
+dle messages at runtime. The system behavior is also a result of the processes and
+tools that workers in the system use to do their job. In the microservice’s system, this
+usually includes tooling and processes related to software development, code deploy‐
+ment, maintenance, and product management.
+Choosing the right processes and tools is an important factor in producing good
+microservice system behavior. For example, adopting standardized processes like
+DevOps and Agile or tools like Docker containers can increase the changeability of
+your system. In Chapters 4 and 6 we will take a closer look at the processes and tools
+that can have the biggest impact on a microservices system.
+
+**Organization**
+How we work is often a product of who we work with and how we communicate.
+From a microservice system perspective, organizational design includes the structure,
+direction of authority, granularity, and composition of teams. Many of the companies
+that have had success with microservice architecture point to their organizational
+design as a key ingredient. But organizational design is incredibly context-sensitive
+and you may find yourself in a terrible situation if you try to model your 500+
+employee enterprise structure after a 10-person startup (and vice versa).
+
+A good microservice system designer understands the implications of changing these
+organizational properties and knows that good service design is a byproduct of good
+organizational design. We will dive deeper into team design concepts in Chapter 4.
+
+**Putting it Together: The Holistic System**
+When put together all of these design elements form the microservices system. They
+are interconnected and a change to one element can have a meaningful and some‐
+times unpredictable impact on other elements. The system changes over time and is
+unpredictable. It produces behavior that is greater than the behavior of its individual
+components. It adapts to changing contexts, environments, and stimuli.
+In short, the microservices system is complex and teasing desirable behaviors and
+outcomes from that system isn’t an easy task. But some organizations have had enor‐
+mous success in doing so and we can learn from their examples.
+
+# A Microservices Design Process
+
+Figure 3-2 illustrates a framework for a design process that you can use in your own
+microservice system designs. In practice, it is likely that you’ll need to customize the
+process to fit within your own unique constraints and context. You might end up
+using these design activities in a different order than given here. You may also decide
+that some activities aren’t applicable to your goals or that other steps need to be
+added.
+
+Set Optimization Goals  --> Develop  Principles  --> Sketch the System Design  --> Implement, Observe, and Adjust
+
+**Set Optimization Goals**
+The behavior of your microservice system is “correct” when it helps you achieve your
+goals. There isn’t a set of optimization goals that perfectly apply to all organizations,
+so one of your first tasks will be to identify the goals that make sense for your particu‐
+lar situation. The choice you make here is important—every decision in the design
+process after this is a trade-off made in favor of the optimization goal.
+
+For example, a **financial information system might be optimized for reliability and**
+**security above all other factors**. That doesn’t mean that changeability, usability, and
+other system qualities are unimportant—it simply means that the designers will
+always make decisions that favor security and reliability above all other things.
+
+
+**Development Principles**
+
+Underpinning a system optimization goal is a set of principles. Principles outline the
+general policies, constraints, and ideals that should be applied universally to the
+actors within the system to guide decision-making and behavior. The best designed
+principles are simply stated, easy to understand, and have a profound impact on the
+system they act upon.
+
+
+**Sketch the System Design**
+
+
+**Implement, Observe, and Adjust**
+
+The perfect microservice system provides perfect information about all aspects of the
+system across all the domains of culture, organization, solution architecture, services,
+and process. Of course, this is unrealistic. It is more realistic to gain essential visibility
+into our system by identifying a few key measurements that give us the most valuable
+information about system behavior. In organizational design, this type of metric is
+known as a key performance indicator (KPI). The challenge for the microservice
+designer is to identify the right ones
