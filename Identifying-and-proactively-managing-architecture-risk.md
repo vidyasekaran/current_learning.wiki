@@ -4,4 +4,10 @@ Bringing skills in standardized architecture toolsets, patterns, and methods alo
 
 http://www.ijtrd.com/papers/IJTRD4088.pdf
 
+
+
+Common Challenges in Architecture
+Evaluating an Architecture
+Evaluating using Risk Analysis
+
 https://ndiastorage.blob.core.usgovcloudapi.net/ndia/2011/system/12990_McNairThursday.pdf
