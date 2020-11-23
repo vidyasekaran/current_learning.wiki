@@ -492,3 +492,148 @@ into our system by identifying a few key measurements that give us the most valu
 information about system behavior. In organizational design, this type of metric is
 known as a key performance indicator (KPI). The challenge for the microservice
 designer is to identify the right ones
+
+
+===========================
+
+Book 8 : NOSQL Web Development with Apache Cassandra (Deepak Vohra)
+
+What This Book Covers
+
+In Chapter 1, “Using Cassandra with Hector,” you learn how to use the Hector Java client to access Cassandra and create a CRUD (create, read, update, delete) application in the Eclipse IDE.
+
+Chapter 2, “Querying Cassandra with CQL,” introduces the Cassandra Query Language (CQL), which is similar in syntax to SQL. It discusses the INSERT, SELECT, UPDATE,WHERE, BATCH, and DELETE clauses in CQL, with an example. Chapter 2 is based on
+
+Chapter 3, “Using Cassandra with DataStax Java Driver,” discusses using CQL 3 with the Datastax Java client in the Eclipse IDE. In addition to CRUD, it discusses the support for running an Async query and a prepared statement query.
+
+In Chapter 4, “Using Apache Cassandra with PHP
+In Chapter 5, “Using a Ruby Client with Cassandra
+Chapter 6, “Using Node.js with Cassandra
+Chapter 7, “Migrating MongoDB to Cassandrausing the Hector Java client. 
+Chapter 8, “Migrating Couchbase to Cassandra
+Chapter 9, “Using Cassandra with Kundera,” introduces Kundera, a JPA 2.0–complaint
+object–data store mapping library for NoSQL data stores. In this chapter, you will create
+a JPA project, a JPA entity class, and a JPA client class in the Eclipse IDE. Then you will
+configure the object–data store mapping in the persistence.xml file. Finally, you will run
+CRUD operations on Cassandra using the JPA application.
+In Chapter 10, “Using Spring Data with Cassandra,” you will use Apache Cassandra with
+the Spring Data project. You will create a Maven project in the Eclipse IDE to run CRUD
+operations on Cassandra with Spring Data.
+
+
+============================================
+
+Book 9 : Usage-Driven Database Design - From Logical Data Modeling through Physical Schema Definition
+Taming NoSQL and relational schemas
+
+This book is divided into five parts. 
+
+**Part I consists of a single chapter; **
+
+Chapter 1,“Introduction to Usage-Driven Database Design,” introduces the four database design principles. Although these principles are geared toward database design, they are, in fact, a sound starting point for any system development activity. The chapter ends with the introduction of usage-driven database design, an end-to-end framework for developing a functioning database, starting with the logical data model and ending with a physical
+database schema.
+
+**Part II focuses on logical data modeling. **
+
+Chapter 2, “The E-R Approach,” introduces Peter Chen’s entity-relationship (E-R) approach, while 
+
+Chapter 3, “More About the E-R Approach,” focuses on more advanced logical data modeling topics. 
+
+Chapter 4, “Building the Logical Data Model,” uses the Usage-Driven Database Design: Logical Data Modeling
+phase as a template to tackle the real-world tasks of actually building a logical data model
+for an enterprise.
+
+Chapter 5, “LDM Best Practices,” presents lessons learned from the database
+trenches. 
+
+Chapter 6, “LDM Pitfalls,” gives advice on what to avoid when data modeling.
+
+Chapter 7, “LDM Perils to Watch For,” presents some logical data modeling cautionary
+tales.
+
+In Part III, the logical data model becomes a functioning database schema.
+
+Chapter 8, “Introduction to Physical Database Design,” presents a limited history of data management; however, the focus is gaining practical rather than historical insight. The concepts presented are used in later chapters for creating great databases.
+
+Chapter 9, “Introduction to Physical Schema Definition,” introduces the four steps in the Usage-Driven Database Design: Physical Schema Definition phase that will turn the logical data model into a physical database schema.
+
+Chapter 10, “Transformation: Creating the Physical Data Model,” converts the logical data model into a physical data model.
+
+Chapter 11, “Utilization: Merging Data and Process,” modifies the physical data model to reflect exactly how an application will use the database. This is an important chapter because many database design approaches do not adequately take data usage
+into account.
+
+Chapter 12, “Formalization: Creating a Schema,” converts the modified physical data model into a functioning physical database schema and subschemas.
+
+Chapter 13, “Customization: Enhancing Performance,” addresses those situations
+where a simple database design cannot handle the load that will be placed on it. **This**
+**step introduces performance-enhancing techniques (software, hardware, NoSQL, etc.)**
+**that can be applied to almost any situation to accommodate almost any performance**
+**requirements.**
+
+Chapter 14, “The Data Warehouse,” shows how U3D can be used to construct a data
+warehouse to support a decision support system.
+
+Chapter 15, “The Big Data Decision Support System,” shows how U3D can be used
+with nontraditional data management products, such as Hadoop, to accommodate
+unstructured Big Data.
+
+Part IV contains a single chapter, Chapter 16, “A Look Ahead,” which discusses where
+the DBMS community (teachers, vendors, and technical users) are or should be going.
+Part V contains five appendixes that include a glossary, data management object
+definitions, formulas, and a list of U3D deliverables.
+
+**This book is aggressively practical and generic.** For example, it vigorously keeps logical data modeling logical, while holding off on physical issues until physical database design—not to justify some philosophical or theoretical construct but for the practical reason that it greatly increases the chances of developing a successful database design. It is DBMS generic or agnostic in that it does not tie the hands of the developer who
+is attempting to solve real-world information management problems. The right solution might involve a relational DBMS or it might require a NoSQL DBMS. Or, more likely, the DBMS choice was made some time ago, and now the database designer needs help in making the best of an imperfect DBMS situation.
+In summary, this book is for the undervalued data management professional who has to transform a combination of glossy DBMS vendor brochures and dry textbook commentary into a functioning fundamental part of the enterprise.
+
+=============================
+
+Book 9 : Expert Apache Cassandra Administration -- Install, configure, optimize, and secure Apache Cassandra databases
+
+What this book covers
+
+Chapter 1, Quick Start, is about getting excited and gaining instant gratification. If
+you have no prior experience with Cassandra, you leave this chapter with enough
+information to get yourself started on the next big project.
+
+Chapter 2, Cassandra Architecture, covers design decisions and Cassandra's internal
+plumbing. If you have never worked with a distributed system, this chapter has a lot
+of useful distributed design concepts. This chapter will be helpful for the rest of the
+book when we look at patterns and infrastructure management. It will also help you
+to understand the discussion of the Cassandra mailing list and JIRA. It is a theoretical
+chapter; you may skip it and come back later.
+
+Chapter 3, Design Patterns, discusses various design decisions and their pros
+and cons. You will learn about Cassandra limitations and capabilities. If you are
+planning to write a program that uses Cassandra, this is the chapter for you. Do not
+miss Chapter 9, Introduction to CQL 3 and Cassandra 1.2 for CQL.
+
+Chapter 4, Deploying a Cluster, is a full chapter about how to deploy a cluster correctly.
+Once you have gone through the chapter, you will realize it is not really hard to
+deploy a cluster. It is probably one of the simplest distributed systems.
+
+Chapter 5, Performance Tuning, explains how to get the most out of the hardware
+the cluster is deployed on. Usually you will not need to rotate lots of knobs and
+the default is just fine.
+
+Chapter 6, Managing a Cluster, is about the daily DevOps drills. For example, scaling
+up a cluster, shrinking it down, replacing a dead node, and balancing the data load
+across the cluster.
+
+Chapter 7, Monitoring, talks about the various tools that you can use to monitor
+Cassandra. If you already have a monitoring system, you would probably
+want to plug Cassandra health monitoring to it, or you may choose to use
+dedicated Cassandra monitoring tools.
+
+Chapter 8, Integration, Shows how to integrate Cassandra with other tools. Cassandra
+is about large data sets, fast writes, and reads terabytes of data. What is the use of
+data if you can't analyze it? Cassandra can be smoothly integrated with various
+Hadoop projects, and integrating with tools such as Spark and Twitter Storm is just
+as easy. This chapter gives you an introduction to get you started with setting up
+Cassandra and Hadoop setup.
+
+Chapter 9, Introduction to CQL 3 and Cassandra 1.2, fills the version gap. At the time
+of writing this book, Cassandra's latest version was 1.1.11. The complete book uses
+that version and the Thrift API to connect to Cassandra. Cassandra 1.2 was released
+later and Cassandra 2.0 is also expected to be released anytime now. CQL 3 is the
+preferred way to query Cassandra, and Cassandra 1.2 has some interesting upgrades.
