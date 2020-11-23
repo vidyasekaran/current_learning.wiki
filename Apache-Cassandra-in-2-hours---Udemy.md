@@ -3,6 +3,73 @@ Resources stored local : D:\Udemy_Cassandra
 
 Cassandra Architecture
 
+Replication is must for HA
+
+Replication Factor (how much copies would be there )  + Replication Strategy (decides which all nodes carry those copies) 
+
+**SimpleStrategy**
+
+2 replication strategy - SimpleStrategy, Notework
+CREATE KEYSPACE FirstKeySpace WITH replication ={'class':'SimpleStrategy', 'replication_factor':'3'};
+
+If replication factor = 3 the coordinator node - figures out primary node and 2 nodes. It figures out primary node by derive a token key based on partition value and figure out primary node which is 3, the consequtive nodes 
+4 and 5 is found. Suppose  we have 6 nodes and node 6 is the coordinator node, coordinator
+would then send request to store data to nodes 3,4,5
+
+**NetworkTopologyStrategy**
+
+If replication factor = 3 the coordinator node - figures out primary node and 2 nodes. It figures out primary node by derive a token key based on partition value and figure out primary node which is 3, the consequtive nodes 
+4 and 5 is found.
+
+suppose  we have 6 nodes and node 6 is the coordinator node, coordinator
+would then send request to store data to nodes 3,4,5
+
+
+NetworkTopologyStrategy - used in multiple data centers
+
+USA and EU are data centers
+
+
+CREATE KEYSPACE FirstKeySpace WITH replication ={'class':'NetworkTopologyStrategy','USA':'3','EU':'2', 'replication_factor':'3'};
+
+2 coordinators ie USA and EU will together create 3 and 2  primary 
+and replica nodes in each datacenters
+
+
+# Tunable Consistency
+
+ Increase or decrese consistency
+ trade off b/w consistency and performance
+ configure consistency for read and write separately.
+
+write cons
+
+number of replicas on which write must succed before returning sucess to client.
+
+types : one, all, quoram, local quoram
+
+read consistency
+
+number of replicas to check for consistency b4 return data to client
+ types : one, all, quoram, local quoram
+
+functions differrent from write..
+
+one - coordinator thru snitch find fastest route between nodes and send request to fastest node get response and send to client.
+all -
+
+**Gossip protocol **: 
+
+Nodes gossips with each other every second to share state info about each other.
+
+**Accural failure detection model **
+
+If one nodes doesnot respond it marks suspicion level to that node
+
+
+
+
+
 
 
 Cassandra  Data Modeling et all
