@@ -8,3 +8,4 @@ https://developer.okta.com/blog/2017/06/15/build-microservices-architecture-spri
 Extracts from - Microservices for the Masses with Spring Boot, Angular,and JHipster
 https://github.com/oktadeveloper/spring-boot-microservices-example
 
+https://developer.okta.com/blog/2018/02/13/secure-spring-microservices-with-oauth
