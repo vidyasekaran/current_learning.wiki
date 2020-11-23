@@ -1,0 +1,10 @@
+
+
+https://www.youtube.com/watch?v=XHMnraI2Pg8 (Has details w.r.to hands on istio in GKE)
+
+OAuth inclusive https://www.jhipster.tech/using-uaa/
+https://developer.okta.com/blog/2017/06/15/build-microservices-architecture-spring-boot
+
+Extracts from - Microservices for the Masses with Spring Boot, Angular,and JHipster
+https://github.com/oktadeveloper/spring-boot-microservices-example
+
