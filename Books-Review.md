@@ -305,3 +305,72 @@ b. Is it time to purchase higher throughput networking equipment?
 c. How many machines are your cache misses costing? 
 d. Are enough of your users interacting with a complex feature in order to justify its continued existence?
 
+=================
+
+Book 7 : Microservice Architecture ALIGNING PRINCIPLES, PRACTICES, AND CULTURE
+
+Who Should Read This Book
+You should read this book if you are interested in the architectural, organizational,
+and cultural changes that are needed to succeed with a microservice architecture. We
+primarily wrote this book for technology leaders and software architects who want to
+shift their organizations toward the microservices style of application development.
+You don’t have to be a CTO or enterprise architect to enjoy this book, but we’ve writ‐
+ten our guidance under the assumption that you are able to influence the organiza‐
+tional design, technology platform, and software architecture at your company
+
+
+Microservice Architecture Reading List
+
+Here’s a quick rundown of the chapters:
+
+Chapter 1, The Microservices Way
+This chapter outlines the principles, practices, and culture that define microservice architecture.
+
+Chapter 2, The Microservices Value Proposition
+This chapter examines the benefits of microservice architecture and some techniques to achieve them.
+
+Chapter 3, Designing Microservice Systems
+This chapter explores the system aspects of microservices and illustrates a design process for microservice architecture.
+
+Chapter 4, Establishing a Foundation
+This chapter discusses the core principles for microservice architecture, as well as the platform components and cultural elements needed to thrive.
+
+Chapter 5, Service Design
+This chapter takes the “micro” design view, examining the fundamental design concepts for individual microservices.
+
+Chapter 6, System Design and Operations
+This chapter takes the “macro” design view, analyzing the critical design areas for the software system made up of the collection of microservices.
+
+Chapter 7, Adopting Microservices in Practice
+This chapter provides practical guidance on how to deal with common challenges organizations encounter as they introduce microservice architecture.
+
+Chapter 8, Epilogue
+Finally, this chapter examines microservices and microservice architecture in atimeless context, and emphasizes the central theme of the book: adaptability to change.
+
+
+Best Practices
+
+These resources provide guidance on what to do—and what not to do—when it
+comes to implementing a microservice architecture:
+
+• Alagarasan, Vijay. “Seven Microservices Anti-patterns”, August 24, 2015.
+• Cockcroft, Adrian. “State of the Art in Microservices”, December 4, 2014.
+• Fowler, Martin. “Microservice Prerequisites”, August 28, 2014.
+• Fowler, Martin. “Microservice Tradeoffs”, July 1, 2015.
+• Humble, Jez. “Four Principles of Low-Risk Software Release”, February 16, 2012.
+Humble, Jez, Chris Read, and Dan North. “The Deployment Production Line”. In
+Proceedings of the conference on AGILE 2006, 113–118. IEEE Computer Society.
+• Kniberg, Henrik, and Anders Ivarsson. “Scaling Agile at Spotify”, October 2012.
+• Vasters, Clemens. “Sagas”, September 1, 2012.
+• Wootton, Benjamin. “Microservices are Not a Free Lunch”, April 8, 2014.
+
+Example Implementations - Refer in book
+
+
+• Amazon Web Services
+• Autoscout24
+• CA Technologies (Rally)
+• Disney
+• Gilt
+— http://www.infoq.com/presentations/microservices-dependencies
+— http://www.infoq.com/news/2015/04/scaling-microservices-gilt
