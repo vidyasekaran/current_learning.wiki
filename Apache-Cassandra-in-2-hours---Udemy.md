@@ -67,6 +67,25 @@ Nodes gossips with each other every second to share state info about each other.
 If one nodes doesnot respond it marks suspicion level to that node
 
 
+# How Write works in a single machine in a cluster
+
+Write  ----> commit logs  --> memtable  --> SSTables
+
+commit log
+
+disk file
+crash recovery
+one commit log per node
+
+
+memtable 
+in memory ds
+one memtable per table
+
+SSTables 
+
+Disk File
+immutable
 
 
 
