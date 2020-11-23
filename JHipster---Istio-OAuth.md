@@ -1,4 +1,4 @@
-
+https://www.jhipster.tech/jdl-studio/
 
 https://www.youtube.com/watch?v=XHMnraI2Pg8 (Has details w.r.to hands on istio in GKE)
 
@@ -9,3 +9,4 @@ Extracts from - Microservices for the Masses with Spring Boot, Angular,and JHips
 https://github.com/oktadeveloper/spring-boot-microservices-example
 
 https://developer.okta.com/blog/2018/02/13/secure-spring-microservices-with-oauth
+
