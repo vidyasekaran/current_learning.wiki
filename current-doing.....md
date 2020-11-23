@@ -1,9 +1,45 @@
 Things to completed - 20/11/2020
 
-1. Breaking monolith into ms including patterns such as Strangler,Domain driven etc
-2. Patterns such as Saga, CRQS 
-3. Cassandra, Kafka
-4. using promethius to monitor completed microservices eco
+1. Breaking monolith into ms including patterns such as Strangler,Domain driven etc - done
+2. Patterns such as Saga, CRQS  -- done 
+3. Cassandra, Kafka  - done
+4. using promethius to monitor completed microservices eco - need to do
+5. Code review and unit test case review for critical development items
+6. Manage risk identification and risk mitigation strategies associated with the architecture**
+7. Manage to deliver quality output through tools and with reduced effort
+8. Give input as needed to issues like tool and environment selection
+9. Ensure QMF process compliance
+
+job responsiblities
+
+• Define, document, and communicate it
+• Manage team to Perform documentation of the code changes using SDF framework so as to
+maintain an audit trail of the changes.
+• Participate in design discussions for acquiring better understanding of the product and domain.
+• Participate in requirements collation, clarification and analysis in order to evaluate impact and
+effort estimate.
+• Manage to deliver quality output through tools and with reduced effort
+**• Provide clarifications to the quality control team on the requirements and modifications done so**
+**as to facilitate their testing.**
+• Make sure the software and system architectures are in synchronization
+• Make sure the right modeling is being done, to know that qualities like performance are going to
+be met
+• Give input as needed to issues like tool and environment selection
+• Make sure that the architecture is not only the right one for operations, but also for deployment
+and sustainment
+• Resolve technical problems
+• Maintain morale, both within the architecture group, and externally as well. The latter is done by
+providing a sound design, when needed, and providing good presentations and materials to let
+everyone know the organization is on the right track.
+• Plan for new technology insertion
+**• Manage risk identification and risk mitigation strategies associated with the architecture**
+• Ensure QMF process compliance
+• Code review and unit test case review for critical development items
+• Manage, guide and motivate the team to produce results. Is responsible for performance
+appraisals, career path guidance, training, and conflict resolution within the team
+
+
+
 
 **Not Familiar**
 
