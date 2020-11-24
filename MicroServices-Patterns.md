@@ -146,16 +146,25 @@ https://microservices.io/patterns/decomposition/self-contained-service.html
 
 Context 
 
+Consider, the FTGO application, which is an online food delivery application. A client of application creates an order by making an HTTP POST /orders request and expects a response, say, within 600ms. Because the FTGO application uses the microservice architecture, the responsibilities that implement order creation are scattered across multiple services. The POST request is first routed to the Order Service, which must then collaborate with the following services:
+
+Restaurant Service - knows the restaurant’s menu and prices
+Consumer Service - knows the state of the Consumer that places the order
+Kitchen Service - creates a Ticket, which tells the chef what to cook
+Accounting Service - authorizes the consumer’s credit card
+The Order Service could invoke each of these services using synchronous request/response. It might, for example, implement the inter-service communication using REST or gRPC.
+
+However, a key drawback of using synchronous request/response is that it reduces availability. That’s because if any of the Order Sevice’s collaborators are unavailable, it will not be able to create the order and must return an error to the client.
+
+**An alternative approach is to eliminate all synchronous communication between the Order Service and its collaborators by using the CQRS and Saga patterns. The Order Service can use the CQRS pattern to maintain a replica of the restaurant menu’s and there by eliminate the need to synchronously fetch data from the Restaurant Service. It can validate the order asynchronously by using the Saga pattern. The Order Service creates an Order in a PENDING state and sends back a response to the POST /order. It then completes the creation of the order by communicating asynchronously with the other services.**
+
+
 Problem
-
 How should a service collaborate with other services when handling a synchronous request?
-
-
 
 Forces
 The microservice architecture often distributes the responsibility of handling a request amongst multiple services
-An operation is typically required to be highly available with a low response time
-The availability of an operation is the product of the availabilities of the services that are invoked while handling a request: serviceAvailabilitynumberOfSynchronouslyCollaboratingServices
+An operation is typically required to be highly available with a low response time The availability of an operation is the product of the availabilities of the services that are invoked while handling a request: serviceAvailabilitynumberOfSynchronouslyCollaboratingServices
 A service can retry a request to a failed collaborator but this increases response time.
 
 Solution
