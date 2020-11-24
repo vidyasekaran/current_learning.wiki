@@ -2,7 +2,97 @@
 
 Pattern and its use 1 liner
 
+#  Application Patterns
+----------------------
 
+ Decompose by business capability
+ Decompose by subdomain
+ Self Contained Services
+ Service per team
+
+# Data Patterns
+
+Database Architecture Patterns 
+Database per Service 
+Shared Database
+
+
+# Maintaining Data Consistency
+
+SAGA
+Domain Event
+Aggregate
+Domain Event
+
+# UI
+
+Server-Side page fragment composition
+Client-Side UI composition
+
+
+# Observablity
+
+Audit logging
+Application metircs
+Distributed tracing
+Health check API
+Exception tracking
+Log Aggregation
+Log deployments and changes
+
+# Transactional messaging
+
+Transactional Outbox
+Transaction log failing
+Polling publisher
+
+# Reliability
+
+Circuit Breaker
+
+# Communication Style
+
+Messaging
+Remote Procedure Invocation
+Domain Specific
+
+# Cross cutting concerns
+
+Microservice Chassis
+Externalized Configuration
+
+# Security
+Access Token
+
+
+# Infrastructure Patterns for Deployment
+
+SideCar
+Service Mesh
+Service Deployment platform
+Serverless deployment
+Service per VM
+Service per Container
+Serverless deployment
+Multiple Services per host
+Single Service per Host
+
+# Communication Patterns - 
+
+Discovery
+
+Service Registry
+Server-side discovery
+3rd party registration
+Client Side Discovery
+Self Registration
+
+# External API
+
+API Gateway
+Backends for frontends
+
+--------------------------------------------------------------------------------------------------------------
 
 # Applying the microservice architecture pattern language
 
