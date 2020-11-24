@@ -76,7 +76,69 @@ There are the following issues to address: How to identify business capabilities
 
 # Decompose by subdomain** – define services corresponding to DDD subdomains 
 
+Architecture --> organization --> process
+**Microservices Architecture** -----_enables _-----> **small agile, autonomous teams**  ---enables--->  **CICD**
 
+**Context**
+
+You are developing a large, complex application and want to use the microservice architecture. The microservice architecture structures an application as a set of loosely coupled services. The goal of the microservice architecture is to accelerate software development by enabling continuous delivery/deployment.
+
+**Problem**
+
+How to decompose an application into services?
+
+
+Solution
+Define services corresponding to Domain-Driven Design (DDD) subdomains. DDD refers to the application’s problem space - the business - as the domain. A domain is consists of multiple subdomains. Each subdomain corresponds to a different part of the business.
+
+Subdomains can be classified as follows:
+
+Core - key differentiator for the business and the most valuable part of the application
+Supporting - related to what the business does but not a differentiator. These can be implemented in-house or outsourced.
+Generic - not specific to the business and are ideally implemented using off the shelf software
+
+https://thedomaindrivendesign.io/domains-and-subdomains/
+
+Core or Basic
+This is where we must put our best efforts, it is what makes the company work, which brings value to the business, which differentiates the company from competitors, is where the greatest focus is placed.
+
+Auxiliary or Support
+It is the Domain that complements the main Domain, without it, its main Domain can not be successful, therefore, it is very important, will require internal development or outsourcing, because there is no solution ready to implement.
+
+Generic
+It is typically a ready-made solution, but can also be outsourced or even developed internally. It does not bring a specific rule to your main business, ie in most cases we could hire as a service.
+
+
+
+Examples
+
+The subdomains of an online store include:
+Have a microservice for each of the sub domains
+
+Product catalog                        ----  product catelog service
+Inventory management                   ----  Inventory management service
+Order management                       ----  order mgmt service
+Delivery management                    ----  delivery mgmt service
+
+The corresponding microservice architecture would have services corresponding to each of these subdomains.
+
+**Resulting Context**
+
+This pattern has the following benefits:
+
+Stable architecture since the subdomains are relatively stable
+Development teams are cross-functional, autonomous, and organized around delivering business value rather than technical features
+Services are cohesive and loosely coupled
+
+Issues
+There are the following issues to address:
+
+How to identify the subdomains? Identifying subdomains and hence services requires an understanding of the business. Like business capabilities, subdomains are identified by analyzing the business and its organizational structure and identifying the different areas of expertise. Subdomains are best identified using an iterative process. Good starting points for identifying subdomains are:
+
+organization structure - different groups within an organization might correspond to subdomains
+high-level domain model - subdomains often have a key domain object
+Related patterns
+The Decompose by business capability pattern is an alternative pattern
 
 
 
