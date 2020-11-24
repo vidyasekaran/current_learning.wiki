@@ -27,11 +27,11 @@ General <-------------------- Specific
 
 # Maintaining Data Consistency
 
-  SAGA --> Domain Event 
-       --> Aggregate
+ >  SAGA  
+>   Domain Event 
+>   Aggregate
+>   Domain Event
 
-  Domain Event  --> Event Sourcing
-                --> Aggregate
 
 
   
