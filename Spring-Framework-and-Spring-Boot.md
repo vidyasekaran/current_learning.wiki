@@ -78,3 +78,17 @@ https://spring.io/guides/gs/rest-service-cors/
 This guide walks you through the process of creating a “Hello, World” RESTful web service with Spring that includes headers for Cross-Origin Resource Sharing (CORS) in the response. You can find more information about Spring CORS support in this blog post.
 
 
+# From Zero to Hero with Spring Boot - Brian Clozel
+https://tanzu.vmware.com/content/springone-platform-2017/from-zero-to-hero-with-spring-boot-brian-clozel
+
+# What’s New in Spring Boot 2.0
+https://tanzu.vmware.com/content/springone-platform-2017/whats-new-in-spring-boot-2-0-phillip-webb-madhura-bhave
+
+# Building a Hypermedia-Driven RESTful Web Service
+https://spring.io/guides/gs/rest-hateoas/
+
+This guide walks you through the process of creating a “Hello, World” Hypermedia-driven REST web service with Spring.
+
+Hypermedia is an important aspect of REST. It lets you build services that decouple client and server to a large extent and let them evolve independently. The representations returned for REST resources contain not only data but also links to related resources. Thus, the design of the representations is crucial to the design of the overall service.
+
+
