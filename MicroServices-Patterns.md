@@ -2,6 +2,15 @@
 
 **Completed Patterns**
 
+# Application Patterns
+
+  Decompose by business capability
+  Decompose by subdomain
+  Self Contained Services
+  Service per team
+
+# 
+
 **1. Pattern: Decompose by business capability**
 
 **Problem**
