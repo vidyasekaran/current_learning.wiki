@@ -17,12 +17,11 @@ General <-------------------- Specific
 >      Self Contained Services
 >      Service per team
 
-> # Data Patterns
+# Data Patterns
 
->   **Database Architecture Patterns (Database per service and Shared DB)**
-
+   >   Database Architecture Patterns (Database per service and Shared DB)**
+>
 >   Database per Service  ---> API Composition <----> CQRS (**API Composition and CQRS comes under Querying** are  2 solutions for db per service)
-
 >   For Database per Service we have 2 solutions i.e API Composition and CQRS which are the 2 Querying patterns. 
 >   Shared Database.
 
