@@ -5,92 +5,92 @@ Pattern and its use 1 liner
 #  Application Patterns
 ----------------------
 
- Decompose by business capability
- Decompose by subdomain
- Self Contained Services
- Service per team
+*  Decompose by business capability
+*  Decompose by subdomain
+*  Self Contained Services
+*  Service per team
 
 # Data Patterns
 
-Database Architecture Patterns 
-Database per Service 
-Shared Database
+* Database Architecture Patterns 
+* Database per Service 
+* Shared Database
 
 
 # Maintaining Data Consistency
 
-SAGA
-Domain Event
-Aggregate
-Domain Event
+* SAGA
+* Domain Event
+* Aggregate
+* Domain Event
 
 # UI
 
-Server-Side page fragment composition
-Client-Side UI composition
+* Server-Side page fragment composition
+* Client-Side UI composition
 
 
 # Observablity
 
-Audit logging
-Application metircs
-Distributed tracing
-Health check API
-Exception tracking
-Log Aggregation
-Log deployments and changes
+* Audit logging
+* Application metircs
+* Distributed tracing
+* Health check API
+* Exception tracking
+* Log Aggregation
+* Log deployments and changes
 
 # Transactional messaging
 
-Transactional Outbox
-Transaction log failing
-Polling publisher
+* Transactional Outbox
+* Transaction log failing
+* Polling publisher
 
 # Reliability
 
-Circuit Breaker
+* Circuit Breaker
 
 # Communication Style
 
-Messaging
-Remote Procedure Invocation
-Domain Specific
+* Messaging
+* Remote Procedure Invocation
+* Domain Specific
 
 # Cross cutting concerns
 
-Microservice Chassis
-Externalized Configuration
+* Microservice Chassis
+* Externalized Configuration
 
 # Security
-Access Token
+* Access Token
 
 
 # Infrastructure Patterns for Deployment
 
-SideCar
-Service Mesh
-Service Deployment platform
-Serverless deployment
-Service per VM
-Service per Container
-Serverless deployment
-Multiple Services per host
-Single Service per Host
+* SideCar
+* Service Mesh
+* Service Deployment platform
+* Serverless deployment
+* Service per VM
+* Service per Container
+* Serverless deployment
+* Multiple Services per host
+* Single Service per Host
 
 # Communication Patterns - 
 
 Discovery
 
-Service Registry
-Server-side discovery
-3rd party registration
-Client Side Discovery
-Self Registration
+* Service Registry
+* Server-side discovery
+* 3rd party registration
+* Client Side Discovery
+* Self Registration
 
 # External API
 
-API Gateway
-Backends for frontends
+* API Gateway
+* Backends for frontends
 
 -------------------------------------------------------------------------------------------------------------
 
@@ -98,79 +98,78 @@ Backends for frontends
 
                                                                               List of Patterns
 Application architecture patterns
-Monolithic architecture (40)
-Microservice architecture (40)
-Decomposition patterns
-Decompose by business capability (51)
-Decompose by subdomain (54)
+* Monolithic architecture (40)
+* Microservice architecture (40)
+* Decomposition patterns
+* Decompose by business capability (51)
+* Decompose by subdomain (54)
 
 Messaging style patterns
-Messaging (85)
-Remote procedure invocation (72)
+* Messaging (85)
+* Remote procedure invocation (72)
 
 Reliable communications patterns
-Circuit breaker (78)
+* Circuit breaker (78)
 
 Service discovery patterns
-3rd party registration (85)
-Client-side discovery (83)
-Self-registration (82)
-Server-side discovery (85)
+* 3rd party registration (85)
+* Client-side discovery (83)
+* Self-registration (82)
+* Server-side discovery (85)
 
 Transactional messaging patterns
-Polling publisher (98)
-Transaction log tailing (99)
-Transactional outbox (98)
+* Polling publisher (98)
+* Transaction log tailing (99)
+* Transactional outbox (98)
 
 Data consistency patterns
-Saga (114)
-Business logic design patterns
-Aggregate (150)
-Domain event (160)
-Domain model (150)
-Event sourcing (184)
-Transaction script (149)
+* Saga (114)
+* Business logic design patterns
+* Aggregate (150)
+* Domain event (160)
+* Domain model (150)
+* Event sourcing (184)
+* Transaction script (149)
 
 Querying patterns
-API composition (223)
-Command query responsibility segregation
-(228)
+* API composition (223)
+* Command query responsibility segregation (228)
 
 External API patterns
-API gateway (259)
-Backends for frontends (265)
+* API gateway (259)
+* Backends for frontends (265)
 
 Testing patterns
-Consumer-driven contract test (302)
-Consumer-side contract test (303)
-Service component test (335)
+* Consumer-driven contract test (302)
+* Consumer-side contract test (303)
+* Service component test (335)
 
 Security patterns
-Access token (354)
+* Access token (354)
 
 Cross-cutting concerns patterns
-Externalized configuration (361)
-Microservice chassis (379)
+* Externalized configuration (361)
+* Microservice chassis (379)
 
 Observability patterns
-Application metrics (373)
-Audit logging (377)
-Distributed tracing (370)
-Exception tracking (376)
-Health check API (366)
-Log aggregation (368)
+* Application metrics (373)
+* Audit logging (377)
+* Distributed tracing (370)
+* Exception tracking (376)
+* Health check API (366)
+* Log aggregation (368)
 
 Deployment patterns
-Deploy a service as a container (393)
-Deploy a service as a VM (390)
-Language-specific packaging format (387)
-Service mesh (380)
-Serverless deployment (416)
-Sidecar (410)
+* Deploy a service as a container (393)
+* Deploy a service as a VM (390)
+* Language-specific packaging format (387)
+* Service mesh (380)
+* Serverless deployment (416)
+* Sidecar (410)
 
 Refactoring to microservices patterns
-Anti-corruption layer (447)
-Strangler application (432
+* Anti-corruption layer (447)
+* Strangler application (432
 
 
 --------------------------------------------------------------------------------------------------------------
