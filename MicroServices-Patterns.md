@@ -7,7 +7,6 @@ Solution A <----------------> Solution B
 General <-------------------- Specific
 
 
-
 # Decomposition Patterns
 
      > Application Patterns
@@ -50,6 +49,64 @@ General <-------------------- Specific
 * Log deployments and changes
 
 
+# Transactional messaging
+
+* Transactional Outbox
+* Transaction log failing
+* Polling publisher
+
+
+# Reliability
+
+**Circuit Breaker**
+
+# Communication Style
+
+* Messaging
+* Remote Procedure Invocation
+* Domain Specific
+
+
+# Cross cutting concerns
+
+Microservice Chassis
+Externalized Configuration
+
+Security
+
+Access Token
+
+
+# Infrastructure Patterns
+
+# Deployment
+
+SideCar
+Service Mesh
+Service Deployment platform
+Serverless deployment
+Service per VM
+Service per Container
+Serverless deployment
+Multiple Services per host
+Single Service per Host
+
+
+# Communication Patterns
+
+# Discovery
+
+Service Registry
+Server-side discovery
+3rd party registration
+Client Side Discovery
+Self Registration
+
+
+# External API
+
+API Gateway
+Backends for frontends
 
   
 
