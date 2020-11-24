@@ -141,6 +141,51 @@ Related patterns
 The Decompose by business capability pattern is an alternative pattern
 
 
+# Self-contained service
+https://microservices.io/patterns/decomposition/self-contained-service.html
+
+Context 
+
+Problem
+
+How should a service collaborate with other services when handling a synchronous request?
+
+
+
+Forces
+The microservice architecture often distributes the responsibility of handling a request amongst multiple services
+An operation is typically required to be highly available with a low response time
+The availability of an operation is the product of the availabilities of the services that are invoked while handling a request: serviceAvailabilitynumberOfSynchronouslyCollaboratingServices
+A service can retry a request to a failed collaborator but this increases response time.
+
+Solution
+Design a service so that it can respond to a synchronous request without waiting for the response from any other service.
+
+One way to make a service self-contained is to implement needed functionality as a service module rather than a separate service. We could, for example, merge the Order Service and Restaurant Service.
+
+Example
+
+The Order Service in the FTGO application described earlier is an example of a self-contained service. The createOrder() operation, for example, queries a CQRS replica of data owned by the Restaurant Service to validate and price the order, and then initiates a saga to finish the creation of the order.
+
+Resulting Context
+This pattern has the following benefits:
+
+Improved availability and response time
+This pattern has the following drawbacks:
+
+Increased cost and complexity of using CQRS
+Increased complexity of using sagas
+Less straightforward API when using sagas
+Larger service due to functionality being implemented in the service instead of as a separate service
+
+
+Related patterns
+
+Microservice architecture - creates the need for this pattern
+
+Saga - used by a service self-contained to asynchronously maintain data consistency
+CQRS - used by a service self-contained to maintain a replica of data owned by other services
+
 
 
 
