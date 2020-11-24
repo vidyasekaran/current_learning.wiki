@@ -185,8 +185,30 @@ Cloud Foundry integration using HashiCorp’s Vault service broker through Sprin
 
 28. Spring Cloud App Broker is a framework for building Spring Boot applications that implement the Open Service Broker API to deploy applications to a platform.
 
-The Open Service Broker API project allows developers to deliver services to applications running within cloud native platforms such as Cloud Foundry, Kubernetes, and OpenShift. Spring Cloud App Broker provides a framework based on Spring Boot that enables you to quickly create a service broker that deploys applications and services to the platform when managed services are provisioned.
+**The Open Service Broker API project allows developers to deliver services to applications running within cloud native platforms such as Cloud Foundry, Kubernetes, and OpenShift.** Spring Cloud App Broker provides a framework based on Spring Boot that enables you to quickly create a service broker that deploys applications and services to the platform when managed services are provisioned.
 
 Currently Cloud Foundry is supported as a target platform for service instance backing applications and services.
+https://www.infoq.com/news/2019/09/spring-cloud-app-broker-released/
 
+The Open Service Broker API enables developers to provide "backing services" (12factor - at will you attach/detach service - traditional we maintian Database, smtpserver, now consume any service DB - AWS RDS if our local mysql encounter problem) to applications running on cloud native platforms like Kubernetes and Cloud Foundry. The key component of this API is the Service Broker. A Service Broker manages the lifecycle of services, and the broker provides commands to fetch the catalog of services that it offers, provision and de-provision instances of the services, and bind and unbind applications to the service instances. Cloud native platforms can interact with the Service Broker to provision and gain access to the managed services offered by a Service Broker. For those familiar with OSGI, the Open Service Broker API is similar in spirit to the OSGI services, service references and service registry.
+
+29. **Spring Cloud Circuit breaker** **provides an abstraction across different circuit breaker implementations**. It provides a consistent API to use in your applications allowing you the developer to choose the circuit breaker implementation that best fits your needs for your app.
+
+Supported Implementations
+
+Netfix Hystrix
+Resilience4J
+Sentinel
+Spring Retry
+
+30. This project provides OpenFeign integrations for Spring Boot apps through autoconfiguration and binding to the Spring Environment and other Spring programming model idioms.
+
+31. Spring Cloud Kubernetes provides implementations of well known Spring Cloud interfaces allowing developers to build and run Spring Cloud applications on Kubernetes. While this project may be useful to you when building a cloud native application, it is also not a requirement in order to deploy a Spring Boot app on Kubernetes. If you are just getting started in your journey to running your Spring Boot app on Kubernetes you can accomplish a lot with nothing more than a basic Spring Boot app and Kubernetes itself. To learn more, you can get started by reading the Spring Boot reference documentation for deploying to Kubernetes and also working through the workshop material Spring and Kubernetes.
+
+**Features**
+
+Kubernetes awareness
+DiscoveryClient implementation
+PropertySource objects configured via ConfigMaps
+Client side loadbalancing via Netflix Ribbon
 
