@@ -7,7 +7,7 @@ Pattern and its use 1 liner
 
 *  Decompose by business capability
 *  Decompose by subdomain
-*  Self Contained Services
+*  Self Contained Services - One way to implement a self-contained service is to use the CQRS pattern.
 *  Service per team
 
 # Data Patterns
