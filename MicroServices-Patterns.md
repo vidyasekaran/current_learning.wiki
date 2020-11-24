@@ -108,7 +108,12 @@ Self Registration
 API Gateway
 Backends for frontends
 
-  
+# Refactoring to microservicesnew
+
+Strangler Application
+Anti-corruption layer - https://microservices.io/patterns/refactoring/anti-corruption-layer.html
+
+
 
 **1. Pattern: Decompose by business capability**
 
