@@ -58,6 +58,10 @@ Pattern and its use 1 liner
 
 # Cross cutting concerns
 
+PATTERNS FOR HANDLING CROSS-CUTTING CONCERNS
+
+In a microservice architecture, there are numerous concerns that every service must implement, including the observability patterns and discovery patterns. It must also implement the Externalized Configuration pattern, which supplies configuration parameters such as database credentials to a service at runtime. When developing a new service, it would be too time consuming to reimplement these concerns from scratch. A much better approach is to apply the Microservice Chassis pattern and build services on top of a framework that handles these concerns.
+
 * Microservice Chassis
 * Externalized Configuration
 
