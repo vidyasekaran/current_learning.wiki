@@ -1,5 +1,9 @@
 ****https://microservices.io/****
 
+Pattern and its use 1 liner
+
+
+
 # Applying the microservice architecture pattern language
 
 **Predecessor**– a predecessor pattern is a **pattern that motivates the need for this pattern**. For example, the Microservice Architecture pattern is the predecessor to the rest of the patterns in the pattern language except the monolithic architecture pattern.
