@@ -1,5 +1,15 @@
 Things to completed - 20/11/2020
 
+todays plan - 24/11/2020
+
+1. Run code for most of the microservices pattern and learn /document
+2. Checkout/Run Spring Cloud projects/subproject and make familiar.
+3. Check out ELK book and learn 
+4. Udemy kafka auth and authorization
+5. completed OAuth2 example
+6. jhipster...
+
+
 1. Breaking monolith into ms including patterns such as Strangler,Domain driven etc - done
 2. Patterns such as Saga, CRQS  -- done 
 3. Cassandra, Kafka  - done
