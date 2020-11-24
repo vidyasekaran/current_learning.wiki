@@ -33,6 +33,23 @@ General <-------------------- Specific
 * Domain Event
 
 
+# UI
+
+* Server-Side page fragment composition
+* Client-Side UI composition
+
+
+# Observablity
+
+* Audit logging
+* Application metircs
+* Distributed tracing
+* Health check API
+* Exception tracking
+* Log Aggregation
+* Log deployments and changes
+
+
 
   
 
