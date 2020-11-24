@@ -23,6 +23,10 @@ If you have decided to use the microservice architecture you must define your se
 # Decompose by business capability : https://microservices.io/patterns/decomposition/decompose-by-business-capability.html
 # Decompose by subdomain : https://microservices.io/patterns/decomposition/decompose-by-subdomain.html
 
+**Decision #3**: How to maintain data consistency and perform queries?
+
+A key feature of the microservice is the Database per Service pattern. It’s alternative, the Shared Database pattern is essentially an anti-pattern and best avoided. The Database per service pattern dramatically changes how you maintain data consistency and perform queries. You will need to use the Saga pattern. You will often need to implement queries using the Command Query Responsibility Segregation (CQRS) pattern.
+
 
 # Decompose by business capability** – define services corresponding to business capabilities
 
@@ -71,6 +75,7 @@ There are the following issues to address: How to identify business capabilities
 
 
 # Decompose by subdomain** – define services corresponding to DDD subdomains 
+
 
 
 
