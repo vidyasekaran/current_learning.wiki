@@ -347,3 +347,22 @@ https://medium.com/@jshvarts/read-marble-diagrams-like-a-pro-3d72934d3ef5
 # Complete info abt Class Flux<T>
 https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html
 
+https://projectreactor.io/docs
+
+3 modules that will be covered in this course are
+
+Project Reactor
+
+- reactor-core 
+- reactor-test
+- reactor-netty
+
+
+- reactor-core
+
+Flux and Mono - reactive types of project reactor
+
+Flux - represents 0 to N element
+Mono - Represents 0 to 1 element 
+
+# Once error is emitted by Publisher it wont send further events to subscriber
