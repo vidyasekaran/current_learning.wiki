@@ -386,3 +386,44 @@ cd /home/kafka/kafka_2.12-2.6.0/bin
 cd /home/kafka/kafka_2.12-2.6.0/bin> ./kafka-console-producer.sh --broker-list ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9093 --topic kafka-security-topic /home/client_ssl/client.properties
 
 [2020-11-21 11:29:16,423] INFO [SocketServer brokerId=0] Failed authentication with /172.31.39.218 (SSL handshake failed) (org.apache.kafka.common.network.Selector)
+
+
+# SSL Setup for our Kafka Client  (Always refer the big picture which has CA, keystore,trust store, kafka server etc)
+# Setup SSL Chaneel between server and client thru SSL
+
+Ref :  https://sites.google.com/site/ownscratchpad/kafka/ssl
+
+
+export CLIPASS=clientpass  (non interactive to create trust store)
+
+create truststore for our client - so that client can accept and verfiy
+the ssl certificate from the kafka end point. 
+
+copy ca public certificate to our client i.e "ca-cert" file.
+
+
+keytool -keystore kafka.client.truststore.jks -alias CARoot -import -file ca-cert pass $CLIPASS -keypass $CLIPASS -noprompt
+
+check content of keystore
+
+keytool -list -v -keystore kafka.client.truststore.jks
+
+create client.properties with below contents
+
+security.protocol=SSL
+ssl.truststore.location=/home/ssl/kafka.client.truststore.jks
+ssl.truststore.password=clientpass
+
+start producer
+
+[root@ip-172-31-39-218 bin]# ./kafka-console-producer.sh --broker-list ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9092 --topic kafka-security-topic --producer.config ~/client-ssl/client.properties
+
+
+start consumer
+
+[root@ip-172-31-39-218 bin]# ./kafka-console-consumer.sh --bootstrap-server ec2-15-206-248-73.ap-south-1.compute.amazonaws.com:9092 --topic kafka-security-topic  --consumer.config ~/client-ssl/client.properties
+
+Producer and Consumer would fail if we dont provide --consumer.config ~/client-ssl/client.properties
+
+
+
