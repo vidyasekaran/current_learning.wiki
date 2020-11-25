@@ -583,11 +583,10 @@ meaning give me all data that you have on that flux and it receives as streams
 browser gets onComplete from server meaning ; server telling client that all stream on flux is complete so close connection
 
 
-Netty
+# Netty
 Netty is an asyn event driven n/w app framework for rapid dev of maintainable high performance protocol server and clients.
 
 netty is build on top of java
-
 Netty Asynch
 
 
@@ -597,13 +596,44 @@ Non Blocking  client ------------------request---------->  Netty
 future is sent from netty saying you will surely receive streams but little later
 
 
-Being Asyn - Frees us from the blocking calls
+# Being Asyn - Frees us from the blocking calls
 Handles large number of connections (HTTP)
 
 
-Events in Netty
+# Events in Netty
 
 Client requesting for a new connection is treated as event.
 client requesting for data is treated as an event
 client posting for data is treated as an event
 errros are treated as event
+
+
+# Netty - Channel
+
+Channel - Represents the connection between the client and server.
+
+non blocking       ---------------------------------
+                         ---inbound events---
+                         ---outbound events---
+                   ---------------------------------
+
+Events going from client to server are inbound and from server to client is outbound events.
+
+# Netty - Channel + Events
+
+inbound events:
+	requesting for data
+	posting data and etc
+
+Outbound events
+	opening or closing a connection
+	sending response to the client.
+
+
+
+#Netty - Event loop
+
+loop the looks for event
+
+eventloop is registereed with single dedicated thread.
+
