@@ -638,7 +638,31 @@ eventloop is registereed with single dedicated thread.
 # Channel lifecycle
 
 Channel Created - channel registered with eventloop -- channel is active -- channel is inactive -- channel unregistered.
+
 channel registered with eventloop  --needed for event loop to forward the events to the right channel in the future.
+
 channel is active - client and server are connected. Ready to send and receive events
+
 channel is inactive - client and server are not connected
+
 channel unregistered - channel unregistered from the eventloop
+
+
+# EventLoop
+
+Is it possible to have more than one event loop?
+Yes
+
+No of Event loops = 2 * x no of processors for the VM.
+
+How to calculate the number of processors?
+ Runtime.getRuntime().availableProcessors()
+
+
+# EventLoopGroup
+
+2 Eventloop groups
+
+accepting new connection done by one eventloop group
+and handle new events in the channel done by another eventloop group.
+
