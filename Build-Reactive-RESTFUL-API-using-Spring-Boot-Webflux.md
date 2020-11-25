@@ -365,4 +365,46 @@ Flux and Mono - reactive types of project reactor
 Flux - represents 0 to N element
 Mono - Represents 0 to 1 element 
 
-# Once error is emitted by Publisher it wont send further events to subscriber
+# Once error is emitted by Publisher it wont send further events to subscriber 
+if no exception only then onComplete event we will get.
+
+
+# Reactive Test 
+
+its differnet compared to impreative way - 
+
+we are going to assert on publisher 
+
+# Unit test Flux
+
+Check this out for complete test : https://github.com/reactor/reactor-core/tree/master/reactor-test/src/test/java/reactor/test
+
+**for StepVerifier**
+
+https://github.com/reactor/reactor-core/blob/master/reactor-test/src/test/java/reactor/test/StepVerifierTests.java
+
+**Example 1:**
+
+Flux<String> stringFlux = Flux.just("Spring","Spring Boot","Reactive Spring")
+.concatWith(Flux.error(new RuntimeException("Exception Occured"))).log();
+
+StepVerifier.create(stringFlux) FirstStep<String>
+.expectNext("Spring","Spring Boot","Reactive Spring") Step<String>
+.expectErrorMessage("Exception Occured") StepVerfier
+.verify();
+
+
+**Example 2:**
+
+	@Test
+	public void expectNext() {
+		Flux<String> flux = Flux.just("foo", "bar");
+
+		StepVerifier.create(flux)
+		            .expectNext("foo")
+		            .expectNext("bar")
+		            .expectComplete()
+		            .verify();
+	}
+
+
