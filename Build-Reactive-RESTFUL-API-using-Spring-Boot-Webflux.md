@@ -452,3 +452,30 @@ lazy
 2020-11-25 14:47:48.367  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onNext(dog)
 dog
 2020-11-25 14:47:48.368  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onComplete()
+
+
+# fromArray
+
+private static String[] stringWords = new String[] {"the","quick"};
+
+	  @Test
+	  public void simpleStringCreation() {
+	     
+	     Flux<String> manyWords = Flux.fromArray(stringWords).log();
+	     manyWords.subscribe(System.out::println);
+	  
+	}
+
+# FlatMap
+
+For every element of list if you want to make a DB call and that returns a flux then use FlatMap
+
+Flux.just("red", "white", "blue")
+  .log()
+  .flatMap(s ->{
+	             //Passing each element and get list of records from DB or any other source and return a Flux
+	return Flux.fromIterable(convertToList(s));
+   });
+
+
+
