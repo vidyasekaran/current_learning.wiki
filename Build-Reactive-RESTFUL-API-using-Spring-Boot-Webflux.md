@@ -165,7 +165,39 @@ Move away from Thread per request model
 use fewer threads
 back pressure compatible.
 
+### Imperative pgm is Synchronos and blocking communication model.
 
+# Data flow as an Event Driven Stream
+
+- 1 event or message for every result item from data source.
+
+-Data Source
+   -Database
+   -External Service
+   -File etc
+
+- One Event or Message for completion or error.
+
+
+
+### Reactive Progamming
+
+
+App        -------invoke DB---------------->    Database
+App        <----call returned immediately---    Database
+
+App        <----onNext(item)----------------    Database
+App        <----onNext(item)----------------    Database
+
+App        <----onComplete()----------------    Database
+
+
+
+# Summary - Data flow as an Event Driven Stream
+
+onNext(item) -> data stream events
+onComplete() -> completion/sucess event
+onError()    -> Error Event
 
 
 
