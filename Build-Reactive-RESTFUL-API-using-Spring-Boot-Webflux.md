@@ -201,5 +201,149 @@ onError()    -> Error Event
 
 
 
+# Reactive Stream Specification has 4 interfaces
 
+Publisher
+Subscriber
+Subscription
+Processor
+
+
+### Publisher 
+
+an interface accepts subscriber instance - subscribers register to the publisher
+
+
+public interface Publisher<T>{
+    public void subscribe(Subscriber<? super T> s);
+
+Publisher Represents dataproducers and datasource ie DataBase or External Service etc.
+
+
+### Subscriber interface has 
+
+  public interface Subscriber<T> {
+
+  p v onSubscribe(Subscription s);
+  p v onNext(T t);                  -- represents next item
+  p v onError(Throwable t);         -- thrown on error condition
+  p v onComplete();                 -- on sucessful completion
+
+}
+
+
+### Subscription interface
+
+public interface Subscription{
+
+ p v request(long n);
+ p v cancel();
+
+}
+
+
+}
+
+# Publisher / Subscriber Event Flow - Pub / Sub Model
+
+
+Publisher (Data Producer)
+
+5 type of events
+
+a. Subscriber invokes  subscribe() method passing instance of subscriber as input on Publisher
+b. Publisher sends "Subscription" object denoting sucessful subscription -
+c. subscriber  request(n)           - recall methods on  interface "Subscriber" - request(2) from subscriber - publisher gives 2 onNext events
+d. Publisher give  onNext(data) to subscriber
+e. Publisher sends onComplete() event to subscriber on completion.
+
+subscriber has control over how many events it needs its called backpressure.
+
+
+Subscriber (Data Subscriber or consumer)
+
+
+# Publisher / Subscriber Event Flow - Pub / Sub Model
+
+
+Publisher (Data Producer)
+
+
+# 5 type of events
+
+a. Subscriber invokes  subscribe() method passing instance of subscriber as input on Publisher
+b. Publisher sends "Subscription" object denoting sucessful subscription -
+c. subscriber  request(n)           - recall methods on  interface "Subscriber" - request(2) from subscriber - publisher gives 2 onNext events
+d. Publisher give  onNext(data) to subscriber
+e. Publisher sends onComplete() event to subscriber on completion.
+
+subscriber has control over how many events it needs its called backpressure.
+
+
+# Publisher/Subscriber Event Flow
+
+
+Publisher -------------------subscribe() ---------------------------> Subscriber
+          -------------------Subscrition()-------------------------->
+          <-------------------Cancel()--------------------------------
+
+subscriber send subscribe() to publisher
+publisher sends subscription to subscriber
+subscriber sends cancel() to publisher
+publisher stops sending events
+
+
+# Processor inteface
+
+public interface Processor<T,R> extends Subscribe<T>, Publisher<R>{
+
+}
+
+
+# Reactive code : https://github.com/vidyasekaran/reactive-streams-jvm
+
+# What is a Reactive Library?
+
+Impl of reactive streams spec
+
+publisher
+subscriber
+subscription
+processor
+
+# Reactive libraries
+
+RxJava
+Reactor
+Flow Class JDK 9
+
+
+We are going to use Reactor which is pivotal product - recommended lib to work with spring boot
+
+We are going to use Reactor which is pivotal product - recommended lib to work with spring boot
+
+https://projectreactor.io/
+
+4th gen reactive lib for building non blocking app on JVM based on the reactive streams spec
+
+- reactive core - fully non blocking, directly interacts with java functional api, completable future,
+streams and duration.
+
+typed sequenceces
+offer 2 reactive composable API Flux [N] and Mono [0|1] extensively implementing reactive extensions
+
+Non blocking IO  suited for microservices arch, offers backpressure ready network engines for Http (including websockets), TCP and UDP.
+
+Check "Reference Guide"
+
+https://projectreactor.io/docs/core/release/reference/
+
+# Project Reactor Documentation
+https://projectreactor.io/docs
+
+# Understanding Marble Diagrams for Reactive Streams
+https://medium.com/@jshvarts/read-marble-diagrams-like-a-pro-3d72934d3ef5
+
+# Complete info abt Class Flux<T>
+https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html
 
