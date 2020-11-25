@@ -102,3 +102,72 @@ can be overridden in application.yml
 
 Above disdavntage of Thread Per Request Model  is overcome by horizontal scaling where 
 multiple app instances are spawned...(kubernetes and such container help here.)
+
+
+# Traditional REST API Design
+
+
+@GetMapping("/v1/items/{id}")
+public ResponseEntity<Item> getItemFromExternalService(@PathVariable Integer id){
+
+// 1st db call
+
+Price price = priceRepositoy.findById(id).get();   // 1. db-call   2. blocking
+
+//2nd rest call
+ResponseEntity<Location> locationEntity=restTemplate.getForEntity(locationUrl, Location.class); //1. rest call synchronous 2. blocking
+
+Item item = buildItem(price,locationEntity.getBody());
+
+return ResponseEntity.ok(item);
+}
+
+We follow imperative style APIs and imperative coding
+
+- Top Down Approach (request had to wait till response received due to "Blocking" state + this gets added up for each request in REST )
+- Synchoronous and Blocking (Invoking thread doesnot do anything while request is in "Blocking State" ex; fetch database records)
+
+So imperative programming style leads to inefficient use of resources, this is the problem with rest api design.
+
+
+# How to fix the problems in imperative style  
+Move from Sychoronus (blocking) to Asynch non blocking 
+
+We have 2 options in java for asynch
+
+1. callback
+   - complex, no return value, hard to code, leads to callback hell. 
+
+2. Future
+   - alternative to callback 
+   - returns future instance
+   - hard to compose multiple asynch operations
+
+3. To overcome issue with Future java introduce  advanced - CompletableFuture
+   - supports funtional so easy to compose multiple asynch
+   - error handling difficult
+   - not great fit for asynch call with multiple items.
+   - so not easy to improve upon the latency part 
+
+
+# Traditional REST API Design
+
+Limit on the number of concurrent users.
+Synchronous and Blocking
+Imperative Style APIs
+No back pressure support
+
+
+# Better API Design:
+
+Asynch and Non blocking
+Move away from Thread per request model
+use fewer threads
+back pressure compatible.
+
+
+
+
+
+
+
