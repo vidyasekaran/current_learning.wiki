@@ -617,7 +617,7 @@ non blocking       ---------------------------------
                          ---outbound events---
                    ---------------------------------
 
-Events going from client to server are inbound and from server to client is outbound events.
+# Events going from client to server are inbound and from server to client is outbound events.
 
 # Netty - Channel + Events
 
@@ -629,11 +629,16 @@ Outbound events
 	opening or closing a connection
 	sending response to the client.
 
-
-
 #Netty - Event loop
 
 loop the looks for event
-
 eventloop is registereed with single dedicated thread.
 
+
+# Channel lifecycle
+
+Channel Created - channel registered with eventloop -- channel is active -- channel is inactive -- channel unregistered.
+channel registered with eventloop  --needed for event loop to forward the events to the right channel in the future.
+channel is active - client and server are connected. Ready to send and receive events
+channel is inactive - client and server are not connected
+channel unregistered - channel unregistered from the eventloop
