@@ -407,4 +407,48 @@ StepVerifier.create(stringFlux) FirstStep<String>
 		            .verify();
 	}
 
+# fromIterable with optional log to see what happens behind the scene
 
+private static List<String> words = Arrays.asList(
+	        "the",
+	        "quick",
+	        "brown",
+	        "fox",
+	        "jumped",
+	        "over",
+	        "the",
+	        "lazy",
+	        "dog"
+	        );
+
+	  @Test
+	  public void simpleCreation() {
+	     
+	     Flux<String> manyWords = Flux.fromIterable(words).log();
+	     manyWords.subscribe(System.out::println);
+	  
+	}
+
+Since log is added we get to see events
+
+2020-11-25 14:47:48.361  INFO 6080 --- [main] reactor.Flux.Iterable.1 : | onSubscribe([Synchronous Fuseable] FluxIterable.IterableSubscription)
+2020-11-25 14:47:48.363  INFO 6080 --- [main] reactor.Flux.Iterable.1 : | request(unbounded)
+2020-11-25 14:47:48.364  INFO 6080 --- [main] reactor.Flux.Iterable.1 : | onNext(the)
+the
+2020-11-25 14:47:48.364  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onNext(quick)
+quick
+2020-11-25 14:47:48.365  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onNext(brown)
+brown
+2020-11-25 14:47:48.365  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onNext(fox)
+fox
+2020-11-25 14:47:48.365  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onNext(jumped)
+jumped
+2020-11-25 14:47:48.365  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onNext(over)
+over
+2020-11-25 14:47:48.366  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onNext(the)
+the
+2020-11-25 14:47:48.366  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onNext(lazy)
+lazy
+2020-11-25 14:47:48.367  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onNext(dog)
+dog
+2020-11-25 14:47:48.368  INFO 6080 --- [main] reactor.Flux.Iterable.1                  : | onComplete()
