@@ -552,6 +552,34 @@ public class RouterFunctionConfig{
 }
 
 
+# Spring WebFlux - Behind the Scenes
 
+
+Request/response --> Netty (Non Blocking Server) <---2---> Reactive Streams Adapter  <--3--> WebFilter <---4--> webHandler(DispatcherHandler) --5.1-->Controller
+			       ***EventLoop***                     (reactor-netty)                                                            --5.2-->Functional web  
+
+
+# Events happening between client and server
+
+onSubscribe - goes from browser to client
+reqeust(unbounded) - browser asking - send me all the elements we have - each element as an event
+onNext(1)
+oncomplete  - signal to browser asking to close connection.
+
+Browser  ---------/flux--------------->    Spring Webflux Application (Embedded Netty)  +  API
+         <-------------promise(Flux)---
+         --------request(unbounded)--->
+         <----------onNext(1)----------
+         <----------onNext(2)----------
+         <----------onNext(3)----------
+         <----------onNext(4)----------
+	<-----------onComplete()----------
+
+browser send  /flux  --- gets  promise(flux) -
+
+browser sends  request(unbounded) --------------
+browser receives all element <---------------onNext
+meaning give me all data that you have on that flux and it receives as streams
+browser gets onComplete from server meaning ; server telling client that all stream on flux is complete so close connection
 
 
