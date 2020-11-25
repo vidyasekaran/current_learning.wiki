@@ -485,4 +485,73 @@ Flux.just("red", "white", "blue")
 https://spring.io/reactive
 
 Project reactor documentation : https://projectreactor.io/docs
+https://projectreactor.io/docs/core/release/reference/index.html
+
+
+# Reactive Restful app 
+
+# maven
+    <dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-webflux</artifactId>
+    </dependency>
+
+
+# controller  -  MediaType.APPLICATION_STREAM_JSON_VALUE will return the response as a stream in a non blocking fashion
+
+    @GetMapping(value = "/stream",produces = MediaType.APPLICATION_STREAM_JSON_VALUE)
+    public Flux<Price> priceStream(){
+        return Flux.interval(Duration.ofMillis(500))
+                .map(l -> new Price(System.currentTimeMillis(),ThreadLocalRandom.current().nextInt(100, 125)))
+                .log();
+    }
+
+
+Spring WebFlux - Functional Web:
+
+Use Functions to route the request and response.
+RouterFunction and HandlerFunction.
+
+
+# Router Function
+
+Use to route the incoming request
+Similar to the functionality of @RequestMapping annotation
+
+
+# Handler Function
+
+ServerRequest and ServerResponse
+
+ServerRequest represents the HttpRequest
+ServerResponse represents the HttpResponse
+
+# Build a Non Blocking API using Handler and Router Functions
+
+
+1. Write Handler Function
+
+
+@Component
+public class SampleHandlerFunction {
+
+    public Mono<ServerResponse> flux(ServerRequest serverRequest{
+           
+           return ServerResponse.ok().contentType(MediaType.APPLICATION_JSON).body( Flux.just(1,2,3,4).log(),Integer.class);
+
+
+2. Router Function  (Map a incoming request to appropriate handler)
+
+@Configuration
+public class RouterFunctionConfig{
+
+  @Bean
+  public RouterFunction<ServerResponse> route(SampleHandlerFunction handlerFunction){
+  return RouterFunctions.route(GET("/functional/flux").and(accept(MediaType.APPLICATION.JSON)), handlerFunction ::flux);
+  }
+}
+
+
+
+
 
