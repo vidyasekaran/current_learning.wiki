@@ -1,4 +1,10 @@
-Things to completed - 20/11/2020
+Things to complete on - 27/11/2020
+
+Microservices pattern - Simplifying the development of services by applying the Microservice chassis pattern
+Aggregate pattern - used to Designing business logic in a microservice architecture
+Event-driven architecture with Spring Cloud Stream from spring in action book
+
+jhipster...
 
 todays plan - 24/11/2020
 
@@ -7,10 +13,10 @@ todays plan - 24/11/2020
 3. Check out ELK book and learn 
 4. Udemy kafka auth and authorization
 5. completed OAuth2 example
-6. jhipster...
 
 
-1. Breaking monolith into ms including patterns such as Strangler,Domain driven etc - done
+
+1. Breaking monolith into ms including patterns such as Strangler, Domain driven etc - done
 2. Patterns such as Saga, CRQS  -- done 
 3. Cassandra, Kafka  - done
 4. using promethius to monitor completed microservices eco - need to do
