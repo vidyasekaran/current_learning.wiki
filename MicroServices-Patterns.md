@@ -660,3 +660,172 @@ UI --> API Gateway --> DiscoveryService ---> order --DB
 					---> product --db
 
                           Authentication
+
+
+# Designing business logic in a microservice architecture
+
+The heart of an enterprise application is the business logic, which implements the business rules for business logic you can apply **object-oriented design principles, or procedural Transcription script pattern**. Developing complex business logic is even more challenging in a microservice architecture where the business logic is spread over multiple services.
+
+# You need to address two key challenges 
+
+1) First, a typical domain model is a tangled web of interconnected classes. Although this isn’t a problem in a monolithic application, in a microservice architecture, where classes are scattered around different services, you need to **eliminate object references **that would otherwise span service boundaries. 
+
+2) The second challenge is designing business logic that works within the **transaction management constraints** of a microservice architecture. Your business logic can use ACID transactions within services, but as described in chapter 4, it must use the Saga pattern to maintain data consistency across services.
+
+Fortunately, we can address these issues by using the Aggregate pattern from DDD. The Aggregate pattern **structures a service’s business logic** as a collection of aggregates. **An aggregate is a cluster of objects that can be treated as a unit**. There are two reasons why aggregates are useful when developing business logic in a microservice architecture:
+
+ **Aggregates avoid any possibility of object references spanning service boundaries**, because an inter-aggregate reference is a primary key value rather than an object reference.
+ Because a transaction can only create or update a **single aggregate**, aggregates fit the constraints of the microservices transaction model.
+
+
+# Business logic organization patterns
+
+Figure 5.1 shows the architecture of a typical service. As described in chapter 2, the business logic is the core of a hexagonal architecture. Surrounding the business logic are the inbound and outbound adapters. An inbound adapter handles requests from clients and invokes the business logic. An outbound adapter, which is invoked by the business logic, invokes other services and applications.
+
+**This service consists of the business logic and the following adapters:**
+
+ REST API adapter—An inbound adapter that implements a REST API which invokes the business logic
+ OrderCommandHandlers—An inbound adapter that consumes command messages from a message channel and invokes the business logic
+ Database Adapter—An outbound adapter that’s invoked by the business logic to access the database
+ Domain Event Publishing Adapter—An outbound adapter that publishes events to a message broker
+
+The key decision you must make when developing business logic is whether to use an object-oriented  approach or a procedural approach. There are two main patterns for organizing business logic: the procedural Transaction script pattern, and the object-oriented Domain model pattern.
+
+# Designing business logic using the Transaction script pattern
+
+Figure 5.2 Organizing business logic as transaction scripts. In a typical transaction script–based design, one set of classes implements behavior and another set stores state. The transaction scripts are organized into classes that typically have no state. The scripts use data classes, which
+typically have no behavior.
+
+**Pattern**: Transaction script - Organize the business logic as a collection of procedural transaction scripts, one for each type of request.
+
+# Designing business logic using the Domain model pattern
+
+The simplicity of the procedural approach can be quite seductive. You can write code without having to carefully consider how to organize the classes. The problem is that if your business logic becomes complex, you can end up with code that’s a nightmare to maintain.
+
+Pattern: Domain model : Organize the business logic as an object model consisting of classes that have state and behavior.
+
+Figure 5.3 Organizing business logic as a domain model. The majority of the business logic consists of classes that have state and behavior and some classes have only state.
+
+5.1.3 About Domain-driven design
+
+
+**DDD also has some tactical patterns that are **building blocks for domain models****.
+
+Each pattern is a role that a class plays in a domain model and defines the characteristics of the class. The building blocks that have been widely adopted by developers include the following:
+
+ **Entity**—An object that has a **persistent identity**. Two entities whose attributes have the same values are still different objects. In a Java EE application, classes that are persisted using JPA @Entity are usually DDD entities.
+
+ **Value object**—An object that is a collection of values. Two value objects whose attributes have the same values can be used interchangeably. An example of a value object is a Money class, which consists of a currency and an amount.
+
+ **Factory**—An **object or method that implements object creation logic** that’s too complex to be done directly by a **constructor**. It can also hide the concrete classes that are instantiated. A factory might be implemented as a static method of a class.
+
+ **Repository**—An object that provides access to persistent entities and encapsulates the mechanism for accessing the database.
+
+ **Service**—**An object that implements business logic that doesn’t belong in an entity or a value object**.
+
+
+Designing a domain model using the DDD aggregate pattern
+
+Figure 5.4 A traditional domain model is a web of interconnected classes. It doesn’t explicitly specify the boundaries of business objects, such as Consumer and Order
+
+This example has several classes corresponding to business objects: Consumer, Order,Restaurant, and Courier. But interestingly, the explicit boundaries of each business object are missing from this kind of traditional domain model. It doesn’t specify, for example, which classes are part of the Order business object. This lack of boundaries  can sometimes cause problems, especially in microservice architecture. 
+
+# The problem with fuzzy boundaries
+
+You would certainly load or delete the Order object. But in reality there’s more to an Order than simply the Order object. There are also the order line items, the payment information, and so on. 
+
+Besides a conceptual fuzziness, the lack of explicit boundaries causes problems when updating a business object. A typical business object has invariants, **business rules that must be enforced at all times**. An Order has a minimum order amount, for example. The FTGO application must ensure that any attempt to update an order doesn’t violate an invariant such as the minimum order amount. The challenge is that in order to enforce invariants, you must design your **business logic carefully**.
+
+For example, let’s look at how to ensure the order minimum is met when multiple consumers work together to create an order. Two consumers—Sam and Mary—are working together on an order and simultaneously decide that **the order exceeds their budget**.** Sam reduces the quantity of samosas, and Mary reduces the quantity of naan bread. From the application’s perspective, both consumers retrieve the order and its line items from the database. Both consumers then update a line item to reduce the cost of the order. From each consumer’s perspective the order minimum is preserved. Here’s the sequence of database transactions.**
+
+Consumer - Mary 
+
+BEGIN TXN
+SELECT ORDER_TOTAL FROM ORDER WHERE ORDER ID = X
+SELECT * FROM ORDER_LINE_ITEM WHERE ORDER_ID = X
+...
+END TXN
+
+BEGIN TXN
+UPDATE ORDER_LINE_ITEM SET VERSION=..., QUANTITY=...
+WHERE VERSION = <loaded version>
+AND ID = ...
+END TXN
+
+Consumer - Sam
+
+BEGIN TXN
+SELECT ORDER_TOTAL FROM ORDER WHERE ORDER ID = X
+SELECT * FROM ORDER_LINE_ITEM WHERE ORDER_ID = X
+...
+END TXN
+Verify minimum is met
+
+BEGIN TXN
+UPDATE ORDER_LINE_ITEM SET VERSION=..., QUANTITY=...WHERE VERSION = <loaded version> AND ID = ...
+END TXN
+
+Each consumer changes a line item using a sequence of two transactions. The first transaction loads the order and its line items. The UI verifies that the order minimum is satisfied before executing the second transaction. The second transaction updates the line item quantity using an optimistic offline locking check that verifies that the order line is unchanged since it was loaded by the first transaction.
+
+In this scenario, Sam reduces the order total by $X and Mary reduces it by $Y. As a result, the Order is no longer valid, even though the application verified that the order still satisfied the order minimum after each consumer’s update. As you can see, directly updating part of a business object can result in the violation of the business rules. **DDD aggregates are intended to solve this problem**. 
+
+# Aggregates have explicit boundaries
+
+An aggregate is a cluster of domain objects within a boundary that can be treated as a unit. It consists of a root entity and possibly one or more other entities and value objects. Many business objects are modeled as aggregates.
+
+# Pattern: Aggregate
+
+Organize a domain model as a collection of aggregates, each of which is a graph of objects that can be treated as a unit.
+
+Figure 5.5 shows the Order aggregate and its boundary. An Order aggregate consists of an Order entity, one or more OrderLineItem value objects, and other value objects such as a delivery Address and PaymentInformation. (Microservices pattern page - 154)
+
+Aggregates decompose a domain model into chunks, which are individually easier to understand. They also clarify the scope of operations such as load, update, and delete. These operations act on the entire aggregate rather than on parts of it. An aggregate is often loaded in its entirety from the database, thereby avoiding any complications of lazy loading. **Deleting an aggregate removes all of its objects from a database.**
+
+# AGGREGATES ARE CONSISTENCY BOUNDARIES
+
+Updating an entire aggregate rather than its parts solves the consistency issues, such as the example described earlier. Update operations are invoked on the aggregate root, which enforces invariants. Also, concurrency is handled by locking the aggregate root using, for example, a version number or a database-level lock. **For example, instead of updating line items’ _quantities directly_, a client must invoke a method on the root of the Order aggregate, which enforces invariants such as the minimum order amount.** Note, though, that this approach doesn’t require the entire aggregate to be
+updated in the database. An application might, for example, only update the rows corresponding to the Order object and the updated OrderLineItem. 
+
+Note, though, that this approach doesn’t require the entire aggregate to be updated in the database. An application might, for example, only update the rows corresponding to the Order object and the updated OrderLineItem.
+
+# IDENTIFYING AGGREGATES IS KEY
+
+In DDD, a key part of designing a domain model is identifying aggregates, their boundaries, and their roots. The details of the aggregates’ internal structure is secondary. The benefit of aggregates, however, goes far beyond modularizing a domain model. That’s because aggregates must obey certain rules. 
+
+# Aggregate rules
+
+DDD requires aggregates to obey a set of rules. These rules ensure that an aggregate is a self-contained unit that can enforce its invariants. Let’s look at each of the rules.
+
+# RULE #1: REFERENCE ONLY THE AGGREGATE ROOT
+
+The previous example illustrated the perils of updating OrderLineItems directly. The goal of the first aggregate rule is to eliminate this problem. It requires that the root entity be the only part of an aggregate that can be referenced by classes outside of the aggregate. A client can only update an aggregate by invoking a method on the aggregate root. A service, for example, uses a repository to load an aggregate from the database
+and obtain a reference to the aggregate root. It updates an aggregate by invoking a method on the aggregate root. This rule ensures that the aggregate can enforce its invariant.
+
+# RULE #2: INTER-AGGREGATE REFERENCES MUST USE PRIMARY KEYS
+
+Another rule is that aggregates reference each other by identity (for example, primary key) instead of object references. For example, as figure 5.6 shows, an Order references its Consumer using a consumerId rather than a reference to the Consumer object. Similarly, an Order references a Restaurant using a restaurantId.
+
+Figure 5.6 References between aggregates are by primary key rather than by object reference. The Order aggregate has the IDs of the Consumer and Restaurant aggregates. Within an aggregate, objects have references to one another.
+
+This approach is quite different from traditional object modeling, which considers foreign keys in the domain model to be a design smell. It has a number of benefits. The use of identity rather than object references means that the aggregates are loosely coupled. It ensures that the aggregate boundaries between aggregates are well defined and avoids accidentally updating a different aggregate. Also, if an aggregate is part of another service, there isn’t a problem of object references that span services.  This approach also simplifies persistence since the aggregate is the unit of storage.
+It makes it easier to store aggregates in a NoSQL database such as MongoDB. It also eliminates the need for transparent lazy loading and its associated problems. Scaling the database by sharding aggregates is relatively straightforward.
+
+
+RULE #3: ONE TRANSACTION CREATES OR UPDATES ONE AGGREGATE
+
+Another rule that aggregates must obey is that a transaction can only create or update a single aggregate. When I first read about it many years ago, this rule made no sense! At the time, I was developing traditional monolithic applications that used an RDBMS, so transactions could update multiple aggregates. Today, this constraint is perfect for the microservice architecture. It ensures that a transaction is contained within a service.
+This constraint also matches the limited transaction model of most NoSQL databases.  This rule makes it more complicated to implement operations that need to create or update multiple aggregates. But this is exactly the problem that sagas (described in chapter 4) are designed to solve. Each step of the saga creates or updates exactly one aggregate. Figure 5.7 shows how this works 
+
+# Aggregate granularity
+
+When developing a domain model, a key decision you must make is how large to make each aggregate. On one hand, aggregates should ideally be small. Because updates to each aggregate are serialized, more fine-grained aggregates will increase the number of simultaneous requests that the application can handle, **improving scalability**. It will also improve the user experience because it reduces the chance of two users attempting conflicting updates of the same aggregate. On the other hand, because an aggregate is the scope of transaction, you may need to define a larger aggregate in order to make a particular update atomic.
+
+For example, earlier I mentioned how in the FTGO application’s domain model Order and Consumer are separate aggregates. An alternative design is to make Order part of the Consumer aggregate. Figure 5.8 shows this alternative design.
+
+Figure 5.8 An alternative design defines a Customer aggregate that contains the Customer and Order classes. This design enables an application to atomically update a Consumer and one or more of its Orders.
+
+A benefit of this larger Consumer aggregate is that the application can atomically update a Consumer and one or more of its Orders. A drawback of this approach is that it reduces scalability. Transactions that update different orders for the same customer would be serialized. Similarly, two users would conflict if they attempted to edit different orders for the same customer.
+
+Another drawback of this approach in a microservice architecture is that it is an obstacle to decomposition. The business logic for Orders and Consumers, for example, must be collocated in the same service, which makes the service larger. Because of these issues, making aggregates as fine-grained as possible is best. 
+
+
