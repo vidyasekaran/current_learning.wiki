@@ -486,4 +486,4 @@ CargoHandledEventHandler {
 public void observeCargoHandledEvent(CargoHandledEvent event){
 }
 
-
+@EnableBinding(CargoEventSource.class)
