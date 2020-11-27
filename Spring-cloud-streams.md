@@ -62,3 +62,10 @@ spring:
                 port: 5672
                 username: guest
                 password: guest
+
+
+@SpringBootApplication
+@EnableBinding(MySource.class)
+public class Application
+
+
