@@ -74,3 +74,180 @@ One Saga can go into more than one bounded context  i.e
 
 Saga go thru Orgination to service...
 
+Example : Cargo Tracking 
+
+
+
+Refer Section 4 : Implementating Domain Driven design part 2
+
+1. Domain : Cargo Tracking
+
+2. Identify SubDomain : 
+
+Booking - cargo booking, assign routes to cargo (best route i.e bangalore to delhi), 
+modify and cancel cargo.
+
+Routing - cover all aspect of cargo iternary , optimal iternary allocation, voyage maintenance
+for the carriers that will carry cargos (e.g  addtion of new routes)
+
+Handling  - as cargo progress along assigned route, it will need to be inspcted/handed at
+various ports of transit.
+
+a. loaded in chennai  and unloaded in pune..(info will be entered into our application)
+b. 
+
+This area covers all operations related to handling activty of cargo.
+
+
+Tracking - Once cargo is booked  a tracking id is generated and provided to customer..
+customer can track  handling detail.
+
+
+3. Identify bounded contexts 
+
+Map subdomains to each  bounded context thats how we hae to do in microservices each having
+a database.
+
+We have 4 Bonded Context  
+------------------------
+
+1. Booking bounded context (Cargo)
+2. Routing bounded context (Voyage)
+3. HandlingActivity bounded context (handling activiy)
+4. TrackingActivity bounded context.
+
+
+4. Idenfity Domain model for each bounded context -that is impl of core biz logic within a specic bounded context...
+
+Identify Core domain model - aggregates, aggregate identifier, entities and value objects
+Domain model operations  - command , queries and Events
+
+
+Identify Aggregates
+-------------------
+
+ - Aggregates are responsible for capturing all state and business rules associated
+with bounded context.
+
+we have identified 4 aggregates  Booking, Handling, Voyage (Routing) and tracking.
+
+
+
+Identify Aggregate Identifier 
+-------------------------------
+
+
+For each aggreagate come up with aggregate identifier
+
+1. Booking - Every cargo can be idenfied by BookingId  (this is our aggregate identifier)
+2. Voyage  - Every voyage has voyageNumber
+3. Handling - activityId
+4. TrackingActivity - trackingId
+
+
+
+Identify Entities (Entity cannot exist without aggregate)
+---------------------------------------------------------
+
+In Cargo Aggregate (Booking Bounded Context) as part of booking process, the booking clerk needs to specify the origin
+of the cargo. This is mapped as entity object, that is location which clearly has an identifier of its own but also
+cannot exist on its own without the cargo aggregate
+
+Example of Entities : Location , Cargo, 
+
+Value Objects
+-------------
+
+Cargo Aggregate has following Value Objects
+
+Book Amount
+
+Route Specification - origin location, destination locatin, destination arrival deadline.
+
+iternary - has legs  - chenni to bangloare, bangloare  - pune, pune - delhi
+delivery progress - of the cargo against its route specification and iternarnary
+assiged to it. delivery progress provides details on routing status,
+transport status, current voyage of the cargo, last known location of cargo,
+next expected activity and the last activy that occured on the cargo
+
+
+Identify Domain model operations  - command , queries and Events
+-----------------------------------------------------------------
+
+Command - (state change ) perations performed on Aggregates 
+
+Commands are -
+
+From Booking Service if below are performed...
+
+Book cargo - does state change and generates bookingID - cargo booked event is 
+published.
+
+Assign route to cargo (Booking cargo service need to invoke Routing service for 
+best route) - cargo routed event is published - an event handler in - Tracking service picks thie and invoke "assign tracker to cargo" generates trackingID 
+
+now we have bookingId, tracking in Tracking service.
+
+
+whenever command are executed an event is published to an topic which is
+picked by other services.
+
+
+Query - View cargo details
+
+Queries - select
+
+Event - notification
+
+
+
+commands and queries in each
+
+
+Booking - book cargo, assign route to cargo, cargo detail
+
+Tracking - assign tracker to cargo, track cargo
+
+Routing - get iternary for routing, maintain voyages
+
+
+handling - register handling activity, hanling history details.
+
+when ever  register handling activity is done in handling service
+a message is published (cargo_handled) to topic which "tracking module" picks
+and stores tracking detail in DB.
+
+
+
+Identify SAGAS in bounded contexts
+
+
+Booking Saga -- cargo booking --> cargo routing --> cargo tracking (trackingID generated).
+                (bookingId generated)
+
+
+Handling Saga  -- Cargo Handling ---Cargo Claims ---> Cargo Settlement.
+                        |
+                        |
+                        |
+                  Cargo Inspection
+
+
+
+Identify Domain Model Services -- Part 3  (Rest controllers, 
+
+Domain model services are used for 2 primary reasons -
+Expose biz model or bounded context to external service (rest controller)
+bounded contexts domain model to be made available to external parties through well defined interfaces.
+2ndly to interact with external parties..
+
+
+3 types of domain model services
+
+Inbound service -interface enables external parties to interact with domain model
+
+Outbound Services- impl all interactions with external repo and other bounded contexts.
+
+applicattion services - acts as facade layer between domain model and both inbound and outbound service.
+
+
