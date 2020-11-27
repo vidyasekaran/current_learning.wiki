@@ -477,6 +477,13 @@ public class CargoEventPublisherService{
 From booking service ExternalCargoRoutingService am making a rest api call 
 
 
+From booking service ExternalCargoRoutingService am making a rest api call 
 
+
+CargoHandledEventHandler {
+
+@StreamListener(target="cargoHandlingChannel")
+public void observeCargoHandledEvent(CargoHandledEvent event){
+}
 
 
