@@ -891,5 +891,3 @@ Conceptually, domain events are published by aggregates. An aggregate knows when
 **Consuming domain events**
 
 Domain events are ultimately published as messages to a message broker, such as Apache Kafka. A consumer could use the broker’s client API directly.
-
-
