@@ -829,3 +829,67 @@ A benefit of this larger Consumer aggregate is that the application can atomical
 Another drawback of this approach in a microservice architecture is that it is an obstacle to decomposition. The business logic for Orders and Consumers, for example, must be collocated in the same service, which makes the service larger. Because of these issues, making aggregates as fine-grained as possible is best. 
 
 
+# Designing business logic with aggregates
+
+In a typical (micro)service, the bulk of the business logic consists of aggregates. The rest of the business logic resides in the domain services and the sagas. The sagas orchestrate sequences of local transactions in order to enforce data consistency The services are the entry points into the business logic and are invoked by inbound adapters. A service uses a repository to retrieve aggregates from the database or save aggregates to the database. Each repository is implemented by an outbound adapter that accesses the database. Figure 5.9 shows the aggregate-based design of the business logic for the
+Order Service. (Page 159). The business logic consists of the Order aggregate, the OrderService service class, the OrderRepository, and one or more sagas. The OrderService invokes the OrderRepository to save and load Orders. For simple requests that are local to the service, the service updates an Order aggregate If an update request spans multiple services, the OrderService will also create a saga, as described in chapter 4.  We’ll take a look at the code—but first, let’s examine a concept that’s closely related to aggregates: domain events. 
+
+# Publishing domain events
+
+**Pattern: Domain event**
+
+An aggregate publishes a domain event when it’s created or undergoes some other significant change.
+
+# Why publish change events?
+
+Domain events are useful because other parties—users, other applications, or other components within the same application—are often interested in knowing about an aggregate’s state changes. Here are some example scenarios:
+
+Maintaining data consistency across services using choreography-based sagas.
+
+**Notifying a service that maintains a replica that the source data has changed**. This approach is known as Command Query Responsibility Segregation (CQRS),  and it’s described in chapter 7.
+
+# What is a domain event?
+
+A domain event is a class with a name formed using a past-participle verb. It has properties that meaningfully convey the event. Each property is either a primitive value or a value object. For example, an OrderCreated event class has an orderId property.
+
+ A domain event typically also has metadata, such as the event ID, and a timestamp. It might also have the identity of the user who made the change, because that’s useful for auditing. The metadata can be part of the event object, perhaps defined in a superclass.
+
+The DomainEvent interface is a marker interface that identifies a class as a domain event. OrderDomainEvent is a marker interface for events, such as OrderCreated, which are published by the Order aggregate. The DomainEventEnvelope is a class that contains event metadata and the event object. It’s a generic class that’s parameterized by the domain event type. 
+
+
+# Event enrichment
+
+Let’s imagine, for example, that you’re writing an event consumer that processes Order events. The OrderCreated event class shown previously captures the essence of what has happened. But your event consumer may need the order details when processing an OrderCreated event. One option is for it to retrieve that information from the OrderService. The drawback of an event consumer querying the service for the aggregate is that it incurs the overhead of a service request. An alternative approach known as event enrichment is for events to contain information that consumers need. It simplifies event consumers because they no longer need to request that data from the service that published the event. In the OrderCreated event, the Order aggregate can enrich the event by including the order details. The following listing shows the enriched event.
+
+# Identifying domain events
+
+Figure 5.10 The result of an event-storming workshop that lasted a couple of hours. The sticky notes
+are events, which are laid out along a timeline; commands, which represent user actions; and
+aggregates, which emit events in response to a command.
+
+
+1 Brainstorm events—Ask the domain experts to brainstorm the domain events.
+Domain events are represented by orange sticky notes that are laid out in a
+rough timeline on the modeling surface.
+
+2 Identify event triggers—Ask the domain experts to identify the trigger of each
+event, which is one of the following:
+– User actions, represented as a command using a blue sticky note
+– External system, represented by a purple sticky note
+– Another domain event
+– Passing of time
+
+3 Identify aggregates—Ask the domain experts to identify the aggregate that consumes each command and emits the corresponding event. Aggregates are represented by yellow sticky notes.
+
+
+# Generating and publishing domain events
+
+**GENERATING DOMAIN EVENTS**
+
+Conceptually, domain events are published by aggregates. An aggregate knows when its state changes and hence what event to publish. An aggregate could invoke a messaging API directly. The drawback of this approach is that because aggregates can’t use dependency injection, the messaging API would need to be passed around as a method argument. That would intertwine infrastructure concerns and business logic,which is extremely undesirable.
+
+**Consuming domain events**
+
+Domain events are ultimately published as messages to a message broker, such as Apache Kafka. A consumer could use the broker’s client API directly.
+
+
