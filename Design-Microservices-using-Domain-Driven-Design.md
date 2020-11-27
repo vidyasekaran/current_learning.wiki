@@ -250,4 +250,5 @@ Outbound Services- impl all interactions with external repo and other bounded co
 
 applicattion services - acts as facade layer between domain model and both inbound and outbound service.
 
+Start from 15:55 part 3
 
