@@ -33,6 +33,20 @@ MessageChannel myoutput()
 
 For Implementatino that  this "hellooutchannel" to map to which exhange  ?? Define binder and config in xml...
 
+define an interface
+
+public interface MySource {
+	
+	
+	@Output("hellooutchannel")
+	MessageChannel myoutput();
+	
+	@Input("helloinchannel")
+	SubscribableChannel myinput();
+
+}
+
+
 pom.xml
 
 	<dependency>
@@ -63,9 +77,22 @@ spring:
                 username: guest
                 password: guest
 
+-----
+
+Invoke on source object of class MySource @EnableBinding for message to be sent
 
 @SpringBootApplication
 @EnableBinding(MySource.class)
 public class Application
+
+	@GetMapping("/greet")
+	public Greeting createGreeting(String message) {
+		
+		Greeting greeting=new Greeting(message);
+		System.err.println("Sending greeting!! ");
+		
+		source.myoutput().send(MessageBuilder.withPayload(greeting).build());
+		
+		return greeting;
 
 
