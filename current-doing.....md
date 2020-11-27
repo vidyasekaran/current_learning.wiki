@@ -13,7 +13,7 @@ todays plan - 24/11/2020
 3. Check out ELK book and learn 
 4. Udemy kafka auth and authorization
 5. completed OAuth2 example
-
+6. try out all programs in - https://spring.io/projects/spring-cloud
 
 
 1. Breaking monolith into ms including patterns such as Strangler, Domain driven etc - done
