@@ -76,5 +76,11 @@ and find the ip addresses
 
 # Install - Oracle VM VirtualBox and go to https://www.osboxes.org/centos/  and install centos
 
-We are downloading CentOS 7-1804 64 bit version
- 
+We are downloading CentOS 7-1804 64 bit version - Check Info tab for password which is  - osboxes.org
+
+unzip it and i have stored in D:\Udemy_Ansible_Mumshad Mannambeth\CTos-8.2-2004-VB-64bit\64bit
+
+In Oracle Virtual Box click - New and provide a name - centos-template and select D:\Udemy_Ansible_Mumshad Mannambeth\CTos-8.2-2004-VB-64bit\64bit
+
+login using osboxes.org/osboxes.org - click on activities  - open a terminal type - ifconfig 
+
