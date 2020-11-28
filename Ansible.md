@@ -74,3 +74,7 @@ and find the ip addresses
 172.17.0.4
 
 
+# Install - Oracle VM VirtualBox and go to https://www.osboxes.org/centos/  and install centos
+
+We are downloading CentOS 7-1804 64 bit version
+ 
