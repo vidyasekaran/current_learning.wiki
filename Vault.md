@@ -62,3 +62,15 @@ On demand secretes are generated - many vault engines
 Vault needs to be integrated with Database or cloud then we can generate and send developers the credentials.
 
 FOR AWS - access key and secret keys are required so we need to integrate vault with aws.
+
+
+### Generating AWS Credentials dynamically
+
+1. You create an AWS Engine from vault - you will provide name as "developer-access-role". 
+2. Create a role - so what ever permission we want to provide or give to an user you will pick a policy json from AWS Iam policy and 
+copy/paste here.
+
+3. Now Vault need to interact with AWS so it needs Access id and secret key - so crate a new user "vault_user" in AWS and add additional policy examle "admin"  - Security credentials tab - create access key press button (vault will use this to generate various users). Take access key and secret key and
+put it in vault under configuration.
+
+4. Now click when a developer click on   "developer-access-role"  it will generate an user with the iam policy we have created in step 1.
