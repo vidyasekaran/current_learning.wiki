@@ -3,6 +3,12 @@
 ### This is our Core page for minikube (It installs virtualbox etc, create kubernetes cluster, deploy pods etc all in one document)
 https://minikube.sigs.k8s.io/docs/start/  
 
+cd D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise >
+
+and follow along....
+
+
+
 1. Bring your powershell in admin mode
 
 2. To install minikube D:\softwares> choco install minikube
@@ -27,4 +33,18 @@ https://github.com/vidyasekaran/istio-fleetman
 
 D:\> minikube dashboard   (brings up dashboard in UI)
 
+6. Manage your cluster
+minikube stop
+minikube delete --all
+minikube config set memory 16384 (increase memory limit)
 
+**Browse the catalog of easily installed Kubernetes services:**
+
+minikube addons list
+
+
+### Starting Istio
+
+D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl apply -f .\1-istio-init.yaml
+D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl apply -f .\2-istio-minikube.yaml
+D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl get po -n istio-system
