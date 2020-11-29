@@ -51,7 +51,8 @@ PS D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl app
 
 D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl get po -n istio-system
 
-PS D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl get po -n istio-system
+PS D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl get po -n istio-system  **(Control Plane)**
+
 NAME                                   READY   STATUS    RESTARTS   AGE
 grafana-57cb8b8d44-4h8js               1/1     Running   0          10m   (for grafana pod)
 istio-egressgateway-8f7855549-r4pjx    1/1     Running   0          10m
@@ -60,3 +61,32 @@ istio-tracing-7fcc6f5848-x5zvh         1/1     Running   0          10m    (trac
 **istiod-84694c675d-8fx85                1/1     Running   0          10m**   (core istio daemon pod)
 kiali-6dfdd489c9-4mwdb                 1/1     Running   0          10m
 prometheus-5bf9c9bdb9-glprs            2/2     Running   0          10m  (prometheus pod)
+
+### how to put istio "proxy" into already above (or) data plane 
+
+
+PS D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl label namespace default istio-injection=enabled (This will inject side car and allow isitio to 
+
+PS D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl describe ns default
+
+Name:         default
+Labels:       <none>
+Annotations:  <none>
+Status:       Active
+
+No resource quota.
+
+No resource limits.
+
+PS D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl label namespace default istio-injection=enabled
+namespace/default labeled
+PS D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl describe ns default
+Name:         default
+Labels:       istio-injection=enabled
+Annotations:  <none>
+Status:       Active
+
+No resource quota.
+
+No resource limits.
+
