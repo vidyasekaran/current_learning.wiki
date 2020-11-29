@@ -48,3 +48,16 @@ Set this  in properties : VAULT_ADDR  - http://127.0.0.1:8200
 
 > vault status  (we are able to access vault in windows)
 
+
+### Overview of Secrets Engine - we learnt key/value secrets engine
+
+Huge list of Secretes engine are availble - example : 
+
+https://www.vaultproject.io/docs/secrets
+
+### Overview of Dynamic Secrets
+
+On demand secretes are generated - many vault engines
+
+Vault needs to be integrated with Database or cloud then we can generate and send developers the credentials.
+
