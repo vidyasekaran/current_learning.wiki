@@ -47,14 +47,16 @@ minikube addons list
 
 D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl apply -f .\1-istio-init.yaml
 D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl apply -f .\2-istio-minikube.yaml
+PS D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl apply -f .\3-kiali-secret.yaml
+
 D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl get po -n istio-system
 
 PS D:\Udemy_istio_HandsOnforKubernetes\Downloads+v3\warmup-exercise> kubectl get po -n istio-system
 NAME                                   READY   STATUS    RESTARTS   AGE
-grafana-57cb8b8d44-4h8js               1/1     Running   0          10m
+grafana-57cb8b8d44-4h8js               1/1     Running   0          10m   (for grafana pod)
 istio-egressgateway-8f7855549-r4pjx    1/1     Running   0          10m
 istio-ingressgateway-fd97dc4f6-bxb2v   1/1     Running   0          10m
-istio-tracing-7fcc6f5848-x5zvh         1/1     Running   0          10m
-istiod-84694c675d-8fx85                1/1     Running   0          10m
+istio-tracing-7fcc6f5848-x5zvh         1/1     Running   0          10m    (tracing pod)
+**istiod-84694c675d-8fx85                1/1     Running   0          10m**   (core istio daemon pod)
 kiali-6dfdd489c9-4mwdb                 1/1     Running   0          10m
-prometheus-5bf9c9bdb9-glprs            2/2     Running   0          10m
+prometheus-5bf9c9bdb9-glprs            2/2     Running   0          10m  (prometheus pod)
