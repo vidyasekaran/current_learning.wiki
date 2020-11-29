@@ -61,3 +61,4 @@ On demand secretes are generated - many vault engines
 
 Vault needs to be integrated with Database or cloud then we can generate and send developers the credentials.
 
+FOR AWS - access key and secret keys are required so we need to integrate vault with aws.
