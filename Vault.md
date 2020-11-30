@@ -1,5 +1,7 @@
 ### Excerpts from HashiCorp Certified: Vault Associate
 
+Zeals Vault document : https://docs.google.com/document/d/1Z6VWdgWPuOdX9V18PIhpzz-OOlzTCKyqze1yHKJA7jo/edit
+
 git for the course: https://github.com/vidyasekaran/hashicorp-certified-vault-associate
 
 https://www.vaultproject.io/
