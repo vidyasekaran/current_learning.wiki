@@ -45,5 +45,43 @@ which helps us to set /home/ubuntu/ansible/dev as default inventroy file
 root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts all
 
 
+https://docs.ansible.com/ansible/latest/user_guide/intro_patterns.html
+
+# Executing part of the servers from our inventory file
+
+**Hit all targets**
+root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts "*"
+
+### Hit individual group in dev file
+
+root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts loadbalancer
+
+ hosts (1):
+    lb01
+
+### Hit single server 
+
+root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts db01
+[WARNING]: Found both group and host with same name: control
+  hosts (1):
+    db01
+
+### Hit Multiple servers starting with app*
+
+root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts app*
+[WARNING]: Found both group and host with same name: control
+  hosts (2):
+    app01
+    app02
+
+# List servers under database and webserver
+root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts database:webserver
+
+# 1st Server under  WebServer group
+root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts webserver[0]
+
+# List everything other than control group
+root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts \!control
+
 
 
