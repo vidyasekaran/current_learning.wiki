@@ -89,3 +89,14 @@ root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts \!contro
 A Playbook is a yml file having set of target hosts and commands to run against those hosts
 
 
+
+### Create a user called ansadmin (on Control node and Managed host)
+
+useradd ansible
+passwd ansible
+
+Below command grant sudo access to ansible user. But we strongly recommended using "visudo" command if you are aware vi or nano editor. (on Control node and Managed host)
+
+echo "ansible ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
+sudo su - ansible
+
