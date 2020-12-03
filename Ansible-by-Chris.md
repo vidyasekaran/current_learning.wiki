@@ -84,4 +84,8 @@ root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts webserve
 root@ip-172-31-41-166:/home/ubuntu/ansible# ansible -i dev --list-hosts \!control
 
 
+# Ansible Playbooks
+
+A Playbook is a yml file having set of target hosts and commands to run against those hosts
+
 
