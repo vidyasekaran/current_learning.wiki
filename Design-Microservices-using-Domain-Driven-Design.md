@@ -1,5 +1,8 @@
 Spring Cloud Stream internally uses spring integration as per udemy course - Spring microservices indepth using domain driven design - 
 
+Lean Axon framework : https://docs.axoniq.io/reference-guide/v/3.3/#aggregate
+
+
 Section 4 : Domain Driven Design
 
 Documentation
