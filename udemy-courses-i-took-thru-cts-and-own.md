@@ -33,6 +33,14 @@ https://github.com/vidyasekaran/Simple-DevOps-Project  (has  installations steps
 24. Apache Kafka Series - Learn apache kafka for begineers v2 - Stephen Maarek
 25. Apache Kafka Series - Kafka connect handson learning - Stephen Maarek
 26. Apache Kafka Series - Kafka Streams for Data Processing - Stephen Maarek
+27. Spark and Python for Big Data with PySpark - Jose Portilla
+28. AWS Lambda & Serverless Architecture Bootcamp (Build 5 Apps) - Riyaz Sayyad
+29. HashiCorp Certified: Vault Associate 2020 - Zeal Vora
+30. Istio Hands-On for Kubernetes - Richard Chesterwood
+31. Mastering Ansible - Chris Lunsford
+32. Ansible Advanced - Hands-On - DevOps - Mumshad Mannambeth
+33. Openshift for absoulte begineers - Mumshad Mannambeth
+
 
 Your progress
 
