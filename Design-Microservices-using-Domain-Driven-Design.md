@@ -2,6 +2,9 @@ Spring Cloud Stream internally uses spring integration as per udemy course - Spr
 
 Lean Axon framework : https://docs.axoniq.io/reference-guide/v/3.3/#aggregate
 
+you can download and run axon - its a jar in zip
+D:\Udemy_springms_domaindrivendesign\AxonServer\AxonServer-4.4.5>java -jar axonserver.jar
+
 
 Section 4 : Domain Driven Design
 
