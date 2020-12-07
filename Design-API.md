@@ -172,6 +172,7 @@ There can be many things such as devices, managed entities, routers, modems, etc
 For simplicity sake, we will consider only two resources i.e.
 
 Devices
+
 Configurations
 
 2. **Create Model URIs**
