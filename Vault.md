@@ -76,3 +76,12 @@ copy/paste here.
 put it in vault under configuration.
 
 4. Now click when a developer click on   "developer-access-role"  it will generate an user with the iam policy we have created in step 1.
+
+
+# Spring Cloud Vault with Vault integration -Spring Cloud Vault Config Example | Secrets Management | JavaTechie
+
+https://www.youtube.com/watch?v=n0kmSftlesE
+
+https://spring.io/guides/gs/vault-config/#initial
+
+
