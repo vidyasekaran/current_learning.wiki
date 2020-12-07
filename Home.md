@@ -1,3 +1,33 @@
+https://www.youtube.com/watch?v=bduWjKNrnAg
+Domain Modelling
+
+Lets start with student schedule example requirement
+
+Requirement 
+
+1. Student want to view a course schedule
+2. Admin changes a template
+
+1. Domain model should support requirements and not just reflect requirements. For this we need to think about what information is required to fulfil the requirements and ask for clarifications. From above requirement we can ask  what the schedule actually show? probably the time and 
+date of the scheduled event for courses a student is registered to.
+
+2. What about template?
+should a template be globally applied? 
+does student select template when viewed? yes
+do we need to know which admin changed template? no
+
+so for domain model we need to ask stuff that is not mentioned in requirements and stuff that need clarification those we need to ask business
+to make decision 
+
+
+student  ----attends ------Course ----- has scheduled -----events
+
+Requirement has activities, behaviour, rules, actors, dynamic
+
+Domain model - information, relations, support requirements, static.
+
+
+
 Spring Integration reading - Spring integration in action
 
 http://1.droppdf.com/files/1flkE/spring-integration-in-action.pdf
