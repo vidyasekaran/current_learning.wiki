@@ -26,6 +26,33 @@ Requirement has activities, behaviour, rules, actors, dynamic
 
 Domain model - information, relations, support requirements, static.
 
+Procedure to develop Domain Model
+https://www.youtube.com/watch?v=rXHexaHMu80
+
+All we need to find is  the Domain, its attributes and its association between them.
+
+From requirements the noun becomes a domain model object and verbs make associations.
+
+Conceptual Class Categories               Examples
+
+1. Physical or Tangible Objects           Airplane, Register
+
+2. Specifications, design or              ProductSpecification, Flight Description
+discription of things
+
+3. Places                                 StoreRoom, Airport
+4. Transactions                           Sale, Payment, Reservations
+5. Transaction Line Item                  SalesLineItem
+6. Roles of People                        Cashier, Pilot
+7. Container of things                    Store, Bin
+8. Events                                 Sale, Payment, Crash
+9. rules and policies                     Refund Policy, CancellationPolicy
+10. Catelog                               Product Catelog, PartsCatelog
+
+
+
+
+
 
 
 Spring Integration reading - Spring integration in action
