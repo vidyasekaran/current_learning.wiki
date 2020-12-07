@@ -1,5 +1,11 @@
 Other links : https://www.youtube.com/watch?v=M3jNn3HMeWg
 
+https://spring.io/projects/spring-data-r2dbc
+
+Spring Data R2DBC, part of the larger Spring Data family, makes it easy to implement R2DBC based repositories. R2DBC stands for Reactive Relational Database Connectivity, an incubator to integrate relational databases using a reactive driver. Spring Data R2DBC applies familiar Spring abstractions and repository support for R2DBC. It makes it easier to build Spring-powered applications that use relational data access technologies in a reactive application stack.
+
+
+
 **The core modules that will be dealt here are:**
 
 reactor-core
