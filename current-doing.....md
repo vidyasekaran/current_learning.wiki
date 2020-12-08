@@ -1,3 +1,7 @@
+Event-Driven Architectures for Spring Developers
+
+https://www.youtube.com/watch?v=BFcoFu-udQA
+
 Things to complete on - 27/11/2020
 
 Microservices pattern - Simplifying the development of services by applying the Microservice chassis pattern
