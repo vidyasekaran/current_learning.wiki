@@ -32,3 +32,11 @@ Example: An agreement regulates the use of a product
 Why would we organize concepts visually in a map ?  Answer is to Boost your knowledge acquisition potential
 
 Concept map is a conceptualization of thoughts, visual tool,boost knowledge acquisition, communication, system development and creativity, 
+
+Cognitive Foundation of conceptual analysis and then philosophical foundation
+
+It is not just enough to search for meaning, you have to find the meaning and link it with existing knowledge and then find the meaning of new knowledge 
+in context of already existing knowledge then it stuck deep in memory.
+
+Visualization and integration of visual elements will help you recall the complete situation better and complete knowledge complex.
+
