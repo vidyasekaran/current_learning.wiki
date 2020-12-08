@@ -596,6 +596,37 @@ URL is most common and easiest to implement and URL is self explanatory.
 DONT User Query Params
 
 
+REST API - Versioning REST APIs
+https://www.youtube.com/watch?v=42J4KMHUJjE
+
+
+### URI Path Versioning
+
+Using Path of the URL to indicate versioning
+Ex: http://localhost:7500/api/v1/customers/1
+
+
+### URI Parameter Versioning:
+
+Version as a Query String Parameter
+Ex:  http://localhost:7500/api/Categories?v=1.1
+
+### Versioning with Content Type in Accept Header
+
+EX: GET http://localhost:2300/api/categories/1
+
+Accept: application/app.v1.categories
+Accept: application/app.v2.categories
+
+
+### Use custom Header to version API calls
+Ex: GET http://localhost:2300/api/categories/1
+x-App-version: 1.3
+
+We can use date as well instead of a version number.
+Ex. Get http://localhost:2300/api/categories/1
+x-App-version: 2017-08-12
+
 
 Monitoring
 ---------
