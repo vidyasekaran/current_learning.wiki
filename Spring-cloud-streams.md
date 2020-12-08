@@ -96,3 +96,5 @@ public class Application
 		return greeting;
 
 
+# Spring Tips: Spring Cloud Stream
+https://www.youtube.com/watch?v=HQ00E60kB6c
