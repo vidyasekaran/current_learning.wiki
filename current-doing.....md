@@ -5,8 +5,10 @@ https://www.youtube.com/watch?v=BFcoFu-udQA
 Things to complete on - 27/11/2020
 
 Microservices pattern - Simplifying the development of services by applying the Microservice chassis pattern
+
 Aggregate pattern - used to Designing business logic in a microservice architecture
-Event-driven architecture with Spring Cloud Stream from spring in action book
+
+Event-driven architecture with Spring cloud Stream in book - Microservices in Action.
 
 jhipster...
 
