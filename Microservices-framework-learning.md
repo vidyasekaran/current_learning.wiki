@@ -1,4 +1,41 @@
+Spring Cloud Feign - Declarative REST Client
+https://www.youtube.com/watch?v=_MMf2SvNqxo
 
+We can do micro service communication in many ways. Rest template is widely used approach but there is another approach which is well suited for 
+Micro services which is by using Feign Client. Feign client by default supports client side load balancing by using Ribbon and fault tolerance 
+by using Hystrix
+
+Fake online rest : https://jsonplaceholder.typicode.com/
+
+
+@FeignClient(url="https://jsonplaceholder.typicode.com",name="USER-CLIENT")
+public interface UserClient {
+
+    @GetMapping("/users")
+    public List<UserResponse> getUsers();
+}
+
+------------------------------------------------------------------
+
+@SpringBootApplication
+@RestControllerr
+@EnableFeignClients
+public class SpringCloudFeignApp {
+
+   @Autowired
+   private UserClient client;
+
+   public List<UserResponse> getAllUsers(){
+   return client.getUsers();
+   }
+
+   public static void main(String args[]){
+   
+   SpringCloudFeignApp.run(SpringCloudFeignApplication.class, args);
+}
+}
+
+============================
 
 
 
