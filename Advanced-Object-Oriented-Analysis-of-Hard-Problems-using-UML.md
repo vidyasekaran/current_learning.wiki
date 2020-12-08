@@ -27,3 +27,8 @@ Conceptual Boxes, Arrowed lines with relationship makes up a proposition.
 Agreement ---------------------> Product
 
 Example: An agreement regulates the use of a product
+
+
+Why would we organize concepts visually in a map ?  Answer is to Boost your knowledge acquisition potential
+
+Concept map is a conceptualization of thoughts, visual tool,boost knowledge acquisition, communication, system development and creativity, 
