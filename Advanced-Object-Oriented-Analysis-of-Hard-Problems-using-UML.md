@@ -1,0 +1,29 @@
+Advanced Object Oriented Analysis of Hard Problems using UML - Udemy - Per Emanuelsson
+
+# Concept Map Example and Application
+
+### how to visualize our and coworkers concepts? 
+
+You will learn to analyze, develop and organize concepts visually in maps
+
+**Concept Map is a set of few boxes and some  lines connecting them with some names etc.**
+
+**An Agreement** - Agreement regulates use of a product, agreement can be stated in couple of statements, agreement can be written between client and suppliers.
+
+We connect couple of concept in a business domain together in a map.
+
+Concepts - relationship between Concepts - 
+
+Graphical tool that organizes and represents knowledge
+
+"Label" the concept - Example: Client, Supplier
+
+Concepts in boxes  (Example :  Agreement, Statement, Product, Client,Supplier)
+
+Line with Arrow - Display Relationships between concepts.
+
+Conceptual Boxes, Arrowed lines with relationship makes up a proposition.
+
+Agreement ---------------------> Product
+
+Example: An agreement regulates the use of a product
