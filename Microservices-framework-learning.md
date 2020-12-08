@@ -1,4 +1,5 @@
-Spring Cloud Feign - Declarative REST Client
+# Spring Cloud Feign - Declarative REST Client
+
 https://www.youtube.com/watch?v=_MMf2SvNqxo
 
 We can do micro service communication in many ways. Rest template is widely used approach but there is another approach which is well suited for 
@@ -37,7 +38,28 @@ public class SpringCloudFeignApp {
 
 ============================
 
+SpringBoot : Spring Cloud Task | Example | Java Techie
+https://www.youtube.com/watch?v=pagGJwCqxGI
 
+https://docs.spring.io/spring-cloud-task/docs/current/reference/#getting-started
+
+
+**Introducing Spring Cloud Task** - Spring Cloud Task makes it easy to create short-lived microservices. It provides capabilities that let short lived JVM processes be executed on demand in a production environment.
+
+**Database Requirements**
+
+Spring Cloud Task uses a relational database to store the results of an executed task. While you can begin developing a task without a database (the status of the task is logged as part of the task repository’s updates), for production environments, you want to use a supported database. Spring Cloud Task currently supports the following databases:
+
+DB2,H2,HSQLDB,MySql,Oracle,Postgres,SqlServer
+
+
+# Batch
+
+This section goes into more detail about Spring Cloud Task’s integration with Spring Batch. Tracking the association between a job execution and the task in which it was executed as well as remote partitioning through Spring Cloud Deployer are covered in this section.
+
+
+
+============================
 
 Create Microservices Architecture Spring Boot
 https://www.dineshonjava.com/microservices-with-spring-boot/
