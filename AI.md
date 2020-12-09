@@ -158,3 +158,56 @@ and market data to predict the price of almost 100 million homes in the US
 10. Zestfinance - for loan approval - Deep learning algo analyzes a potential customers credit score and determines
 their risk of defaulting.
 
+
+# Reinforcement Learning
+
+# What is RL?
+
+There are 3 main groups of algos in ML
+
+Reinforcement Learning - Providing a reward or punishment , example
+teaching a robot to walk either give reward as 1  if it maintains balance and 
+walk  or -1 if it doesnot. 
+robots to play soccer, play chess. this is the future of ML
+
+Supervised Learning  - Teach a machine to search - classification dog or cat?
+Categorize new images. first provide label data to algo
+
+Unsupervised learning -  Discovery of new patterns, Clustering of customers into groups based on their similarities. 
+
+# Comparision between RL
+
+Reinforcement learning - Its very close to human intelligence. Baby trying to walk - it stands up with left leg and falls down - gets pain - baby learns to not to do it - instead of baby is able to walk few steps and stand up and not fall it gets happy (reward). Child keep doing the same so walks long time. Convert this to system Pain is a punishment and happy is reward.
+
+# 6 core advantages how it become cuting edge
+
+John Langford  - supervised learning popular researcher.
+
+Advantage of RL
+
+1. RL doesnot need masive amout of data  
+
+2. RL is innovative unlike supervised learning, which only imitates patterns
+in the original dataset" - algo can do better than teacher - RI can come up
+with new solutions never considered by humnas also.
+
+3. if data is baised then supervised is based on it so baised - RL is free from
+biases.
+
+4. RL combines - Exploration - machine tests new approaches on the fly to find
+better solutions.
+
+Explotation - machine exploits the best solution it has found so far. Other algo
+require training and redeployment but RI keeps going...
+
+5. RI is goal oriented - Objective oriented and not like find  dog or cat etc.
+
+Example : Robots playing soccer and drive car. Algo maximising investment 
+on the return.
+
+6. RI doesnot require retraining because adapts to new environment automatically 
+
+
+# how RL helped marketing fields
+
+# Use cases of RL in business
