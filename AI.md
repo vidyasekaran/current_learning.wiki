@@ -1,4 +1,5 @@
 # Artificial Intelligence (AI) for Executives and Top-Level Managers - Udemy Excerpts
+https://www.bluelife.ai/consulting
 
 ### Sections:
 
@@ -327,5 +328,7 @@ Computer vision for automatic crop harvesting -
 Ebay
 Image Search - take photo and search 
 
+
+https://www.bluelife.ai/consulting
 
 
