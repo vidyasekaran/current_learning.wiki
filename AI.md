@@ -229,3 +229,51 @@ Moonrise
 
 # Use cases of RL in business
 
+
+
+# NLP
+
+NLP is the field of AI concerned with the interactions between computers and human (natural) languages, in particular how to program computers to
+process and analyse large amounts of natural language data.
+
+But before we dive into NLP we need to understand the two types of data that exist: Structured and unstructured. We humans communicate predominantly in unstructured data, specifically via natural language. And that’s why, based on various sources, unstructured data accounts for 70-90% of data in the world. Most of this data contains text in some form – whether written or audio.
+
+There are Two parts to NLP : Natural Language Understanding (NLU) and Natural Language Generation (NLG).
+
+NLU - refers to mapping the given input from Natural Language into formal representation and analysing it.
+If the input is in the form of audio, then Speech Recognition is applied first to convert it into text. Then the hard part starts – interpreting the meaning from the text. Human language is complex, some words, for example, “bank” or “leaves” can carry different meaning depending on the context they are in. This is where advanced machine learning models such as Google’s state-of-the-art BERT come in to interpret the meaning.
+
+NLG - If the text needs to be put into audio, like in the case of Siri or Alexa, then Speech Generation comes in, but this is not always required
+
+
+Banking  -  Operational costs saving from using chatbots will grow from $209 m to $7.3 billion by 2023.
+
+Google BERT - 
+
+
+# Chatbots 
+
+Banking  -  Operational costs saving from using chatbots will grow from $209 m to $7.3 billion by 2023.
+
+- Real estate agent bots
+- Loan calculator bots
+- Life coach bots
+- politician bots
+- investment advice bots
+- home services bots
+- appointment - setting bots
+- employee on boarding bots
+
+Simple chatbots - some predefined questions and answers
+
+ManyChats - 
+
+Advanced chatbots - dependes on NLP specically NLU
+
+watson assistant 
+
+autodesk uses - watson assistant.
+
+
+
+
