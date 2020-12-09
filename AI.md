@@ -100,6 +100,61 @@ End result we can add DL to these tech.
 
 10 case studies
 
- 
+10 use case where Deep Learning is used
 
+1. google AL worked on large data set to develop a DL that can properly identify
+metastasis with 89$ accuracy compared to 73% by doctor.
+
+Next to Cardio  Cancer is huge issue 
+
+2. Spotify uses DL for recommendation engines. Compares songs listened by people
+with 2 billion songs spotify has - to detech patterns within the vast amount
+of data to find users with similar music taste further improving the selection.
+thus spotify increased its number of active users from 75 to 100 million.
+
+3. goldspot discoveries - used DL for mineral exploration, earths non renewable
+natural resources are getting harder to find, companies had to dig very deep 
+to find and cover more area both of which are costly and time consuming.
+number of goldspot discoveries dropeed drastically.
+Using DL to analyse geological data, GoldSpot discoveries developed a predictive
+method for finding gold deposits".
+
+- they were able to correctly identify 86^ of existing gold deposits in Quebec
+- despite working off data from just 4% of the total surface area.
+
+4. Digitial Domain - Deep learning for Visual effects (VFX) -
+VFX are used in blockbuster movies to everyday commercials,
+
+Character Thanos in Avengers game used Visual effects Used DL trained on 
+higher as the scans of actors face to render the character in real time.
+
+5. Ayasdi - Deep learning for anti money laundering - Money Laundering
+txns total approx 1-2 trillion dollars annually, an incredible 2-5% of the 
+global GDP. Money laundering stops distribution of narcotics, terrorism,
+human traficing, 
+
+6. Deep Instict for Cyber Security - DL Powered security platform - found
+12 infected endpoints - 10% of devices detected  1% cpu usage it tested 99%
+sucessful at finding and preventing incoming malware.
+prevented 140 cases of incoming ransomware
+
+7. Doxcel - For productivity tracking - around 80% of construction projects are
+delivered over budget, which typical delivery times 20 months behind schedule"
+instant visibility is hard to get by humans. doxcel used drones and robots to 
+collect information from construction site uses deep learning to analyze
+data collected from robots and drones that traverse a construction site. 
+this can detect deviations from the planned schedule and prompt the project
+team to act before delays start to pile up.
+
+result - 38% labor productivity improvement and 11% under budget.
+
+8. Amazon Rekognition  Deep learning for facial recognition - still in infact
+criminals faces can be instantly matched and traced.
+
+9. Zestimate - deep learning for real estate prices - AI used for apprising a land or house and esitimate cost.
+Zestimate uses a DL algo to analyze home charactersitcs, unique features,
+and market data to predict the price of almost 100 million homes in the US
+
+10. Zestfinance - for loan approval - Deep learning algo analyzes a potential customers credit score and determines
+their risk of defaulting.
 
