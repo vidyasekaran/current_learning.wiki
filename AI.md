@@ -274,6 +274,21 @@ watson assistant
 
 autodesk uses - watson assistant.
 
+Analyse document and extracts product related information from them at 97% accuracy.
 
+Autodesk - chat bot - 1000k users rep
+Boston consulting - NLP to analyse survey data...
+
+JPMogan  uses NLP for document review, COIN (Contract intelligence) uses nlp 
+
+youtube - content management - illegal conent spreading..human moderator replaed by NLP..
+
+8allocate - sentiment analysis...how customers feel about your brand allows you to adjust your sales and marketing strategy
+
+Virtual processing assistance - 
+
+SKAI -  customer feedback analysis
+
+Booking.com - uses powerful translation so non english speaking people are able to use..
 
 
