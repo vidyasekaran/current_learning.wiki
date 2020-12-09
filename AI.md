@@ -83,11 +83,20 @@ preferences, purchase history.
 Once trained in the end, we will have a neural network designed to predict
 customer churn.
 
+# How to use DL with others areas of AI such as Reinforcement learning, Computer vision and NLP.
 
+AL encapsulates  ML and ML encaps Reinforcement learning, ComputerVision
+and NLP.
 
+CV, NLP and RL don't always require DL in order to function, however if 
+we use DL along with these CV,NLP and RL it means we are essentially 
+adding the power of Deep Neural Networks to those technologies. If we add DL
+then these tech becomes  Deep Computer Vision, Deep NLP and Deep RL. 
+Adding DL to these technologies can substantially improve accuracy of these
+algorithms.
 
+End result we can add DL to these tech.
 
-How to use DL with others areas of AI such as Reinforcement learning, Computer vision and NLP.
 
 10 case studies
 
