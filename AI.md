@@ -291,4 +291,17 @@ SKAI -  customer feedback analysis
 
 Booking.com - uses powerful translation so non english speaking people are able to use..
 
+# Computer Vision -
 
+Computer vision is a field of artificial intelligence that trains machines to
+understand and interpret the visual world. The barcode scanner is one early
+example of CV in use camera identifies a face and auto-focuses on it; when Facebook auto-suggests whom to tag in a photo; even when a car drives automatically – these are all examples of CV in action.
+
+### Two types of CV exist: Classic and deep learning
+
+**Classic CV** - relies on pre-built libraries of features. It collects images, labels them according to similar characteristics, and groups them in a dataset, or library of features. We have to choose the right library for our purpose: To detect, say, a face in an image, a library of facial features will identify the eyes, nose, and mouth according to its preexisting trait sets. The beauty of
+classic CV is that it returns results quickly and accurately.
+
+
+**Deep learning CV** - requires neural networks to function, specifically
+convolutional neural networks (CNN). The key difference between the two types is that classic CV uses features that we have already input into the library, while deep learning CV generates its own library of characteristics by using its CNN.
