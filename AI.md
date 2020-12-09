@@ -49,6 +49,44 @@ Once setup Neural network will do work on its own and learn.
 
 How DL Neural network is build?
 
+How NN (Neural network) works under the hood?
+
+NN are very technical and complex, but principles and initution are quite simple. If we hear NNs are trained meaning their weights are being trained / modified.
+
+Suppose we have 3 layers NN
+
+NN have memory, which is effectively weights within these neurons. These
+weights can be adjusted and that effect how the calculations between neurons
+perform so basically the input layer is used as a weighted sum in each one 
+of these neurons in the middle there and thats how the middle layer neurons
+are calculated and the weights is what we can adjust and then 
+the final ouput layer is weighted sum of the neurons in the middle and thats how
+that final neuron is calculated and the weights there can be adjusted.
+
+when performing the training part of a neural network, you have a lot 
+of supervised data.
+
+Input of Dogs and Cats are fed and those pictures having 0 and 1 are put in 
+vectors and these go thru several layers before arriving at final deciion layer
+which tells final result is actually a cat or a dog. we pair the label to result. If the prediction is incorrect the weights need to be adjusted and 
+thats called Back Propagation.
+
+training is a iterative process where data is fed and back propagation done
+before we can say its tailored to predcit whether an image is a dog or cat.
+
+Same approach can be applied to find whether customer is likely to churn
+within the next 6 months or not.
+
+input can be customers demographic, affinity to purchase, geolocation,
+preferences, purchase history. 
+
+Once trained in the end, we will have a neural network designed to predict
+customer churn.
+
+
+
+
+
 How to use DL with others areas of AI such as Reinforcement learning, Computer vision and NLP.
 
 10 case studies
