@@ -19,22 +19,21 @@ lower than 60^ is said to be on academic probation.
 
 NOTE: This system will be reset and updated at the end of each sem.
 
-
 Make note or points of what ever the system has to track and perform from the requirement.
 Translate the requirements into a program
 Need to come up with number of Class diagrams required in UML we will use OOP
 
-Think of all of the main objects or classes while doing that think of what are you going to keep track of
+# Think of all of the main objects or classes while doing that think of what are you going to keep track of
 example : students courses, grades
 
-Classes
+**Classes**
 
 Student
 Professors
 Course
 
 
-I need to keep trak of Grades, keep track. We miss class for who is enrolled in what course and what grades each student have?
+# I need to keep trak of Grades, keep track. We miss class for who is enrolled in what course and what grades each student have?
 So i come up with Enroll class so that i can keep track of which student
 
 Student
@@ -43,10 +42,225 @@ Course
 Enrol
 
 
+Enrol will link Students and the courses together and may store date enrolled in course.
+
+# Now list down each class and map functionalities in the requirement in terms of attribute and methods 
+
+Student
+
+- international: boolean
+
+- isParttime() : boolean  (this method check number of courses and return value as to whether parttime or full time)
+
+- isOnProbation() : boolean 
+
+
+What these methods are going to do is look into the attributes of the student evaluate and give us an 
+answer like are they partime or fulltime/ is on probation. 
+
+1. Focus on Attributes and fill in the classes with Attribute (Static and Dynamic)
+2. Now focus on Associations
+
+
+We have introduced a class common to student and professors such as Person and Address..
+
+
+Student
+
+- international: boolean
+
+- isParttime() : boolean  (this method check number of courses and return value as to whether parttime or full time)
+Professors
+
+We have shared info between student and professor so we come up with person class
+
+
+Address
+- coutry : string
+- state: string
+- street address: string
+- city: string
+- postal code: string
+
+Person
+
+-firstName: string
+-lastName: string
+-age (DONT HAVE THINGS THAT CHANGE INSTEAD HAVE A DOB)
+- dateOfBirth : date 
+- phoneNumber: String
 
 
 
+Professor
 
+- salary: float
+
+
+Course
+
+- name : string
+- code : string
+- minStudents : int
+- maxStudents : int
+- start: date
+- end : date
+- isCancelled() : boolean (checks number of students registered and return true or false)
+
+ 
+Enrol (keep track of students enrolled)
+- date : date (when did a student enrol)
+- grade : float (students)
+
+
+
+# We now have all classes, now focus on Associations - example: Each Student or professor is going to 
+have an address, each student will be enrolled in a course, professor teaching a course. 
+
+Associations link 2 classes -  Be focused on how these classes are going to interact and not think about implementation...
+
+Come up with Association class Example: Enroll. This is an Association class which links 2 more classes together and  it doesnot exist on its own.. 
+meaning  Enroll class need a course and a student to link
+
+
+Draw classes as boxes
+----------------------
+
+
+        1        *
+Person  ---------- Address
+
+One peson is linked multiple address
+1..2 (one or 2 person ) 
+
+Generalisation (Parent = Child)
+
+Person  <---------Student
+        <---------Professor
+
+Professor teaching course
+
+          1..*                  *   
+Professor ------------------------> Course  
+
+A professor might teach a course or might not teach a course so put
+* in a course side...
+
+have system to be more flexible, scalable...
+
+This is an Association class which links 2 more classes together and 
+it doesnot exist on its own.. meaning  Enroll class need a course
+and a student to link...
+
+Think about multiplicity - a student can enroll in one course or multiple courses..
+
+Student * -------------- 0..6 Course
+
+A course can have 0 or more student  so put * in student side.
+A student can enroll in 0 and upto 6 couses so put 0..6 in Course side.
+
+
+Enroll (has date and grade - this tells when a student is enrolled in course and grade he got)
+
+
+Professor update grade of a student, professor has association with couse, course
+has association with enroll and enroll has association with all students. 
+
+If i have to update a grade of a student - 
+
+In this way professor look at a course and look at all students enrolled in the course
+and go into Enroll class to modify the grade. This way professor need not look into
+personal details of all students but  use  associated Enroll class to just update
+the grade.
+
+Association
+--------------
+https://www.dariawan.com/tutorials/java/association-aggregation-and-composition-in-java/
+
+Association is a relationship between two separate classes that establishes through their objects. Each objects have their own life-cycle and there is no owner. Association can be one-to-one, one-to-many, many-to-one, many-to-many.
+
+The association relationship indicates that a class knows about another class. It can be described as a “has-a” relationship between classes. The relationship between the classes can be bi-directional.
+
+https://data-flair.training/blogs/association-in-java/
+
+
+**Multiple Students can be enrolled in a course**
+
+class Student{
+
+}
+
+class course{
+
+List<Students> listOfStudents = new ArrayList<Student>();
+
+}
+
+**A student enrolling in multiple courses**
+
+class Student {
+
+List<course> listOfCourse = new ArrayList<course>();
+
+}
+
+Aggregation
+-----------
+
+Aggregation is a specialized form of Association where all objects have their own life cycle, where the child can exist independently of the parent. Aggregation is also called a “Has-a” relationship.
+
+Let's take an example of Supervisor and Subordinate. An employee (as a subordinate) can not belong to multiple supervisors, but if we delete the supervisor, the employee object (subordinate) will not be destroyed. We can think about it as a “has-a” relationship.
+
+public class Employee {
+    
+    private final String name;
+    private Employee supervisor;
+    private final List<Employee> subordinates = new ArrayList<>();
+
+
+Composition
+----------
+
+Composition is specialized form of Aggregation and we can call this as a “death” relationship. Child object does not have its life-cycle and if parent object is deleted, all child objects will also be deleted.
+
+public enum EngineType {
+    PETROL,
+    DIESEL            
+}
+
+public class Engine {
+    
+    private final EngineType engineType; 
+ 
+    public EngineType getEngineType() {
+        return engineType;
+    }
+    
+    public Engine(EngineType engineType) {
+        this.engineType = engineType;
+    }
+}
+
+public class Car {
+ 
+    private final String name;
+    private final Engine engine;
+}
+
+Composition.java
+
+public class Composition {
+ 
+    public static void main(String[] args) {
+        Car car1 = new Car("Peugeot 3008", new Engine(EngineType.PETROL));
+        Car car2 = new Car("BMW X5 Diesel", new Engine(EngineType.DIESEL));
+        
+        car1.print();
+        car2.print();
+    }
+}
+
+*************************************************************************************************************************
 
 https://www.youtube.com/watch?v=sGxgZxwuHzc
 
