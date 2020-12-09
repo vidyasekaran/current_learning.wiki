@@ -305,3 +305,27 @@ classic CV is that it returns results quickly and accurately.
 
 **Deep learning CV** - requires neural networks to function, specifically
 convolutional neural networks (CNN). The key difference between the two types is that classic CV uses features that we have already input into the library, while deep learning CV generates its own library of characteristics by using its CNN.
+
+Use cases 
+
+1. Image classification
+2. Image segmentation - 
+3. Object detection
+4. object tracking -
+5. image generation 
+6. edge detection - 
+7. face detection
+8. facial recognition
+9. optical charater recognition
+10. pattern detection
+11. feature matching - 
+
+
+Harvest Croo Robotics
+Computer vision for automatic crop harvesting -
+
+Ebay
+Image Search - take photo and search 
+
+
+
