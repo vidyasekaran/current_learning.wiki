@@ -210,4 +210,22 @@ on the return.
 
 # how RL helped marketing fields
 
+Alibaba 
+
+
+1. Recommender Engine - with real time based - Dynamic
+
+   Netflix is not dynamic but Recommender engines can be used but online shopping is the right use case as changes occurs very fast.
+
+
+2.  Optimizing advertiesements.
+
+3. Selecting best content there by maximising profits.
+Moonrise
+
+4. Increase lifetime customer value - 
+5. Inverse RL - shopping - save money or feature or brand
+
+
 # Use cases of RL in business
+
