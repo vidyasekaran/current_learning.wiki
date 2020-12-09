@@ -205,7 +205,7 @@ require training and redeployment but RI keeps going...
 Example : Robots playing soccer and drive car. Algo maximising investment 
 on the return.
 
-6. RI doesnot require retraining because adapts to new environment automatically 
+6. RI does not require retraining because adapts to new environment automatically 
 
 
 # how RL helped marketing fields
