@@ -260,7 +260,90 @@ public class Composition {
     }
 }
 
-*************************************************************************************************************************
+
+OOPS
+-----
+https://www.youtube.com/watch?v=EKxJclTX8iM
+
+Inheritance - acquiring properties and behaviour of an existing class without rewriting 
+the code. allow to resue code.
+
+Polymorphism - perform a task in multiple ways - consist of method overloading and overriding
+we write a method definition in interface and write implementation classes and each implemented 
+method would perform different task.
+
+Abstraction - hide implementation and expose APIs for others to use (we dont know how car works but drive)
+
+Encapsulation - wrap your data and behaviour.
+
+
+-------------------
+
+
+https://www.youtube.com/watch?v=4qThXT_88-8
+
+
+Strategy or methodology
+
+real world concepts can be modelled as objects
+
+features of oops
+
+class and object
+encap
+message passing
+abstraction
+inheritance
+polymorphism
+
+Objects can be living or non living  and we can model a system based on requirements and perspective
+Modelling of objects ie object modelling can be done based on requirements or perspective 
+
+Take a dog   - perspective is if you are going to buy or sell a dog.
+
+Take a person and you see him in different perspectives -   bank customer, General, Employee,
+
+Person in Bank Customer can have below attributes and functionalites
+
+name,
+dob,
+account number
+amount
+
+functionalites
+
+-withdraw amount
+-deposit amount
+-create account
+
+Person as general can have below attributes
+
+name,
+dob
+height
+weight
+
+funtionalites
+-walk
+-sleep
+-produce
+
+Person as employee in org 
+
+name,
+date of joining
+dob,
+skills
+previous employmer
+
+funtionalites
+-skills
+-task performed
+
+
+
+
+************************************************************************************************************************
 
 https://www.youtube.com/watch?v=sGxgZxwuHzc
 
