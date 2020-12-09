@@ -272,9 +272,56 @@ Polymorphism - perform a task in multiple ways - consist of method overloading a
 we write a method definition in interface and write implementation classes and each implemented 
 method would perform different task.
 
+An adult behaves differently in differnt place home, company,market
+
+Method overloading (compile time polymorphism) - we know which method is going to get executed at compile time itself.
+Method overriding (run time polymorphism) - we know which mehtod is going to get executed at runtime only.
+
+
 Abstraction - hide implementation and expose APIs for others to use (we dont know how car works but drive)
 
 Encapsulation - wrap your data and behaviour.
+
+--------------------------
+
+# Object Oriented Analysis and Dseign/Introduction to OOAD
+
+https://www.youtube.com/watch?v=baCmxrIPRdc
+
+
+**OOA - **
+
+1. Discovery process where one understands and models the requirements of the system as Objects.
+2. The requirements are organized as objects.
+
+
+**OOD **
+
+1. Process of planning system of interacting objects for the purpose of solving a s/w problem.
+2. Designing systems using self-contained objects and object classes.
+
+
+**OOAD -**
+
+It is a s/w engineering approach which models the system as interacting objects.
+Each object represents a system entity which plays a vital role to build the system.
+
+
+**Steps**
+
+a. Define use case  - list of actions or event steps defining the interaction between actor and system to achieve a goal. popular tool for requirement analysis.
+
+b. Define Domain model - conceptual model which incorporates both data and behaviour. It gives
+very good information about the problem to solve. Used to understand the problem of a given statement.
+
+c. Define interaction diagrams - describe type of interactions among different elements in the model.
+interation behaviour is represented by 2 diagrams know as sequence diagram and collaboration diagram.
+
+
+d. Define design class diagrams - describe structure of system by showing system classes, their attributes
+operations or method and the relationship among the objects. 
+
+
 
 
 -------------------
