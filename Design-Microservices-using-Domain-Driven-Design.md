@@ -493,3 +493,107 @@ public void observeCargoHandledEvent(CargoHandledEvent event){
 }
 
 @EnableBinding(CargoEventSource.class)
+
+
+# RabbitMQ Producer - Consumer 
+
+Start RabbitMQ from Windows and then  http://localhost:15672/#/  (guest/guest)
+
+Producer
+--------
+
+Publish in **hellooutchannel** which publishes message to helloexchange
+
+application.xml
+
+spring:
+  cloud:
+    stream:
+      bindings:
+        **hellooutchannel**:
+          destination: helloexchange
+          #group: order
+          binder: rabbit1
+      binders:
+        rabbit1:
+          type: rabbit
+          environment:
+            spring:
+              rabbitmq:
+                host: localhost
+                port: 5672
+                username: guest
+                password: guest
+
+
+Define interface
+
+public interface MySource {
+	
+	
+	@Output("hellooutchannel")
+	MessageChannel myoutput();
+	
+
+}
+
+@RestController
+public class GreetingsController {
+
+	@Autowired
+	private MySource source;
+
+	@GetMapping("/greet")
+	public Greeting createGreeting(String message) {
+		
+		Greeting greeting=new Greeting(message);
+		System.err.println("Sending greeting!! ");
+		
+		source.myoutput().send(MessageBuilder.withPayload(greeting).build());
+		
+		return greeting;
+		
+	}
+	
+
+}
+
+http://localhost:2222/greet?message=HelloWorld
+
+===========
+
+Consumer
+--------
+
+application.xml
+
+spring:
+  cloud:
+    stream:
+      bindings:
+        helloinchannel:
+          destination: helloexchange
+          group: helloq
+          binder: rabbit1
+       
+      binders:
+        rabbit1:
+          type: rabbit
+          environment:
+            spring:
+              rabbitmq:
+                host: localhost
+                port: 5672
+                username: guest
+                password: guest
+                
+server:  
+  port: ${PORT:2225}
+
+Consumer receives message from **helloinchannel **binding
+
+@StreamListener("helloinchannel")
+	public void processGreeting(Greeting greeting) {
+		System.err.println("Recevied Greeting  with message ===="+greeting.getMessage());
+			
+	}
