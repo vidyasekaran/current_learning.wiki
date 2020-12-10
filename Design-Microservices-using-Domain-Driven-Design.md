@@ -504,6 +504,8 @@ Producer
 
 Publish in **hellooutchannel** which publishes message to helloexchange
 
+Source - D:\Udemy_springms_ddd\micro-2020-april\micro-2020-april\microws2020\01-message-producer
+
 application.xml
 
 spring:
@@ -564,6 +566,7 @@ http://localhost:2222/greet?message=HelloWorld
 
 Consumer
 --------
+source - D:\Udemy_springms_ddd\micro-2020-april\micro-2020-april\microws2020\01-message-consumer
 
 application.xml
 
