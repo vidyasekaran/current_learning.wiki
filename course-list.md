@@ -41,7 +41,7 @@ https://github.com/vidyasekaran/Simple-DevOps-Project  (has  installations steps
 32. Ansible Advanced - Hands-On - DevOps - Mumshad Mannambeth
 33. Openshift for absoulte begineers - Mumshad Mannambeth
 34. Artificial Intelligence (AI) for Executives and Top-Level Managers: understand Artificial Intelligence in under 2 Hours - Kirill Eremenko
-
+35. The Complete Database Design & Modeling Beginners Tutorial - Rares Ilea
 
 Your progress
 
