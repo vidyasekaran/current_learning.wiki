@@ -592,8 +592,33 @@ server:
 
 Consumer receives message from **helloinchannel **binding
 
-@StreamListener("helloinchannel")
+Define interface
+
+public interface MySource {
+	
+	
+	@Output("hellooutchannel")
+	MessageChannel myoutput();
+	
+	@Input("helloinchannel")
+	SubscribableChannel myinput();
+
+}
+
+Receive message: 
+
+@SpringBootApplication
+@EnableBinding(MySource.class)
+public class Application {
+
+	public static void main(String[] args) {
+		SpringApplication.run(Application.class, args);
+	}
+	
+	@StreamListener("helloinchannel")
 	public void processGreeting(Greeting greeting) {
 		System.err.println("Recevied Greeting  with message ===="+greeting.getMessage());
 			
 	}
+
+}
