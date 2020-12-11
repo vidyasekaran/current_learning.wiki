@@ -1,5 +1,7 @@
 https://github.com/quarkus-course
 
+### Use this to install - https://gist.github.com/dmi3coder/1f8f25cb129bcff70a2bb56de28e06ed
+
 # Set java,mvn,git in command prompt locally
 
 C:\WINDOWS\system32>SET PATH=D:\softwares\graalvm-ce-java8-windows-amd64-20.3.0\graalvm-ce-java8-20.3.0\bin;D:\softwares\apache-maven-3.6.1\bin;D:\softwares\Git\cmd
@@ -11,4 +13,5 @@ OpenJDK 64-Bit Server VM GraalVM CE 20.3.0 (build 25.272-b10-jvmci-20.3-b06, mix
 
 local where i play : D:\Udemy_Quarkus\play
 
-
+### clone git below
+D:\Udemy_Quarkus\play>git clone https://github.com/quarkus-course/lecture-getting-started.git
