@@ -1,3 +1,21 @@
+https://quarkus.io/guides/getting-started
+https://lordofthejars.github.io/quarkus-cheat-sheet/
+
+What is Quarkus?
+Quarkus is a Kubernetes Native Java stack tailored for GraalVM & OpenJDK HotSpot, crafted from the best of breed Java libraries and standards. Also focused on developer experience, making things just work with little to no configuration and allowing to do live coding.
+
+https://quarkus.io/vision/container-first
+
+CONTAINER FIRST
+
+From the outset Quarkus has been designed around a container first philosophy. What this means in real terms is that Quarkus is optimised for low memory usage and fast startup times in the following ways:
+
+First Class Support for Graal/SubstrateVM
+Build Time Metadata Processing
+Reduction in Reflection Usage
+Native Image Pre Boot
+
+
 https://github.com/quarkus-course
 
 ### Use this to install - https://gist.github.com/dmi3coder/1f8f25cb129bcff70a2bb56de28e06ed
