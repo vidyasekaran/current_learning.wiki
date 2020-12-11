@@ -15,3 +15,7 @@ local where i play : D:\Udemy_Quarkus\play
 
 ### clone git below
 D:\Udemy_Quarkus\play>git clone https://github.com/quarkus-course/lecture-getting-started.git
+
+D:\Udemy_Quarkus\play\lecture-getting-started>mvn quarkus:dev
+
+http://127.0.0.1:8080/
