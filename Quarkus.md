@@ -2,7 +2,7 @@ https://github.com/quarkus-course
 
 ### Use this to install - https://gist.github.com/dmi3coder/1f8f25cb129bcff70a2bb56de28e06ed
 
-# Set java,mvn,git in command prompt locally
+### Set java,mvn,git in command prompt locally
 
 C:\WINDOWS\system32>SET PATH=D:\softwares\graalvm-ce-java8-windows-amd64-20.3.0\graalvm-ce-java8-20.3.0\bin;D:\softwares\apache-maven-3.6.1\bin;D:\softwares\Git\cmd
 
