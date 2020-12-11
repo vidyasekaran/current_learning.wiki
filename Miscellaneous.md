@@ -100,4 +100,21 @@ spring-boot-graalvm           latest              66354bcfc33a        11 minutes
 # Hit it - http://<public dns>:8080/lazy
 
 
+$ Run C Program
+
+### Get into graalvm 
+
+[root@ip-172-31-39-218 graalvm]# docker run -it oracle/graalvm-ce:1.0.0-rc16 bash
+
+# Create a helloworl.c
+
+# run it  and check if helloworld.bc file is created...
+
+>[root@ip-172-31-39-218 graalvm]# clang -c -O1 -emit-llvm helloworld.c   ( Use  llvm and create object file ".bc" 
+
+# Run the  "helloworl.bc"
+
+> bash-4.2# lli helloworld.bc
+Hello, World!bash-4.2#
+
 
