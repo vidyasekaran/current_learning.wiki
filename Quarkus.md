@@ -9,3 +9,6 @@ openjdk version "1.8.0_272"
 OpenJDK Runtime Environment (build 1.8.0_272-b10)
 OpenJDK 64-Bit Server VM GraalVM CE 20.3.0 (build 25.272-b10-jvmci-20.3-b06, mixed mode)
 
+local where i play : D:\Udemy_Quarkus\play
+
+
