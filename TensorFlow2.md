@@ -21,3 +21,8 @@ import tensorflow as tf
 fashion_mnist=tf.keras.datasets.fashion_mnist
 
 (train_images,train_labels), (test_images,test_labels)=fashion_mnist.load_data()
+
+3. TensorBoard (dashboard shows performance - bootlenecks,loss, accuracny)
+
+tensorboard_callback=tf.keras.callbacks.TensorBoard(log_dir=log_dir, histogram_freq=1)
+model.fit(train_images, train_labels, epochs=5,callback=[tensorboard_callback]
