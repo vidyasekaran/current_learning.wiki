@@ -26,3 +26,13 @@ fashion_mnist=tf.keras.datasets.fashion_mnist
 
 tensorboard_callback=tf.keras.callbacks.TensorBoard(log_dir=log_dir, histogram_freq=1)
 model.fit(train_images, train_labels, epochs=5,callback=[tensorboard_callback]
+
+
+
+### Google Colab
+
+Same like Jyputer notebooks runs in GCP. You have ability to select GPU, TPU etc
+
+You can build a model and train in google colabs
+
+Once coding is done u can save it in google drive or git
