@@ -36,3 +36,23 @@ Same like Jyputer notebooks runs in GCP. You have ability to select GPU, TPU etc
 You can build a model and train in google colabs
 
 Once coding is done u can save it in google drive or git
+
+Install google colab
+
+search google colab in google and click open and  write code
+
+google colab
+
+You can add +Code or +Text (Text meaning u can add documentation) and we can save it in google drive but we need to mount it. Advantage in
+mouting google drive is that we can load data files from google drive aswell.
+
+you have menus such as  File - Edit - View - Insert - Runtime - Tools 
+
+You can select python version , GPU, TPU etc 
+
+Runtime - run all 
+
+Edit - clear all outputs
+
+10 . Eager Execution
+
