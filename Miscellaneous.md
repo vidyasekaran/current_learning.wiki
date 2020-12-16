@@ -1,4 +1,8 @@
 
+Design pattern with useful info on command and decorator pattern
+https://www.freecodecamp.org/news/the-basic-design-patterns-all-developers-need-to-know/
+
+
 Install git inside docker image and run integration test
 https://www.ardanlabs.com/blog/2019/03/integration-testing-in-go-executing-tests-with-docker.html
 
