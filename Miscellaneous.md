@@ -1,3 +1,5 @@
+https://www.journaldev.com/1624/command-design-pattern
+
 
 Design pattern with useful info on command and decorator pattern
 https://www.freecodecamp.org/news/the-basic-design-patterns-all-developers-need-to-know/
