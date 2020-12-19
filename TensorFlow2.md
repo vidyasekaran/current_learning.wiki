@@ -103,7 +103,9 @@ google colab
 You can add +Code or +Text (Text meaning u can add documentation) and we can save it in google drive but we need to mount it. Advantage in
 mouting google drive is that we can load data files from google drive aswell.
 
-you have menus such as  File - Edit - View - Insert - Runtime - Tools 
+### From Windowns click Win and select jupyter neworks and put url in browser and go ahead
+
+### you have menus such as  File - Edit - View - Insert - Runtime - Tools   or search google colab in google and goahead
 
 You can select python version , GPU, TPU etc 
 
