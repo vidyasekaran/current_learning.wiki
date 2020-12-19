@@ -10,15 +10,15 @@ from the picture image if value is lesser than 0 you apply 0 there..
 
 **How you represent CNN - We start with convolutions - we apply RELU - then Download Sampling or Max Pooling - Flatten it up - then feed it to our Feed Forward Neural Network.**
 
+# Section 2 - Review of ANN and CNN
 
-**CNN in Action**
+**ANN & CNN in Action**
 
-Applying Convolution to figure out information from image i.e image classification/ number classification - With CNN we get the features out of an image
+Section 1 & 2: Applying Convolution to figure out information from image i.e image classification/ number classification - With CNN we get the features out of an image
 from main image we derive multiple images such as  a blurred image, sharpened image, dark image, etc etc..by appliying convolution.
 
 https://www.cs.ryerson.ca/~aharley/vis/conv/flat.html  (Check this out for CNN Number recognition in action)
-
-**We apply in stage** 
+We apply in stage 
 
 1. Input Layer --> we apply Convolution in a layer here --> WE apply Compression in next layer (DownSampling)
 
@@ -30,6 +30,32 @@ https://www.cs.ryerson.ca/~aharley/vis/conv/flat.html  (Check this out for CNN N
 6. Layer6 : Flatten matrix to linear one line values i.e Fully Connected Layer
 7. Layer7 : Flatten matrix to linear one line values i.e Fully Connected Layer
 8. Layer8 : Guess the number here...
+
+You improve accuracy by adding more feature dectectors or filters or add a drop out (meaning dropping a neuron with its weight - reason for this is
+it develop dependecny with previous layers and it perform poorly in production)
+
+
+Section 15. Epochs - if we take supervised learning as example -we train the system and if it predicts value Y we call it Y (hat) and reapply this
+to the network as input again - we do it again and again.
+
+Training Data - input data to train system.
+
+Testing Data - Only after training we will do testing data and the system should never have seen this data..
+
+The Data we divide into 3 (50% training, 25% validation and 25% testing data) - 
+
+Training data is used for gradient calculation and weight update. 
+Validation data - we apply this data to system and for cross validation to access training data quality. Cross validation is implemented to avoid 
+overfitting (when we apply testing data system performs badly). the system has to generalize instead of learning too much intricate and unable to generalize... When applying validation if we see both training error and validation error going 
+down it is a good sign. meaning the system is learning. 
+
+
+SEction 16 : https://playground.tensorflow.org (Visual representation as how to build and train CNN and ANN)
+
+
+Section 17: Gradient Dissent
+
+
 
 Install TensorFlow 2.0
 
