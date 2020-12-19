@@ -61,6 +61,10 @@ Install TensorFlow 2.0
 
 !pip install tensorflow-gpu==2.0.0.alpha0
 
+Jyputer notebook shortcuts
+
+**Ctrl + Enter**
+
 1. Eager execution
 
 import tensorflow as tf
