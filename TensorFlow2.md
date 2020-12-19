@@ -1,5 +1,36 @@
 Excerpts from tensorflow 2 advanced practicals
 
+https://setosa.io/#/
+
+Feature Detector - Convolution in action - (Convolution meaning -a thing that is complex and difficult to follow)
+https://setosa.io/ev/image-kernels/
+
+Sparsity is the condition of not having enough of something. 
+from the picture image if value is lesser than 0 you apply 0 there..
+
+**How you represent CNN - We start with convolutions - we apply RELU - then Download Sampling or Max Pooling - Flatten it up - then feed it to our Feed Forward Neural Network.**
+
+
+**CNN in Action**
+
+Applying Convolution to figure out information from image i.e image classification/ number classification - With CNN we get the features out of an image
+from main image we derive multiple images such as  a blurred image, sharpened image, dark image, etc etc..by appliying convolution.
+
+https://www.cs.ryerson.ca/~aharley/vis/conv/flat.html  (Check this out for CNN Number recognition in action)
+
+**We apply in stage** 
+
+1. Input Layer --> we apply Convolution in a layer here --> WE apply Compression in next layer (DownSampling)
+
+1. Layer1 : Input Layer
+2. Layer2 : Apply Convolution
+3. Layer3 : Apply Downsampling meaning Compress
+4. Layer4 : Apply another Convolution from LAyer 3 which is extracting features...
+5. Layer5 : apply another downlsampleing (compression on image)
+6. Layer6 : Flatten matrix to linear one line values i.e Fully Connected Layer
+7. Layer7 : Flatten matrix to linear one line values i.e Fully Connected Layer
+8. Layer8 : Guess the number here...
+
 Install TensorFlow 2.0
 
 !pip install tensorflow-gpu==2.0.0.alpha0
