@@ -705,3 +705,12 @@ GraalVM Benefits with respect to performance
 cd /d/softwares/graalvm-ce-java8-windows-amd64-20.3.0/graalvm-ce-java8-20.3.0/bin
 
 
+# Areas of focus in performance perspective
+
+- At coding level what can be done to improve performance
+
+- docker image is built out of CI phase so only by looking we can suggest
+
+- logback can be used instead of log4j to improve performance
+
+- minimize json page size
