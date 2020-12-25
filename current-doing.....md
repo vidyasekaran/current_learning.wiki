@@ -1,3 +1,12 @@
+Master the Coding Interview: Data Structures + Algorithms - 
+https://github.com/vidyasekaran/Data-Structures-and-Algorithms
+https://github.com/VicodinAbuser/ZTM-DS-and-Algo-Python
+
+What is Good code?
+Readable - 
+Scalable - big o recommend this - 
+
+
 Event-Driven Architectures for Spring Developers
 
 https://www.youtube.com/watch?v=BFcoFu-udQA
