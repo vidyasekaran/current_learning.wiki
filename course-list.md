@@ -43,6 +43,7 @@ https://github.com/vidyasekaran/Simple-DevOps-Project  (has  installations steps
 34. Artificial Intelligence (AI) for Executives and Top-Level Managers: understand Artificial Intelligence in under 2 Hours - Kirill Eremenko
 35. The Complete Database Design & Modeling Beginners Tutorial - Rares Ilea
 36.Master the Coding Interview: Data Structures + Algorithms - Andrei Neagoie
+37. Ultimate Openshift (2020) Bootcamp by School of Devops® (check this out)
 Your progres
 
 Your progress
