@@ -1,3 +1,6 @@
+# 50 Efficient Code Samples for Java Programming
+https://www.alibabacloud.com/blog/50-efficient-code-samples-for-java-programming_596122
+
 # This is based on Java app perf and memory mgmt from udemy - Matt Greencroft
 
 Java 8 and Java 11 is dealt
