@@ -717,5 +717,5 @@ cd /d/softwares/graalvm-ce-java8-windows-amd64-20.3.0/graalvm-ce-java8-20.3.0/bi
 - docker image is built out of CI phase so only by looking we can suggest
 
 - logback can be used instead of log4j to improve performance
-
+- appropriate datastructure used update/search/add.
 - minimize json page size
