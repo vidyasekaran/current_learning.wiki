@@ -719,3 +719,47 @@ cd /d/softwares/graalvm-ce-java8-windows-amd64-20.3.0/graalvm-ce-java8-20.3.0/bi
 - logback can be used instead of log4j to improve performance
 - appropriate datastructure used update/search/add.
 - minimize json page size
+
+
+# Master the Coding Interview: Data Structures + Algorithms
+
+Effecient DataStructures in Java
+
+O(1) -   Constant time
+O(n) -   Linear Time
+
+                       lookup       push       insert      delete
+Array  -                O(1)        O(1)        O(n)        O(n)
+
+# Finding best datastructure to use in Java - Excerts from book think datastructure
+
+This book presents three topics:
+
+source code : https://github.com/vidyasekaran/ThinkDataStructures
+
+**Data structures** - Learn how to use data structures like lists and maps, and you will see how they work.
+
+**Analysis of algorithms** - I present techniques for analyzing code and predicting how fast it will run and how much space (memory) it will require.
+
+**Information retrieval** - To motivate the first two topics, and to make the exercises more interesting, we will use data structures and algorithms to build a simple web search engine.
+
+Here’s an outline of the order of topics:
+
+• We’ll start with the List interface and you will write classes that implement this interface two different ways. 
+
+Then we’ll compare your implementations with the Java classes ArrayList and LinkedList.
+
+chapter 2 : Analysis of Algorithms
+
+Constant time
+An algorithm is constant time if the runtime does not depend on the size of the input. For example, if you have an array of n elements and you use the bracket operator ([]) to access one of the elements, this operation takes the same number of operations regardless of how big the array is.
+
+
+Linear
+An algorithm is linear if the runtime is proportional to the size of the input. For example, if you add up the elements of an array, you have to access n elements and perform n – 1 additions. The total number of operations (element accesses and additions) is 2n – 1, which is proportional to n.
+
+
+Quadratic
+An algorithm is quadratic if the runtime is proportional to n2. For example, sup‐pose you want to check whether any element in a list appears more than once. A simple algorithm is to compare each element to all of the others. If there are n elements and each is compared to n – 1 others, the total number of comparisons is n2 − n, which is proportional to n2 as n grows.
+
+
