@@ -21,6 +21,9 @@ site:linkedin.com facebook recruiter   (Substitue company name instead of "faceb
 ### Getting Started...
 https://docs.aws.amazon.com/cdk/latest/guide/home.html
 
+### Creating a serverless application using the AWS CDK
+https://docs.aws.amazon.com/cdk/latest/guide/serverless_example.html
+
 https://aws.amazon.com/cdk/
 
 PS C:\Users\shant> npm install -g aws-cdk
