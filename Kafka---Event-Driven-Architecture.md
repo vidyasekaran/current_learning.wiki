@@ -1,3 +1,11 @@
+### Use Stephen M course and E:\techbooks\kafka
+
+Designing Event-Driven Systems_ Concepts and Patterns for Streaming Services with Apache Kafka ( PDFDrive )
+
+and
+
+confluent-kafka-definitive-guide-complete.pdf
+
 ### Install Kafka in local refer
 https://dzone.com/articles/running-apache-kafka-on-windows-os
 
