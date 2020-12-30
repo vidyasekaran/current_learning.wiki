@@ -1,4 +1,4 @@
-# How to keep abreast of latest technologies
+### How to keep abreast of latest technologies
 
 https://www.thoughtworks.com/radar
 https://techcrunch.com
@@ -8,12 +8,14 @@ htps://github.com/search?q=stars:%3E1&s=stars&type=Repositories
 
 https://methodkit.com
 
-# google search to find recruiters
+### google search to find recruiters
 
 site:linkedin.com facebook recruiter   (Substitue company name instead of "facebook" to find job in specific company)
 
-# AWS Cloud Development Kit  and https://www.pulumi.com/
-# Define cloud infrastructure using familiar programming languages
+### AWS Cloud Development Kit  and https://www.pulumi.com/
+### Define cloud infrastructure using familiar programming languages
+### Getting Started...
+https://docs.aws.amazon.com/cdk/latest/guide/home.html
 
 https://aws.amazon.com/cdk/
 
