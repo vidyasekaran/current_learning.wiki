@@ -37,17 +37,17 @@ Most common non manual - Error problem to cause downtime
     File handles
   Disk Space filled
 
-# Top Common Problems
+# Top Common Problems with tools to diagonize
 
-Slow database queries - JDBC monitoring (eg p6spy), tune SQL.
+Slow database queries - JDBC monitoring (eg **p6spy**), tune SQL.
 
-Inefficient application code - Execution profile (eg jvisualvm), tune code
+Inefficient application code - Execution profile (eg **jvisualvm**), tune code
 
-Too many db queries - JDBC monitoring (eg p6spy),refactor calls
+Too many db queries - JDBC monitoring (eg **p6spy**),refactor calls
 
 Concurrency issues - stack trace analysis
 
-Memory Leaks - Heap dump analyzer (eg eclipse MAT), identify the objects retaining memory and
+Memory Leaks - Heap dump analyzer (eg **eclipse MAT**), identify the objects retaining memory and
 
 fix the code to stop that
 
@@ -55,13 +55,13 @@ Configuration issues (pooling thresholds, request throttling) - keep record of c
 
 check diffs, reconcile against test configs
 
-Slow DB - JDBC monitoring (eg p6spy), find clusters of slow queries, correlate against other
+Slow DB - JDBC monitoring (eg **p6spy**), find clusters of slow queries, correlate against other
 
 events and DB stats
 
-GC Pauses - GC Logging and gc logs analyzer (eg GCViewer), then tune the GC
+GC Pauses - GC Logging and gc logs analyzer (eg **GCViewer**), then tune the GC
 
-Memory churn - look for object allocation in a memory profiler (eg jvisualvm)
+Memory churn - look for object allocation in a memory profiler (eg **jvisualvm**)
 
 
 
