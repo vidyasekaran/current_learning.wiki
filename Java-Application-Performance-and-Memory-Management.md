@@ -1,3 +1,70 @@
+# 10 Tips To Improve Your Java Code Performance
+https://www.youtube.com/watch?v=frhNwZo_eQE
+
+1. Use  String ref ="Java" (reuse if Java String exists in heap; over String ref = new String("Java") - every time it creates a new object.
+
+2. Use text1.length() ==0 (for less CPU cycles) over text1.equals("").
+
+3. Avoid Boxing unboxing instead use primitive alone. Primitive types declared locally will be on the stack while primitive types that are defined as part of an object instance are stored on the heap.
+
+4. Try minimize number of lines of code.
+
+5. Avoid - for(int x=0; x<itemList.size(); x++) --> think how many times this itemList.size to be called?
+
+int size=itemList.size()
+instead for(int x=0; x<itemList.size(); x++) 
+
+6.  Use java try with resources
+
+7. Use Streams..
+
+
+
+# 10,000 Java performance tips over 15 years - what did I learn? by Jack Shirazi
+
+https://www.youtube.com/watch?v=OYpTn0nWKR4
+
+# Tools to run figure out any issue example: Network,Algorithm,
+https://shipilev.net/talks/devoxx-Nov2012-perfMethodology-mindmap.pdf
+
+Most common non manual - Error problem to cause downtime
+
+- Resource Leaks
+
+  Memory Leaks
+  Closeable: Forgetting to "close()" resources
+    JDBC Connections
+    File handles
+  Disk Space filled
+
+# Top Common Problems
+
+Slow database queries - JDBC monitoring (eg p6spy), tune SQL.
+
+Inefficient application code - Execution profile (eg jvisualvm), tune code
+
+Too many db queries - JDBC monitoring (eg p6spy),refactor calls
+
+Concurrency issues - stack trace analysis
+
+Memory Leaks - Heap dump analyzer (eg eclipse MAT), identify the objects retaining memory and
+
+fix the code to stop that
+
+Configuration issues (pooling thresholds, request throttling) - keep record of changes,
+
+check diffs, reconcile against test configs
+
+Slow DB - JDBC monitoring (eg p6spy), find clusters of slow queries, correlate against other
+
+events and DB stats
+
+GC Pauses - GC Logging and gc logs analyzer (eg GCViewer), then tune the GC
+
+Memory churn - look for object allocation in a memory profiler (eg jvisualvm)
+
+
+
 # 50 Efficient Code Samples for Java Programming
 https://www.alibabacloud.com/blog/50-efficient-code-samples-for-java-programming_596122
 
