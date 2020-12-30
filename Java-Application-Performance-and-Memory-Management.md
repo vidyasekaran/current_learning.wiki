@@ -1,3 +1,44 @@
+# How to Write Memory-Efficient Java Code (Good one)
+https://www.youtube.com/watch?v=f2aNWtt0QRo
+
+Integer myInteger = new Integer(10);
+
+An int value is 32 bits. How big is an Integer object?
+128 bits (4 times of 32 Integer size)
+
+- in 32 bit machines java object storage is less 
+- in 64 bit machine it is twice the size of 32 bit machine memory so we can use compressed Refs/OOPs
+
+
+https://www.baeldung.com/jvm-compressed-oops
+
+# Beyond 32 GB
+It's also possible to use compressed pointers when Java heap sizes are greater than 32GB. Although the default object alignment is 8 bytes, this value is configurable using the -XX:ObjectAlignmentInBytes tuning flag. The specified value should be a power of two and must be within the range of 8 and 256.
+
+We can calculate the maximum possible heap size with compressed pointers as follows:
+
+4 GB * ObjectAlignmentInBytes
+For example, when the object alignment is 16 bytes, we can use up to 64 GB of heap space with compressed pointers.
+
+Please note that as the alignment value increases, the unused space between objects might also increase. As a result, we may not realize any benefits from using compressed pointers with large Java heap sizes.
+
+
+### Futuristic GCs
+--------------------
+ZGC, a new addition in Java 11, was an experimental and scalable low-latency garbage collector.
+
+It can handle different ranges of heap sizes while keeping the GC pauses under 10 milliseconds. Since ZGC needs to use 64-bit colored pointers, it does not support compressed references. So, using an ultra-low latency GC like ZGC has to be weighed against using more memory.
+
+---------
+
+String myString = new String("MyString"); -- takes 480 bits of memory and allocates 2 objects for 1 string like below
+
+0		32  64      96    128     160      192      224
+Class pointer   Flags   Locks    hash     count    offset   value
+Class Pointer   Flags   Locks   Size   M Y S t r i n g
+
+
+
 # 10 Tips To Improve Your Java Code Performance
 https://www.youtube.com/watch?v=frhNwZo_eQE
 https://www.tutorialdocs.com/article/java-cpu-soar.html
