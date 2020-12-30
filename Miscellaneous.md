@@ -12,6 +12,18 @@ https://methodkit.com
 
 site:linkedin.com facebook recruiter   (Substitue company name instead of "facebook" to find job in specific company)
 
+# AWS Cloud Development Kit  and https://www.pulumi.com/
+# Define cloud infrastructure using familiar programming languages
+
+https://aws.amazon.com/cdk/
+
+PS C:\Users\shant> npm install -g aws-cdk
+PS C:\Users\shant> npm install --save @aws-cdk/aws-ec2 @aws-cdk/aws-ecs @aws-cdk/aws-ecs-patterns
+PS C:\Users\shant> mkdir aws-cdk
+PS C:\Users\shant> cd aws-cdk
+PS C:\Users\shant> cd .\aws-cdk\
+PS C:\Users\shant\aws-cdk> cdk init app --language=typescript
+local :  C:\Users\shant\aws-cdk>
 
 
 https://www.journaldev.com/1624/command-design-pattern
