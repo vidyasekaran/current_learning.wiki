@@ -1,4 +1,14 @@
-google search to find recruiters
+# How to keep abreast of latest technologies
+
+https://www.thoughtworks.com/radar
+https://techcrunch.com
+www.vox.com/recode
+https://github.com/trending
+htps://github.com/search?q=stars:%3E1&s=stars&type=Repositories
+
+https://methodkit.com
+
+# google search to find recruiters
 
 site:linkedin.com facebook recruiter   (Substitue company name instead of "facebook" to find job in specific company)
 
