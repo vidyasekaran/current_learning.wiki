@@ -1,5 +1,6 @@
 # 10 Tips To Improve Your Java Code Performance
 https://www.youtube.com/watch?v=frhNwZo_eQE
+https://www.tutorialdocs.com/article/java-cpu-soar.html
 
 1. Use  String ref ="Java" (reuse if Java String exists in heap; over String ref = new String("Java") - every time it creates a new object.
 
