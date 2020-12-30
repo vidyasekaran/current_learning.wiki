@@ -18,8 +18,28 @@ zookeeper.connect=192.168.56.1:2181
 then start zookeeper
 C:\WINDOWS\system32>zkserver
 
-### Start kafka
+### Start kafka (Any issue with logs change log directory in .\config\server.properties)
+
 D:\softwares\kafka_2.12-2.6.0>.\bin\windows\kafka-server-start.bat .\config\server.properties
+
+### Creating topic
+
+D:\softwares\kafka_2.12-2.6.0\bin\windows>kafka-topics.bat --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test2
+
+### Starting kafka consumer
+
+D:\softwares\kafka_2.12-2.6.0\bin\windows>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic test
+
+
+### Starting kafka Producer
+
+D:\softwares\kafka_2.12-2.6.0\bin\windows>kafka-console-producer.bat --broker-list localhost:9092 --topic test
+
+### You can modify pom to include kafka and include kafka server details and use below mentioned consuemr and producer spring stream microservices
+
+D:\Udemy_springms_ddd\micro-2020-april\micro-2020-april\microws2020\01-message-consumer-start
+
+D:\Udemy_springms_ddd\micro-2020-april\micro-2020-april\microws2020\01-message-producer-start
 
 
 **The Spring for Apache Kafka (spring-kafka) **project applies core Spring concepts to the development of Kafka-based messaging solutions. It provides a "template" as a high-level abstraction for sending messages. It also provides support for Message-driven POJOs with @KafkaListener annotations and a "listener container". These libraries promote the use of dependency injection and declarative. In all of these cases, you will see similarities to the JMS support in the Spring Framework and RabbitMQ support in Spring AMQP.
