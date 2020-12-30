@@ -1,3 +1,8 @@
+# Include Static code analysis for code review
+
+- PMD - STS - MarketPlace - install pmd
+
+
 # How to Write Memory-Efficient Java Code (Good one)
 https://www.youtube.com/watch?v=f2aNWtt0QRo
 
