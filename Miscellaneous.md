@@ -8,7 +8,7 @@ www.vox.com/recode
 
 https://github.com/trending
 
-htps://github.com/search?q=stars:%3E1&s=stars&type=Repositories
+https://github.com/search?q=stars:%3E1&s=stars&type=Repositories
 
 https://methodkit.com
 
