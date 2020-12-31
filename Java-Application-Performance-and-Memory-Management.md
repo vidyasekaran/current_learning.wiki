@@ -1,3 +1,7 @@
+
+# Stringbuffer vs string
+https://www.infoworld.com/article/2076072/stringbuffer-versus-string.html
+
 # Include Static code analysis for code review
 
 - PMD - STS - MarketPlace - install pmd
