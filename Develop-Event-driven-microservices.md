@@ -44,5 +44,4 @@ Example:
 Actors - atm operator, mobile and portal user.
 events - external system event like cancelled, insufficient fund etc or process this transaction
 
-
-Patterns for eda - saga, event sourcing, cqrs, db per service.
+To achieve loose coupling we need Patterns like - saga, event sourcing, cqrs, db per service.
