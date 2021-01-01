@@ -11,7 +11,10 @@ To enable file processing from FTP microservices send file path, server details 
 
 Batch or bulk reader subscribes to channel topic and receives message checks size and sends it router via topic, router uses derivation microservices to figure out whether blue or green channel to use and routes accordingly. 
 
-2. events are handled by event backbone. Example : Kafka, solace etc
+2. events are handled by event backbone. Example : Kafka, solace etc.
+
+Event backbone is collect of messaging systems used to receive events. A new microservice can ingest events to other microservice by publishing event to specific microservices topic especially to router which routes messages to either blue or green channel.
+
 3. data is eventually consistent.
 
 
