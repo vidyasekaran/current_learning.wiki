@@ -11,7 +11,8 @@ The business value of adopting this architecture is that you can easily extend E
 1. Microservices can produce and consume events using publish / subscribe events. 
    ( Have a kafka topic and several producers and consumers. Producer example bulk reader / batch reader / online).
 
-Flow : reader -> router ( uses derivation logic jar determines blue or green route and puts message to adapter microservices which convert message to canonical model and puts message to processor for further processing. In case of any exception life cycle api is called which puts message to a topic and database which is processed by other service. Each service publish events to event source microservices topic. 
+Flow : reader -> router ( uses derivation logic jar determines blue or green route and puts message to adapter microservices which convert message to canonical model and puts message to processor for further processing. In case of any exception life cycle api is called which puts message to a topic and database which is processed by other service. Each service publish events to event source microservices topic. In case of any failure with Event source we can reconstruct the sequence of events occurred from a point to point.
+
 To enable file processing from FTP microservices send file path, server details via light weight Json message to subsequent microservices. 
 
 
