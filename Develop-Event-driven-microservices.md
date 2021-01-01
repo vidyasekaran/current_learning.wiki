@@ -65,3 +65,6 @@ https://youtu.be/BFcoFu-udQA
 Generate events - store events - process events.
 Use Kafka connect to integrate diverse systems to read data from s3, Mongo etc
 Kafka streams to process data 
+
+Capture and publish db change events to Kafka using maxwells and debezium (https://debezium.io/) its built on top of Kafka.
+https://maxwells-daemon.io/
