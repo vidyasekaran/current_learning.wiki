@@ -2,3 +2,16 @@ Creating Event Driven Microservices why,what,how by Andrew
 
 https://youtu.be/ksRCq0BJef8
 
+1. Microservices can produce and consume events using publish / subscribe events. 
+   ( Have a kafka topic and several producers and consumers. Producer example bulk reader / batch reader / online).
+
+Flow : reader -> router ( uses derivation logic jar determines blue or green route and puts message to adapter microservices which convert message to canonical model and puts message to processor for further processing. In case of any exception life cycle api is called which puts message to a topic and database which is processed by other service. Each service publish events to event source microservices topic)
+
+
+Batch or bulk reader subscribes to channel topic and receives message checks size and sends it router via topic, router uses derivation microservices to figure out whether blue or green channel to use and routes accordingly. 
+
+2. events are handled by event backbone. Example : Kafka, solace etc
+3. data is eventually consistent.
+
+
+
