@@ -49,7 +49,7 @@ Figure out all events and microservices that will handle this.
 
 To achieve loose coupling, data consistency, efficient queries we need Patterns like - saga, event sourcing, cqrs, db per service.
 
-2. 
+
 
 4. Centralised logging achieved by allowing microservices to publish log directly to Kafka - kibana as 
 logstash is removed to avoid latency. 
