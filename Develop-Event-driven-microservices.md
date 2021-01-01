@@ -37,11 +37,21 @@ Event backbone building block can be event source, stream processing, event arch
 
 How to start building event driven arch
 
-Identify actors, events, data, commands.
+With a team of few people discuss below and find events, microservices, commands and data.
+1. Identify actors, events, data, commands.
 
 Example:
 
 Actors - atm operator, mobile and portal user.
-events - external system event like cancelled, insufficient fund etc or process this transaction
+
+Events - external system event like cancelled, insufficient fund etc or process this transaction.
+Figure out all events and microservices that will handle this.
 
 To achieve loose coupling, data consistency, efficient queries we need Patterns like - saga, event sourcing, cqrs, db per service.
+
+2. 
+
+4. Centralised logging achieved by allowing microservices to publish log directly to Kafka - kibana as 
+logstash is removed to avoid latency. 
+
+5. Log compaction for data replication.
