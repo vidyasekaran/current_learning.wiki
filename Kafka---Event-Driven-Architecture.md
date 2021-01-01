@@ -76,6 +76,8 @@ Refer this for
 
 https://github.com/ivangfr/spring-cloud-stream-kafka-elasticsearch/blob/master/producer-api/src/main/resources/application.yml
 
+am currently working on to set it in local by creating topic in kafka as per url inx.
+https://github.com/ivangfr/spring-cloud-stream-kafka-elasticsearch
 
 # Error while starting the kafka broker
 -deleting all logs and restarting didnot work
