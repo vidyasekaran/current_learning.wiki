@@ -15,6 +15,14 @@ Batch or bulk reader subscribes to channel topic and receives message checks siz
 
 Event backbone is collect of messaging systems used to receive events. A new microservice can ingest events to other microservice by publishing event to specific microservices topic especially to router which routes messages to either blue or green channel.
 
+Alerts microservices can also be part where it can subscribe and listen process message from single microservice and sent it out email, sms etc.
+
+Analytical microservices can receive message from multiple microservices and process it and proceed.
+
+Unique transaction reference binds all these events together. Possible events wud have been defined and it’s order as well and which microservices consume which event need to be defined.
+
+Say a router can only handle route event, adapter adapter event, processor processor event etc.
+
 3. data is eventually consistent.
 
 
