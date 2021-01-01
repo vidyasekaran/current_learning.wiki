@@ -63,4 +63,5 @@ logstash is removed to avoid latency.
 https://youtu.be/BFcoFu-udQA
 
 Generate events - store events - process events.
-Use Kafka connect to read data from s3, Mongo etc
+Use Kafka connect to integrate diverse systems to read data from s3, Mongo etc
+Kafka streams to process data 
