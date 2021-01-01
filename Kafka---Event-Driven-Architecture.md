@@ -20,6 +20,8 @@ C:\WINDOWS\system32>zkserver
 
 ### Start kafka (Any issue with logs change log directory in .\config\server.properties)
 
+am using latest version of kafka - D:\softwares\kafka_2.13-2.7.0\bin\windows>.\bin\windows\kafka-server-start.bat .\config\server.properties
+
 D:\softwares\kafka_2.12-2.6.0>.\bin\windows\kafka-server-start.bat .\config\server.properties
 
 ### Creating topic
@@ -58,3 +60,7 @@ spring-kafka-test jar with embedded kafka server
 https://dzone.com/articles/spring-cloud-stream-with-kafka
 
 https://www.sohamkamani.com/blog/2017/11/22/how-to-install-and-run-kafka/
+
+Refer this for 
+
+https://github.com/ivangfr/spring-cloud-stream-kafka-elasticsearch/blob/master/producer-api/src/main/resources/application.yml
