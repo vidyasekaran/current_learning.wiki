@@ -28,6 +28,17 @@ D:\softwares\kafka_2.12-2.6.0>.\bin\windows\kafka-server-start.bat .\config\serv
 
 D:\softwares\kafka_2.12-2.6.0\bin\windows>kafka-topics.bat --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test2
 
+### List the topics
+
+D:\softwares\kafka_2.13-2.7.0\bin\windows>kafka-topics.bat --zookeeper localhost:2181 --list
+__consumer_offsets
+reliable-logs
+test
+
+### Delete a topic
+
+D:\softwares\kafka_2.13-2.7.0\bin\windows>kafka-topics.bat --zookeeper localhost:2181 --topic test --delete
+
 ### Starting kafka consumer
 
 D:\softwares\kafka_2.12-2.6.0\bin\windows>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic test
@@ -64,3 +75,11 @@ https://www.sohamkamani.com/blog/2017/11/22/how-to-install-and-run-kafka/
 Refer this for 
 
 https://github.com/ivangfr/spring-cloud-stream-kafka-elasticsearch/blob/master/producer-api/src/main/resources/application.yml
+
+
+# Error while starting the kafka broker
+-deleting all logs and restarting didnot work
+
+https://stackoverflow.com/questions/39759071/error-while-starting-kafka-broker
+
+Changing D:\softwares\kafka_2.13-2.7.0\config\server.properties value for broker.id was set to 1  i.e broker.id=1
