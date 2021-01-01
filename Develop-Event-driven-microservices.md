@@ -44,4 +44,4 @@ Example:
 Actors - atm operator, mobile and portal user.
 events - external system event like cancelled, insufficient fund etc or process this transaction
 
-To achieve loose coupling we need Patterns like - saga, event sourcing, cqrs, db per service.
+To achieve loose coupling, data consistency, efficient queries we need Patterns like - saga, event sourcing, cqrs, db per service.
