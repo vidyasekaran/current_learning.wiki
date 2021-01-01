@@ -2,6 +2,12 @@ Creating Event Driven Microservices why,what,how by Andrew
 
 https://youtu.be/ksRCq0BJef8
 
+https://ibm-cloud-architecture.github.io/refarch-eda/introduction/overview/
+
+Event-driven architecture (EDA) is an architecture pattern that promotes the production, detection, consumption of, and reaction to events. This architectural pattern can be applied to the systems that transmit events among loosely coupled software components and services.
+
+The business value of adopting this architecture is that you can easily extend EDA with new components that are ready to produce or consume events that are already present in the overall system. While events are more visible, new business capabilities are addressed, like real time insights. EDA helps also to improve continuous availability of a microservice architecture.
+
 1. Microservices can produce and consume events using publish / subscribe events. 
    ( Have a kafka topic and several producers and consumers. Producer example bulk reader / batch reader / online).
 
@@ -23,7 +29,20 @@ Unique transaction reference binds all these events together. Possible events wu
 
 Say a router can only handle route event, adapter adapter event, processor processor event etc.
 
+Event backbone building block can be event source, stream processing, event archive.
+
+
+
 3. data is eventually consistent.
+
+How to start building event driven arch
+
+Identify actors, events, data, commands.
+
+Example:
+
+Actors - atm operator, mobile and portal user.
+events - external system event like cancelled, insufficient fund etc or process this transaction
 
 
 
