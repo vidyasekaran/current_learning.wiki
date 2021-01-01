@@ -79,6 +79,10 @@ https://github.com/ivangfr/spring-cloud-stream-kafka-elasticsearch/blob/master/p
 am currently working on to set it in local by creating topic in kafka as per url inx.
 https://github.com/ivangfr/spring-cloud-stream-kafka-elasticsearch
 
+1. I created all topics mentioned such as producer.news,categorizer.news etc..
+2. Now modified application.xml to port 9092 and starting one by one 1st producer-api
+  brokers: ${KAFKA_HOST:localhost}:${KAFKA_PORT:9092}
+
 # Error while starting the kafka broker
 -deleting all logs and restarting didnot work
 
