@@ -56,3 +56,11 @@ To achieve loose coupling, data consistency, efficient queries we need Patterns 
 logstash is removed to avoid latency. 
 
 5. Log compaction for data replication.
+
+
+# event driven architectures for spring developers using Kafka
+
+https://youtu.be/BFcoFu-udQA
+
+Generate events - store events - process events.
+Use Kafka connect to read data from s3, Mongo etc
