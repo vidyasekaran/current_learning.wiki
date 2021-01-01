@@ -54,5 +54,7 @@ KafkaMessageListenerContainer
 KafkaTransactionManager
 spring-kafka-test jar with embedded kafka server
 
+# Kafka producer consumer
+https://dzone.com/articles/spring-cloud-stream-with-kafka
 
-
+https://www.sohamkamani.com/blog/2017/11/22/how-to-install-and-run-kafka/
