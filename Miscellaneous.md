@@ -165,3 +165,6 @@ https://medium.com/@alisnagina/how-to-install-lombok-in-sts-eclipse-on-window-10
 
 # How to include logger
 https://www.vogella.com/tutorials/Logging/article.html
+
+# Detecting build version and time at runtime in Spring Boot
+https://www.vojtechruzicka.com/spring-boot-version/
