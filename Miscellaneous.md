@@ -168,3 +168,16 @@ https://www.vogella.com/tutorials/Logging/article.html
 
 # Detecting build version and time at runtime in Spring Boot
 https://www.vojtechruzicka.com/spring-boot-version/
+
+# Kill a windows process
+
+https://stackoverflow.com/questions/39632667/how-do-i-kill-the-process-currently-using-a-port-on-localhost-in-windows
+
+PS C:\WINDOWS\system32> netstat -aon | findstr 8080
+  TCP    0.0.0.0:8080           0.0.0.0:0              LISTENING       9820
+  TCP    [::]:8080              [::]:0                 LISTENING       9820
+
+PS C:\WINDOWS\system32> taskkill /f /pid 9820
+SUCCESS: The process with PID 9820 has been terminated.
+
+PS C:\WINDOWS\system32> netstat -aon | findstr 8080
