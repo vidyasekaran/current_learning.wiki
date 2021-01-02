@@ -76,7 +76,9 @@ Refer this for
 
 https://github.com/ivangfr/spring-cloud-stream-kafka-elasticsearch/blob/master/producer-api/src/main/resources/application.yml
 
-am currently working on to set it in local by creating topic in kafka as per url inx.
+
+# Spring Cloud Stream to build highly scalable event-driven applications connected with shared messaging systems;
+
 https://github.com/ivangfr/spring-cloud-stream-kafka-elasticsearch
 
 1. I created all topics mentioned such as producer.news,categorizer.news etc..
@@ -94,3 +96,44 @@ Changing D:\softwares\kafka_2.13-2.7.0\config\server.properties value for broker
 # Kafka cluster setup, some kafka command and spark  
 
 https://sparkbyexamples.com/kafka/kafka-delete-topic/
+
+# Creating a topic in kafka and set producer and consumer 
+
+1. Define Interface with INPUT,OUTPUT and Annotate  @INPUT(INPUT - "greetings-in"  & OUTPUT = "greetings-out" and Create a topic in kafka "greeting")
+
+public interface GreetingsStreams {
+
+    String INPUT = "greetings-in";
+    String OUTPUT = "greetings-out";
+
+    @Input(INPUT)
+    SubscribableChannel inboundGreetings();
+
+    @Output(OUTPUT)
+    MessageChannel outboundGreetings();
+}
+
+
+
+spring:
+  cloud:
+    stream:
+      kafka:
+        binder:
+          brokers: localhost:9092
+      bindings:
+        greetings-in:
+          destination: greetings
+          contentType: application/json
+        greetings-out:
+          destination: greetings
+          contentType: application/json
+
+2. Start zookeeper and kafka and then create a topic in kafka "greeting"
+
+D:\softwares\kafka_2.13-2.7.0\bin\windows>kafka-topics.bat --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic greetings
+Created topic greetings.
+
+3. Start service and hit 
+
+http://localhost:8888/greetings?message=%22JAI%20Guru%22
