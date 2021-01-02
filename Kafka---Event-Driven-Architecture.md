@@ -212,3 +212,19 @@ public class GreetingsService {
                 .build());
     }
 }
+
+
+3 MicroServices are created namely
+
+3 topics are created namely router, adapter, processor
+
+http://localhost:8888/route?payment=%22pay%2010000%20to%20IOB%22
+
+spring-cloud-streams-kafka-payment-router - REST Controller - puts payment to **adapter ** topic
+
+spring-cloud-streams-kafka-payment-adapter - Receives payment from ** adapter ** topic and publishes it to ** processor **
+
+spring-cloud-streams-kafka-payment-processor - Receives payment from ** processor ** topic.
+
+
+
