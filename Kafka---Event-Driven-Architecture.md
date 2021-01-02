@@ -137,3 +137,78 @@ Created topic greetings.
 3. Start service and hit 
 
 http://localhost:8888/greetings?message=%22JAI%20Guru%22
+
+4. You may define many listens to receive message
+
+@Component
+public class GreetingsListener2 {
+	
+	private final static Logger log = Logger.getLogger(GreetingsListener2.class.getName());
+	
+    @StreamListener(GreetingsStreams.INPUT)
+    public void handleGreetings(@Payload Greetings greetings) {
+       log.info("Received greetings - 2 : {},"+ greetings.getMessage());
+    }
+}
+
+----------
+
+@Component
+public class GreetingsListener1 {
+	
+	private final static Logger log = Logger.getLogger(GreetingsListener2.class.getName());
+	
+    @StreamListener(GreetingsStreams.INPUT)
+    public void handleGreetings(@Payload Greetings greetings) {
+       log.info("Received greetings - 1 : {},"+ greetings.getMessage());
+    }
+}
+
+5.  Use a controller to invoke service
+
+@RestController
+public class GreetingsController {
+    private final GreetingsService greetingsService;
+
+    public GreetingsController(GreetingsService greetingsService) {
+        this.greetingsService = greetingsService;
+    }
+
+    @GetMapping("/greetings")
+    @ResponseStatus(HttpStatus.ACCEPTED)
+    public void greetings(@RequestParam("message") String message) {
+        Greetings greetings = new Greetings();
+        greetings.setMessage(message);
+        greetings.setTimestamp(System.currentTimeMillis());
+        
+
+        greetingsService.sendGreeting(greetings);
+    }
+}
+
+
+6. Write a service to publish a message
+
+@Service
+
+public class GreetingsService {
+	
+	private final static Logger log = Logger.getLogger(GreetingsService.class.getName());
+
+	
+    private final GreetingsStreams greetingsStreams;
+
+    public GreetingsService(GreetingsStreams greetingsStreams) {
+        this.greetingsStreams = greetingsStreams;
+    }
+
+    public void sendGreeting(final Greetings greetings) {
+        log.info("Sending greetings {},"+ greetings.getMessage());
+
+        MessageChannel messageChannel = greetingsStreams.outboundGreetings();
+        messageChannel.send(MessageBuilder
+                .withPayload(greetings)
+                .setHeader(MessageHeaders.CONTENT_TYPE, MimeTypeUtils.APPLICATION_JSON)
+                .build());
+    }
+}
