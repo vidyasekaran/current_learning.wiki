@@ -89,3 +89,8 @@ https://github.com/ivangfr/spring-cloud-stream-kafka-elasticsearch
 https://stackoverflow.com/questions/39759071/error-while-starting-kafka-broker
 
 Changing D:\softwares\kafka_2.13-2.7.0\config\server.properties value for broker.id was set to 1  i.e broker.id=1
+
+
+# Kafka cluster setup, some kafka command and spark  
+
+https://sparkbyexamples.com/kafka/kafka-delete-topic/
