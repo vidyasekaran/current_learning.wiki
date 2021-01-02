@@ -162,3 +162,6 @@ Hello, World!bash-4.2#
 
 # How to install lombok in STS/eclipse on window 10
 https://medium.com/@alisnagina/how-to-install-lombok-in-sts-eclipse-on-window-10-2e2169b41636
+
+# How to include logger
+https://www.vogella.com/tutorials/Logging/article.html
