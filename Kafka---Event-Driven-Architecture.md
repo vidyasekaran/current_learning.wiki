@@ -40,6 +40,14 @@ Created topic processor.
 
 Reference : https://kafka.apache.org/quickstart
 
+### List the kafka topics
+
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --zookeeper localhost:2181 --list
+adapter
+processor
+router
+
+
 ### To Start Zookeeper run -- zkserver
 
 ### Install zookeeper 
