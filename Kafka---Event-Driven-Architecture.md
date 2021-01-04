@@ -227,4 +227,11 @@ spring-cloud-streams-kafka-payment-adapter - Receives payment from ** adapter **
 spring-cloud-streams-kafka-payment-processor - Receives payment from ** processor ** topic.
 
 
+Tasks to be done
 
+Dockerize and publish artifacts to docker hub refer - https://github.com/vidyasekaran/current_learning/wiki/dockerize-and-run-multi-springboot-ms-using-docker-compose
+
+https://github.com/vidyasekaran/current_learning/wiki/Develop-Event-driven-microservices
+
+deploy in kubertes refer kalyan course - section 5 and git code
+https://github.com/stacksimplify/kubernetes-fundamentals/tree/master/07-PODs-with-YAML/kube-manifests
