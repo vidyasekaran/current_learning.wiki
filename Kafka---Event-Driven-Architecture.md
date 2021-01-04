@@ -9,8 +9,42 @@ confluent-kafka-definitive-guide-complete.pdf
 ### Install Kafka in local refer
 https://dzone.com/articles/running-apache-kafka-on-windows-os
 
+### Install kafka in linux
+
+https://www.apache.org/dyn/closer.lua/zookeeper/zookeeper-3.6.2/apache-zookeeper-3.6.2-bin.tar.gz
+wget https://www.apache.org/dyn/closer.lua/zookeeper/zookeeper-3.6.2/apache-zookeeper-3.6.2-bin.tar.gz
+
+### Starting kafka and zookeper in linux
+
+https://kafka.apache.org/quickstart
+https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-an-apache-zookeeper-cluster-on-ubuntu-18-04
+
+### I started zookeeper in linux like
+[root@ip-172-31-39-218 apache-zookeeper-3.6.2-bin]# bin/zkServer.sh start
+ZooKeeper JMX enabled by default
+Using config: /home/ec2-user/software/apache-zookeeper-3.6.2-bin/bin/../conf/zoo.cfg
+Starting zookeeper ... STARTED
+
+
+### I started kafka in linux like
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-server-start.sh config/server.properties
+
+### Created topic in linux like below
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --create --topic router --bootstrap-server localhost:9092
+Created topic router.
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --create --topic adapter --bootstrap-server localhost:9092
+Created topic adapter.
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --create --topic processor --bootstrap-server localhost:9092
+Created topic processor.
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]#
+
+Reference : https://kafka.apache.org/quickstart
 
 ### To Start Zookeeper run -- zkserver
+
+### Install zookeeper 
+https://www.apache.org/dyn/closer.lua/zookeeper/zookeeper-3.6.2/apache-zookeeper-3.6.2-bin.tar.gz
+wget https://www.apache.org/dyn/closer.lua/zookeeper/zookeeper-3.6.2/apache-zookeeper-3.6.2-bin.tar.gz
 
 Modify below in  D:\softwares\apache-zookeeper-3.5.8-bin.tar\apache-zookeeper-3.5.8-bin\conf\zoo.cfg
 zookeeper.connect=192.168.56.1:2181
