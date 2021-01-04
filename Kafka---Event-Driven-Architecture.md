@@ -20,6 +20,7 @@ https://kafka.apache.org/quickstart
 https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-an-apache-zookeeper-cluster-on-ubuntu-18-04
 
 ### I started zookeeper in linux like
+
 [root@ip-172-31-39-218 apache-zookeeper-3.6.2-bin]# bin/zkServer.sh start
 ZooKeeper JMX enabled by default
 Using config: /home/ec2-user/software/apache-zookeeper-3.6.2-bin/bin/../conf/zoo.cfg
@@ -49,6 +50,7 @@ router
 
 
 ### To Start Zookeeper run -- zkserver
+
 
 ### Install zookeeper 
 https://www.apache.org/dyn/closer.lua/zookeeper/zookeeper-3.6.2/apache-zookeeper-3.6.2-bin.tar.gz
@@ -277,3 +279,38 @@ https://github.com/vidyasekaran/current_learning/wiki/Develop-Event-driven-micro
 
 deploy in kubertes refer kalyan course - section 5 and git code
 https://github.com/stacksimplify/kubernetes-fundamentals/tree/master/07-PODs-with-YAML/kube-manifests
+
+
+### all in aws docker machine - 
+
+Set up spring boot project - /home/ec2-user/openshift/spring-cloud-streams-kafka-payment-router
+
+-  to build and run commands
+
+cd /home/ec2-user/openshift/spring-cloud-streams-kafka-payment-router
+
+mvn clean install
+docker build -t router5 .
+docker run -p 8100:8100 router5  --> Throws error need to fix.
+
+
+### I have now installed zookeeper and kafka & created topics in kafka  - for install refer above
+
+
+
+### I started kafka in linux like
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-server-start.sh config/server.properties
+
+### Created topic in linux like below
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --create --topic router --bootstrap-server localhost:9092
+Created topic router.
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --create --topic adapter --bootstrap-server localhost:9092
+Created topic adapter.
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --create --topic processor --bootstrap-server localhost:9092
+Created topic processor.
+[root@ip-172-31-39-218 kafka_2.13-2.7.0]#
+
+Reference : https://kafka.apache.org/quickstart
+
+
+
