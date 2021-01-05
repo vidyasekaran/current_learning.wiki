@@ -302,12 +302,16 @@ docker run -p 8100:8100 router5  --> Throws error need to fix.
 [root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-server-start.sh config/server.properties
 
 ### Created topic in linux like below
+
 [root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --create --topic router --bootstrap-server localhost:9092
 Created topic router.
+
 [root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --create --topic adapter --bootstrap-server localhost:9092
 Created topic adapter.
+
 [root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-topics.sh --create --topic processor --bootstrap-server localhost:9092
 Created topic processor.
+
 [root@ip-172-31-39-218 kafka_2.13-2.7.0]#
 
 Reference : https://kafka.apache.org/quickstart
