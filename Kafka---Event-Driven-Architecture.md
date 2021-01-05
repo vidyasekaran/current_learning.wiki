@@ -308,6 +308,10 @@ docker build -t router5 .
 
 docker run -p 8100:8100 router5  --> Throws error need to fix.
 
+Got no binders available i had to add below dependency in pom.xml to fix. I had to replace localhost with public ip of Ec2 instance in application.yaml
+
+https://stackoverflow.com/questions/55875428/a-default-binder-has-been-requested-but-there-are-no-binders-available-for-org
+
 
 ### I have now installed zookeeper and kafka & created topics in kafka  - for install refer above
 
