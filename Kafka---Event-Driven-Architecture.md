@@ -303,7 +303,9 @@ Set up spring boot project - /home/ec2-user/openshift/spring-cloud-streams-kafka
 cd /home/ec2-user/openshift/spring-cloud-streams-kafka-payment-router
 
 mvn clean install
+
 docker build -t router5 .
+
 docker run -p 8100:8100 router5  --> Throws error need to fix.
 
 
