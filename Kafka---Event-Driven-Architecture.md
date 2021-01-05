@@ -94,12 +94,20 @@ D:\softwares\kafka_2.12-2.6.0\bin\windows>kafka-console-producer.bat --broker-li
 
 ### You can modify pom to include kafka and include kafka server details and use below mentioned consuemr and producer spring stream microservices
 
+
 D:\Udemy_springms_ddd\micro-2020-april\micro-2020-april\microws2020\01-message-consumer-start
+
 
 D:\Udemy_springms_ddd\micro-2020-april\micro-2020-april\microws2020\01-message-producer-start
 
 
-**The Spring for Apache Kafka (spring-kafka) **project applies core Spring concepts to the development of Kafka-based messaging solutions. It provides a "template" as a high-level abstraction for sending messages. It also provides support for Message-driven POJOs with @KafkaListener annotations and a "listener container". These libraries promote the use of dependency injection and declarative. In all of these cases, you will see similarities to the JMS support in the Spring Framework and RabbitMQ support in Spring AMQP.
+**The Spring for Apache Kafka (spring-kafka) ** project applies core Spring concepts to the development of Kafka-based messaging solutions.
+ 
+It provides a "template" as a high-level abstraction for sending messages. It also provides support for Message-driven POJOs with @KafkaListener 
+
+annotations and a "listener container". These libraries promote the use of dependency injection and declarative. In all of these cases, you will see 
+
+similarities to the JMS support in the Spring Framework and RabbitMQ support in Spring AMQP.
 
 https://spring.io/projects/spring-kafka
 
