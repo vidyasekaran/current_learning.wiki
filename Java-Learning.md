@@ -32,6 +32,11 @@ class Container<T>
 {
    T value;
 
+   Container(T value)
+   {
+     this.value = value;
+   }
+
    public void show()
    {
      System.out.println(value.getClass().getName());
