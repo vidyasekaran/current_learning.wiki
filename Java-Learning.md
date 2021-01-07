@@ -87,18 +87,11 @@ public class GenericsDemo
          obj.show();
          
          obj.demo(new ArrayList<Integer>());  // Works fine
-
          obj.demo(new ArrayList<Double>());   // Throws Error
-
-
          obj.demo1(new ArrayList<Integer>());   // Fine
          obj.demo1(new ArrayList<Double>());   // Fine
 	 obj.demo1(new ArrayList<String>());   // Compile time error - only Number and subclass accepted
 
-
-
          Container<Student> obj = new Container<>();   //Compile Time ERROR
-
-
     }
 }
