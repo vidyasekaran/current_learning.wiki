@@ -126,3 +126,16 @@ class Container<T extends Number, S extends String>
    }
 
 Container<Integer> obj = new Container<>(10,"Hello");
+
+
+---------------------------
+
+### Java Streams 
+
+map() - covert one type to another 
+
+Get a Student type as input and transform it to string
+
+List<String> studentNames = StudentDataBase.getAllStudents().stream().map(Student::getName).collect(toList());
+
+
