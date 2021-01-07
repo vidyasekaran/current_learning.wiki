@@ -167,3 +167,88 @@ Example:
 . Stream<Arrays>
 
 
+
+class StudentDataBase {
+
+public static List<Student> getAllStudents(){
+
+Student student1 = new Student("adam",Arrays.asList("swimming","basketball","volleyball"));
+Student student2 = new Student("adam",Arrays.asList("cricket","beach volleyball","swimming"));
+
+List<Student> students = Arrays.asList(student1,student2);
+return students;
+}
+
+public static List<String> printStudentActivities(){
+
+
+  
+       List<String> studentActivities = StudentDataBase.getAllStudents().stream()
+	.map(Student::getActivities)
+	.flatMap(List::stream)
+	.collect(toList());
+return studentActivities;
+
+
+Syout("Flat map"+printStudentActivities());
+
+
+
+### If you want to find number of elements in a stream
+
+long  size = StudentDataBase.getAllStudents().stream()
+	.map(Student::getActivities)
+	.flatMap(List::stream)
+	.distinct()
+	.count();
+
+### If you want to sort all student activities in a Natural sorted order
+
+       List<String> studentActivities = StudentDataBase.getAllStudents().stream()
+	.map(Student::getActivities)
+	.flatMap(List::stream)
+	.sorted()
+	.collect(toList());
+
+
+### Customized Sort where we sort students by name Ascending
+
+       List<String> studentActivities = StudentDataBase.getAllStudents().stream()
+	.map(Student::getActivities)
+	.flatMap(List::stream)
+	.sorted(Comparator.comparing(Student::getName))
+	.collect(toList());
+
+
+### Customized Sort where we sort students by gpa ascending
+
+       List<String> studentActivities = StudentDataBase.getAllStudents().stream()
+	.map(Student::getActivities)
+	.flatMap(List::stream)
+	.sorted(Comparator.comparing(Student::getGpa))
+	.collect(toList());
+
+
+
+### Customized Sort where we sort students by gpa descending
+
+       List<String> studentActivities = StudentDataBase.getAllStudents().stream()
+	.map(Student::getActivities)
+	.flatMap(List::stream)
+	.sorted(Comparator.comparing(Student::getGpa).reversed())
+	.collect(toList());
+
+
+
+### Stream API - filter()
+
+. filter - filters the elements in the stream.
+
+Input to the filter is a Predicate functional interface
+
+
+List<String> studentActivities = StudentDataBase.getAllStudents().stream()
+	.filter((student -> student.getGender().equals("female")))
+	//filters and sends only the students whose gender is female
+	.collect(toList());
+
