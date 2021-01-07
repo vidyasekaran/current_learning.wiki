@@ -104,3 +104,19 @@ public class GenericsDemo
          Container<Student> obj = new Container<>();   //Compile Time ERROR
     }
 }
+
+
+### You can pass any number of arguments such as  T, S to the class like below 
+
+class Container<T extends Number, S extends String>
+{
+   T value;
+   S value1;
+
+   public void show()
+   {
+     System.out.println(value.getClass().getName());
+
+   }
+
+Container<Integer> obj = new Container<>(10,"Hello");
