@@ -354,3 +354,22 @@ if(limitResult.isPresent()){
 else{
 S.o.p("no element passed");
 }
+
+
+### Stream API
+
+- All these functions takes in a predicate as an input and returns a Boolean as an output.
+
+. anyMatch() - Returns true if any one of the element matches the Predicate, otherwise false.
+
+. allMatch() - Returns true if all the elements in the stream matches the predicate, otherwise false.
+
+. noneMatch() - Just opposite to allMatch(). Returns true if none of the element in the stream 
+matches the predicte, otherwise false.
+
+
+Example:
+
+StudentDataBase.getAllStudents().stream().allMatch(student -> student.getGpa() >= 3.9);
+
+
