@@ -25,7 +25,8 @@ val.add("Name"); // You will get compile type error
 
 
 
-### Write a class using Generics which accepts any type of object
+### Write a class using Generics which accepts any type of object. If not you will have to write copy of this same class for every type
+example Integer, Double, Float, String etc. The same concept applies to Class, Methods etc..
 
 class Container<T>
 {
