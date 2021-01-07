@@ -246,9 +246,30 @@ long  size = StudentDataBase.getAllStudents().stream()
 
 Input to the filter is a Predicate functional interface
 
+### Predicate Example
+
+https://www.geeksforgeeks.org/java-8-predicate-with-examples/
+
+-    Creating predicate 
+     Predicate<Integer> lesserthan = i -> (i < 18);  
+  
+     // Calling Predicate method 
+     System.out.println(lesserthan.test(10));  
+
+
+Predicate<Student> femaleStudent = student::getGender().equals("female"))
+
+List<String> studentActivities = StudentDataBase.getAllStudents().stream()
+	.filter((student -> student.getGender().equals("female")))   (or) .filter(femaleStudent)
+	//filters and sends only the students whose gender is female
+	.collect(toList());
+
+### U can also chain filter i.e from Female students if you want those who got gpa > 3
 
 List<String> studentActivities = StudentDataBase.getAllStudents().stream()
 	.filter((student -> student.getGender().equals("female")))
 	//filters and sends only the students whose gender is female
+	.filter(student -> student.getGpa()>=3.9)
 	.collect(toList());
+
 
