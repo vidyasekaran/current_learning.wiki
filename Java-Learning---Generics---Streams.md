@@ -273,3 +273,47 @@ List<String> studentActivities = StudentDataBase.getAllStudents().stream()
 	.collect(toList());
 
 
+### Find Student having highest GPA - Note we don't have initial value in reduce so we need to return Optional
+
+public static Optional<Student> getHighestGPAStudent(){
+
+// reduce gets students gpa one by one   and compares by keeping highest gpa and compares it with rest of the stream 
+
+return StudentDataBase.getAllStudents().stream().reduce((s1,s2) ->{
+						if(s1.getGpa() > s2.getGpa()){
+						   return s1;
+						}else{
+						   return s2;
+						}
+					      });
+Optional<Student> student = getHighestGPAStudent();
+
+
+### More Readable of above to find student with highest gpa
+
+public static Optional<Student> getHighestGPAStudent(){
+return StudentDataBase.getAllStudents().stream().reduce((s1,s2) ->(s1.getGpa() > s2.getGpa()) ? s1 : s2);
+
+Optional<Student> student = getHighestGPAStudent();
+}
+
+
+### Performing map, filter and reduce operation
+
+int numberOfNoteBooks = StudentDataBase.getAllStudents().stream().map(Student::getNoteBooks) //Stream<Integer>
+.reduce(0,(a,b) -> a+b);
+
+or use like below with Integer::sum
+
+int numberOfNoteBooks = StudentDataBase.getAllStudents().stream().map(Student::getNoteBooks) //Stream<Integer>
+.reduce(0,Integer::sum);
+
+
+### Apply filter to above to figure out sum of notebooks received by students having grade level > 3
+
+int numberOfNoteBooks = StudentDataBase.getAllStudents().stream()
+.filter((student -> student.getGradeLevel()>=3))
+.filter((student -> student.getGender().equals("female"))
+.map(Student::getNoteBooks) //Stream<Integer>
+.reduce(0,Integer::sum);
+
