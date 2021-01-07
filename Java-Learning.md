@@ -2,7 +2,11 @@
 
 https://www.youtube.com/watch?v=XMvznsY02Mk
 
-Used to achieve type safety
+and
+
+https://www.youtube.com/watch?v=h7piyWnQbZA
+
+Used to achieve type safety, Code reusablity
 
 Below code is not type safe - Below Code will get Runtime error
 
@@ -106,12 +110,14 @@ public class GenericsDemo
 }
 
 
-### You can pass any number of arguments such as  T, S to the class like below 
+### You can pass any number of arguments such as  T, S to the class like below .  
 
 class Container<T extends Number, S extends String>
 {
    T value;
    S value1;
+
+   HashMap<T,S> map = new HashMap<>();
 
    public void show()
    {
