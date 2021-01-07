@@ -12,6 +12,7 @@ val.add("Name");
 
 
 // You will get run time error while converting string to integer but at compile time no error
+
 int i = Integer.parseInt(val.get(1).toString());  
 
 
@@ -20,7 +21,9 @@ How you achieve Type Safety
 Mention Generics here so you will get compile type error while adding different object type
 
 List <Integer> val = new ArrayList<Integer>();
+
 val.add(5);
+
 val.add("Name"); // You will get compile type error
 
 
@@ -59,8 +62,7 @@ public class GenericsDemo
 Write a class using Generics which accepts any type of object.
 
 
-### Restricting a class to only accept Specific Type - Now below class can only accept Number object type
-or its childrens.
+### Restricting a class to only accept Specific Type - Now below class can only accept Number object type or its childrens.
 
 class Container<T extends Number>
 {
