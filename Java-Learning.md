@@ -1,0 +1,104 @@
+### Generics
+
+https://www.youtube.com/watch?v=XMvznsY02Mk
+
+Used to achieve type safety
+
+Below code is not type safe - Below Code will get Runtime error
+
+List val = new ArrayList();
+val.add(5);
+val.add("Name");
+
+
+// You will get run time error while converting string to integer but at compile time no error
+int i = Integer.parseInt(val.get(1).toString());  
+
+
+How you achieve Type Safety
+
+Mention Generics here so you will get compile type error while adding different object type
+
+List <Integer> val = new ArrayList<Integer>();
+val.add(5);
+val.add("Name"); // You will get compile type error
+
+
+
+### Write a class using Generics which accepts any type of object
+
+class Container<T>
+{
+   T value;
+
+   public void show()
+   {
+     System.out.println(value.getClass().getName());
+
+   }
+}
+
+
+public class GenericsDemo
+{
+   public static void main(String[] args)
+   {
+         Container<Integer> obj = new Container<>();
+         obj.value=9;
+         obj.show();
+    }
+}
+
+
+Write a class using Generics which accepts any type of object.
+
+
+### Restricting a class to only accept Specific Type - Now below class can only accept Number object type
+or its childrens.
+
+class Container<T extends Number>
+{
+   T value;
+
+   public void show()
+   {
+     System.out.println(value.getClass().getName());
+
+   }
+
+   public void demo(ArrayList<Integer> obj)
+   {
+
+   }
+
+  public void demo1(ArrayList<? extends Number> obj)
+   {
+
+   }
+}
+
+
+public class GenericsDemo
+{
+   public static void main(String[] args)
+   {
+         Container<Integer> obj = new Container<>();
+         obj.value=9;
+         obj.show();
+         
+         obj.demo(new ArrayList<Integer>());  // Works fine
+
+         obj.demo(new ArrayList<Double>());   // Throws Error
+
+
+         obj.demo1(new ArrayList<Integer>());   // Fine
+         obj.demo1(new ArrayList<Double>());   // Fine
+	 obj.demo1(new ArrayList<String>());   // Compile time error - only Number and subclass accepted
+
+
+
+         Container<Student> obj = new Container<>();   //Compile Time ERROR
+
+
+    }
+}
