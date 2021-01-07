@@ -317,3 +317,40 @@ int numberOfNoteBooks = StudentDataBase.getAllStudents().stream()
 .map(Student::getNoteBooks) //Stream<Integer>
 .reduce(0,Integer::sum);
 
+
+### limit() and skip()
+
+These 2 functions helps to create a sub stream.
+
+limit(n) - limits the "n" numbers of elements to be processed in the stream.
+Example: If you have 1000 elements and want to process only first 100
+
+skip(n) - skips the "n" number of elements from the stream.
+
+
+List<Integer> integers = Arrays.asList(6,7,8,9,10);
+
+//Limits streams to just 2 elements  i.e  6, 7
+Optional<Integer> limitResult = integers.stream().limit(2).reduce((x,y) -> x+y);
+
+if(limitResult.isPresent()){
+ S.o.p(""+limitResult.get());
+}
+else{
+S.o.p("no element passed");
+}
+
+
+### Skip - if you want to skip first 5 elements and process rest
+
+List<Integer> integers = Arrays.asList(6,7,8,9,10);
+
+//Limits streams to just 2 elements  i.e  6, 7
+Optional<Integer> limitResult = integers.stream().skip(3).reduce((x,y) -> x+y);
+
+if(limitResult.isPresent()){
+ S.o.p(""+limitResult.get());
+}
+else{
+S.o.p("no element passed");
+}
