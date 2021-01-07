@@ -151,3 +151,19 @@ collect(toList());
 Set<String> studentNames = StudentDataBase.getAllStudents().stream().map(Student::getName).
 .map(String::toUpperCase)
 collect(toSet());
+
+
+### Stream API : flatMap()
+
+flatMap : Converts (Transforms) one type to another as like map() method
+
+### Used in the context of stream where each element in the stream represents multiple elements.
+
+Example:
+
+### Each Stream element represents multiple elements. Flat map can used to flatten list of list to single list or set etc
+
+. Stream<List>
+. Stream<Arrays>
+
+
