@@ -134,8 +134,20 @@ Container<Integer> obj = new Container<>(10,"Hello");
 
 map() - covert one type to another 
 
-Get a Student type as input and transform it to string
+### Get a Student type as input and transform it to string
 
 List<String> studentNames = StudentDataBase.getAllStudents().stream().map(Student::getName).collect(toList());
 
 
+### Perform uppercase operation on each name of the student
+
+List<String> studentNames = StudentDataBase.getAllStudents().stream().map(Student::getName).
+.map(String::toUpperCase)
+collect(toList());
+
+
+### If i want a Set instead of List
+
+Set<String> studentNames = StudentDataBase.getAllStudents().stream().map(Student::getName).
+.map(String::toUpperCase)
+collect(toSet());
