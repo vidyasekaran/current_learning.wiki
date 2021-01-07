@@ -372,4 +372,31 @@ Example:
 
 StudentDataBase.getAllStudents().stream().allMatch(student -> student.getGpa() >= 3.9);
 
+### Stream API
+
+- findFirst() and findAny()
+
+Used to find an element in the stream.
+
+Both the functions return the result of type Optional.
+
+- findFirst() - returns first element in the stream.
+
+- findAny() - returns the first encountered element in the stream.
+
+It differs in the parallel stream only.
+
+Example:
+
+StudentDataBase.getAllStudents().stream().filter(student -> student.getGpa()>=3.9)
+
+.findAny();
+
+Optional<Student> studentOptionalfind = findAnyStudent();
+
+if(studentOptionalfind.isPresent()){
+
+S.o.p("Found the student"+studentOptionalfind.get());
+}
+
 
