@@ -315,7 +315,8 @@ https://stackoverflow.com/questions/55875428/a-default-binder-has-been-requested
 
 ### I have now installed zookeeper and kafka & created topics in kafka  - for install refer above
 
-
+ started zookeeper in linux like
+[root@ip-172-31-39-218 apache-zookeeper-3.6.2-bin]# bin/zkServer.sh start 
 
 ### I started kafka in linux like
 [root@ip-172-31-39-218 kafka_2.13-2.7.0]# bin/kafka-server-start.sh config/server.properties
