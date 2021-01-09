@@ -1,5 +1,10 @@
 Learning cicd with kalyan AWS EKS kubenetes masterclass 
 --------------------------------------------------------
+There are 3 courses from kalyan one 1. Docker fundementals 2. kubernetes fundemantal and 3. AWS EKS Kubernetes masterclass
+
+To create EKS Cluster - Refer below
+
+https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass/tree/master/01-EKS-Create-Cluster-using-eksctl/01-02-Create-EKSCluster-and-NodeGroups
 
 Steps followed in :
 
