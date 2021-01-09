@@ -35,6 +35,11 @@ docker image rmi image_id
 
 # List and kill a docker process
 docker ps -a
+docker stop $(docker ps -a -q)
+docker rm $(docker ps -a -q)
+
+or
+
 docker stop  container_id
 docker rm container_id
 
