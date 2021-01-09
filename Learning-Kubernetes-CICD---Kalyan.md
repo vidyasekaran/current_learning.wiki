@@ -2,9 +2,11 @@ Learning cicd with kalyan AWS EKS kubenetes masterclass
 --------------------------------------------------------
 
 git : https://github.com/stacksimplify/kubernetes-fundamentals.git
+
 local : D:\Udemy_aws_kubernetes_Kalyan\aws-eks-kubernetes-masterclass\03-Kubernetes-Fundamentals\kubernetes-fundamentals
 
 Section 5 - creating frontend and backend services - for backend you create a deployment and clusterip service and for frontend 
+
 you create deployment and node port service.
 
 ngnix image is build where backend service is pointed refer for steps : https://github.com/stacksimplify/kubernetes-fundamentals/tree/master/05-Services-with-kubectl
