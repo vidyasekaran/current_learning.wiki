@@ -1,11 +1,15 @@
 Learning cicd with kalyan AWS EKS kubenetes masterclass 
 --------------------------------------------------------
 
-Steps followed in :https://github.com/stacksimplify/docker-fundamentals/
+Steps followed in :
+
+https://github.com/stacksimplify/docker-fundamentals/
 
 Section 3
 
-Essential docker commands : https://github.com/stacksimplify/docker-fundamentals/tree/master/05-Essential-Docker-Commands
+Essential docker commands : 
+
+https://github.com/stacksimplify/docker-fundamentals/tree/master/05-Essential-Docker-Commands
 
 For Kubernetes : 
 
