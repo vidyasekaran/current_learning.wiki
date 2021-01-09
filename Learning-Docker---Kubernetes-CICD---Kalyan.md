@@ -1,6 +1,15 @@
 Learning cicd with kalyan AWS EKS kubenetes masterclass 
 --------------------------------------------------------
 
+Steps followed in :https://github.com/stacksimplify/docker-fundamentals/
+
+Section 3
+
+Essential docker commands : https://github.com/stacksimplify/docker-fundamentals/tree/master/05-Essential-Docker-Commands
+
+For Kubernetes : https://github.com/stacksimplify/kubernetes-fundamentals
+------------------------------------------------------------------------------
+
 Currently learning : Section 3, 18 : Pull docker image from docker hub and run it locally - follow below and use AWS AnsibleDevOps box
 
 # This link basic docker commands 
@@ -42,6 +51,21 @@ or
 
 docker stop  container_id
 docker rm container_id
+
+
+# Rename a docker image tag name
+
+root@ip-172-31-41-166:/home/ubuntu/learn_eks/nginx-image# docker images
+REPOSITORY               TAG                 IMAGE ID            CREATED             SIZE
+vidguru/mynginx_image1   v1                  1fcf88b3061f        5 minutes ago       133MB
+nginx                    latest              ae2feff98a0c        3 weeks ago         133MB
+
+Now change the tag name from vidguru/mynginx_image1  to vidguru/mynginx_image1-release
+
+docker tag vidguru/mynginx_image1:v1 vidguru/mynginx_image1:v1-release
+
+# Push the image to docker hub
+docker push vidguru/mynginx_image1:v1-release
 
 
 
