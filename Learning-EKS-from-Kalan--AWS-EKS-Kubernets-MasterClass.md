@@ -1,4 +1,4 @@
-Learning cicd with kalyan AWS EKS kubenetes masterclass 
+Learning EKS with kalyan AWS EKS kubenetes masterclass 
 --------------------------------------------------------
 There are 3 courses from kalyan one 1. Docker fundementals 2. kubernetes fundemantal and 3. AWS EKS Kubernetes masterclass
 
