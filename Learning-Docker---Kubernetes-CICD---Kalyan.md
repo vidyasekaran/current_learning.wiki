@@ -7,7 +7,9 @@ Section 3
 
 Essential docker commands : https://github.com/stacksimplify/docker-fundamentals/tree/master/05-Essential-Docker-Commands
 
-For Kubernetes : https://github.com/stacksimplify/kubernetes-fundamentals
+For Kubernetes : 
+
+https://github.com/stacksimplify/kubernetes-fundamentals
 ------------------------------------------------------------------------------
 
 Currently learning : Section 3, 18 : Pull docker image from docker hub and run it locally - follow below and use AWS AnsibleDevOps box
