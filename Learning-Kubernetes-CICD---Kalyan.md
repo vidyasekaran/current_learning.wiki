@@ -1,6 +1,45 @@
 Learning cicd with kalyan AWS EKS kubenetes masterclass 
 --------------------------------------------------------
 
+Currently learning : Section 3, 18 : Pull docker image from docker hub and run it locally - follow below and use AWS AnsibleDevOps box
+
+# This link basic docker commands 
+https://github.com/stacksimplify/docker-fundamentals
+
+https://github.com/stacksimplify/docker-fundamentals/tree/master/03-Pull-from-DockerHub-and-Run-Docker-Images
+
+**Tested using curl **
+
+> curl -v http://ec2-13-233-173-206.ap-south-1.compute.amazonaws.com/hello
+
+# Section 3, 19 : Build a Docker Image 
+
+https://github.com/stacksimplify/docker-fundamentals
+
+https://github.com/stacksimplify/docker-fundamentals/tree/master/04-Build-new-Docker-Image-and-Run-and-Push-to-DockerHub
+
+Step-1: Run the base Nginx container
+
+Access the URL http://localhost
+
+docker run --name mynginxdefault -p 80:80 -d nginx
+
+docker ps
+
+docker stop mynginxdefault
+
+curl -v http://ec2-13-233-173-206.ap-south-1.compute.amazonaws.com
+
+# Remove a docker image
+docker image rmi image_id
+
+# List and kill a docker process
+docker ps -a
+docker stop  container_id
+docker rm container_id
+
+
+
 git : https://github.com/stacksimplify/kubernetes-fundamentals.git
 
 local : D:\Udemy_aws_kubernetes_Kalyan\aws-eks-kubernetes-masterclass\03-Kubernetes-Fundamentals\kubernetes-fundamentals
