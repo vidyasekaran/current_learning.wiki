@@ -165,3 +165,16 @@ A conversion tool to go from Docker Compose to Kubernetes
 
 https://kompose.io/
 
+# Install eksctl in aws DOCKER_HOST BOX
+
+https://docs.aws.amazon.com/eks/latest/userguide/eksctl.html#installing-eksctl
+
+# Install kubectl on Linux  
+
+https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html
+
+# Install AWS CLI
+
+https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html
+
+https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html
