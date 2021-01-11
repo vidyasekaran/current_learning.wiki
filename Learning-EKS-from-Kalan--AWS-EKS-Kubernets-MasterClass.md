@@ -1,3 +1,6 @@
+Start from Section 5: 44  refer below url
+https://github.com/stacksimplify/kubernetes-fundamentals/tree/master/08-ReplicaSets-with-YAML
+
 Learning EKS with kalyan AWS EKS kubenetes masterclass 
 --------------------------------------------------------
 There are 3 courses from kalyan one 1. Docker fundementals 2. kubernetes fundemantal and 3. AWS EKS Kubernetes masterclass
@@ -102,6 +105,28 @@ you create deployment and node port service.
 ngnix image is build where backend service is pointed refer for steps : https://github.com/stacksimplify/kubernetes-fundamentals/tree/master/05-Services-with-kubectl
 
 
+Section 5: Create node port service with yml
+
+I uploaded D:\Udemy_aws_kubernetes_Kalyan\aws-eks-kubernetes-masterclass\03-Kubernetes-Fundamentals  to    /home/ec2-user/eks
+
+Things done :
+ 
+https://github.com/stacksimplify/kubernetes-fundamentals/tree/master/07-PODs-with-YAML
+
+
+ Created Simple Pod Definition using YAML
+
+./kubectl create -f /home/ec2-user/eks/kubernetes-fundamentals/07-PODs-with-YAML/kube-manifests/02-pod-definition.yml
+
+
+Created a NodePort Service 
+
+./kubectl create -f /home/ec2-user/eks/kubernetes-fundamentals/07-PODs-with-YAML/kube-manifests/03-pod-nodeport-service.yml
+
+
+
+
+
 ------------
 
 
@@ -178,3 +203,12 @@ https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html
 https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html
 
 https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html
+
+
+EKS Create and Delete cluster
+---------------------------
+
+https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass/blob/master/01-EKS-Create-Cluster-using-eksctl/01-02-Create-EKSCluster-and-NodeGroups/README.md
+
+
+https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass/tree/master/01-EKS-Create-Cluster-using-eksctl/01-04-Delete-EKSCluster-and-NodeGroups
