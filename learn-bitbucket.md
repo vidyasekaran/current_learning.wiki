@@ -76,6 +76,14 @@ E:\spring-cloud-streams-kafka-payment-router>
 
 
 
+# Make changes in develop directly in git and try to add some files in local and then push -  you will need to pull before u push
+
+
+https://stackoverflow.com/questions/24357108/git-updates-were-rejected-because-the-remote-contains-work-that-you-do-not-have
+
+git: updates were rejected because the remote contains work that you do not have locally
+
+
 
 
 
