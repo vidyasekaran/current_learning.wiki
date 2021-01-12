@@ -1,5 +1,8 @@
 # Follow this tutorial
 
+Below has examples : 
+https://www.atlassian.com/git/tutorials/setting-up-a-repository 
+
 https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud
 
 # Create a repository in bitbucket and clone it then add files and commit it.
