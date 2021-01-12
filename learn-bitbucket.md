@@ -11,3 +11,9 @@ https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud
 5. add new files
 6. git add .
 7. git push 
+
+
+# Bit Bucket git commands cheat sheet
+https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet?_ga=2.154640945.848674949.1610434031-1697570037.1610107924
+
+C:\Users\shant\Downloads\SWTM-2088_Atlassian-Git-Cheatsheet
