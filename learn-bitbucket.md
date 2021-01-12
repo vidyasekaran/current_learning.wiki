@@ -113,6 +113,58 @@ git remote set-url origin new.git.url/here
 
 https://www.git-tower.com/learn/git/faq/save-changes-with-git-stash/
 
+# Cut a branch make changes and merge to master
+
+https://www.atlassian.com/git/tutorials/learn-branching-with-bitbucket-cloud
+
+
+E:\spring-cloud-streams-kafka-payment-router>git remote show origin
+
+E:\spring-cloud-streams-kafka-payment-router>git branch    (in develop branch now)
+
+
+E:\spring-cloud-streams-kafka-payment-router>git branch test  (from develop i cut a branch)
+
+
+E:\spring-cloud-streams-kafka-payment-router>git fetch && git checkout test (git retrieve latest meta-data info & switched to  test branch)
+
+E:\spring-cloud-streams-kafka-payment-router>notepad pom.xml   (make changes to all files)
+
+E:\spring-cloud-streams-kafka-payment-router>git commit -m "pom.xml changed"
+
+E:\spring-cloud-streams-kafka-payment-router>git push origin test  (push changes to test)
+
+
+Now changes are pushed so now create a pull request select "test" in left and "master" on right
+
+Click +> Create a pull request. You can see your test-1 branch as the source branch and master in the destination branch.
+
+Click Create pull request.
+
+Click Approve in the top left of the page. Of course in a real pull request you'd have reviewers making comments
+
+Click Merge. 
+
+# Delete a branch and pull master into local working branch
+
+E:\spring-cloud-streams-kafka-payment-router>git branch
+  develop
+  master
+* test
+
+
+E:\spring-cloud-streams-kafka-payment-router>git checkout master
+
+E:\spring-cloud-streams-kafka-payment-router>git pull
+
+E:\spring-cloud-streams-kafka-payment-router>git branch -d test
+
+
+# git fetch - git fetch is the command that tells your local git to retrieve the latest meta-data info from the original (yet doesn't do any file 
+
+transferring. It's more like just checking to see if there are any changes available). git pull on the other hand does that AND brings (copy) those 
+
+changes from the remote repository
 
 
 # Bit Bucket git commands cheat sheet
