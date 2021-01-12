@@ -174,6 +174,12 @@ https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet?_ga=2.154640945
 C:\Users\shant\Downloads\SWTM-2088_Atlassian-Git-Cheatsheet
 
 
+# Branching Strategy
 
-Further Reading : https://www.atlassian.com/git/tutorials/comparing-workflows
+https://www.youtube.com/watch?v=Bg8tiOLZw4A
 
+Have 3 branches (test,qa,prod)  for 3 environments say   test, qa and prod
+
+do changes in test once finalized create pull request and merge it to  qa branch  and then allow users to test
+
+if works fine do a pull request  and merge code  from qa to prod
