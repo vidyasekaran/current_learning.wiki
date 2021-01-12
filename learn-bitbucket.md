@@ -78,6 +78,28 @@ E:\spring-cloud-streams-kafka-payment-router>
 
 # Make changes in develop directly in git and try to add some files in local and then push -  you will need to pull before u push
 
+ git pull origin develop
+
+you will get below error
+
+E:\spring-cloud-streams-kafka-payment-router>git push origin develop
+To https://bitbucket.org/techguru1008/spring-cloud-streams-kafka-payment-router.git
+ ! [rejected]        develop -> develop (fetch first)
+error: failed to push some refs to 'https://bitbucket.org/techguru1008/spring-cloud-streams-kafka-payment-router.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+Now make changes - add - commit - pull - push
+
+
+ git push origin master
+
+
+
+
 
 https://stackoverflow.com/questions/24357108/git-updates-were-rejected-because-the-remote-contains-work-that-you-do-not-have
 
