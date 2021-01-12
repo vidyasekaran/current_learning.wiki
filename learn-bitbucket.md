@@ -183,3 +183,9 @@ Have 3 branches (test,qa,prod)  for 3 environments say   test, qa and prod
 do changes in test once finalized create pull request and merge it to  qa branch  and then allow users to test
 
 if works fine do a pull request  and merge code  from qa to prod
+
+
+
+# Git Merge Conflicts | How Merge Conflicts Happen | How to resolve Merge Conflicts | Merge Conflict
+
+https://www.youtube.com/watch?v=nDRWhKc5Yd4
