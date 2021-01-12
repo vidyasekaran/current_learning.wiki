@@ -400,3 +400,49 @@ S.o.p("Found the student"+studentOptionalfind.get());
 }
 
 
+# Java 8 | Consumer Interface in Java with Examples
+
+https://www.geeksforgeeks.org/java-8-consumer-interface-in-java-with-examples/
+
+Consumer - The Consumer Interface is a part of the java.util.function package which has been introduced since Java 8, to implement functional programming in Java. It represents a function which takes in one argument and produces a result. However these kind of functions don’t return any value.
+
+Consumer<Integer> display = a -> System.out.println(a); 
+display.accept(10);  // Implement display using accept() 
+
+**Consumer Example :** 
+
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/ConsumerExample.java
+ 
+Biconsumer - It represents a function which takes in two arguments and produces a result. However these kind of functions don’t return any value.
+
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/BiConsumerExample.java
+
+Predicate - The Functional Interface PREDICATE is defined in the java.util.Function package. It improves reusablity, manageability of code, helps in unit-testing them separately, and contain some methods like:
+
+static  Predicate isEqual(Object targetRef)
+
+default Predicate and(Predicate other)
+
+default Predicate negate()
+
+default Predicate or(Predicate other)
+
+test(T t) 
+
+// Creating predicate 
+  Predicate<Integer> lesserthan = i -> (i < 18);  
+  
+// Calling Predicate method 
+  System.out.println(lesserthan.test(10));  
+
+NOTE: U can create multiple Predicates and Chain it so we get SQL and kinda functionality
+
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/PredicateExample.java
+
+
+Combining Predicate and Consumer
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/PredicateAndConsumerExample.java
+
+
+
+
