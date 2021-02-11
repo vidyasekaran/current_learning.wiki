@@ -19,4 +19,10 @@ Also need to check out  Docker Certified Associate
 2. Our CKA GitHub Repository Link: https://github.com/zealvora/certified-kubernetes-administrator
 
 
+Our course curriculam includes below topics along with 5 domains mentioned above
 
+Core Concepts
+
+Security
+
+Exam preparation
