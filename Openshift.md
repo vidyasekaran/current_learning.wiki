@@ -1,4 +1,27 @@
 Excerpts from Openshift 4 absoulte beginer Udemy -Mumshad
+
+
+Install minishift in windows
+
+1. Install Oracle Virtualbox in c program file
+2. Download minishift-1.34.3-windows-amd64.zip into C:\softwares\minishift-1.34.3-windows-amd64 
+   https://github.com/minishift/minishift/releases
+3. cd  C:\softwares\minishift-1.34.3-windows-amd64
+   C:\softwares\minishift-1.34.3-windows-amd64>minishift.exe start --vm-driver virtualbox
+
+4. got error used  execute below command and rerun  cmd in 3. now success..
+minishift delete --clear-cache
+https://stackoverflow.com/questions/51733662/minishift-cannot-start-error-starting-the-vm-error-getting-the-state-for-ho/52025920
+
+5. open Virtualbox and now u can find openshift in running mode.. (Point 3 pull openshift iso image and creates virual machine in virtual box
+
+6. check the log in virutalbox  for the running openshift and you will get the  URL to access openshift.
+
+
+
+
+
+
 https://www.youtube.com/watch?v=_1eIYWgpYZU
 
 
