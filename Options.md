@@ -49,8 +49,7 @@ Excerpts from Udemy - Options trading for rookies - Kal Zurn
 Agree on a price (mid price), the option is created
 
 
-
-Buyer of call option summary
+**Buyer of call option summary**
 
 - Pros  
 
@@ -91,5 +90,46 @@ Expiry days - 34
 Breakeven price - 1263
 So due to this our POP chace of profit is 35%
 
+
+Selling call option
+
+
+**Selling of call option summary**
+
+Pros
+
+Probability of Profit (POP) is more - 65%
+Breakeven Price - Stock price does not move, we win
+time - stock price does not move in certain time window, we win
+
+-  Stock Down - Winner
+-  Stock Unchanged - Winner
+-  Stock up small/medium - winner
+-  Stock up Big  -  Loser
+
+Cons
+
+"Undefined" (Unlimited) Loss
+
+
+Stock Down - Loser
+Stock Unchanged - Loser
+Stock Up small/medium - Loser
+Stock Up Big : Winner
+Stock ex : PCLN
+
+Stock price : 1218
+
+Strike Price : 1215 call which is just below current price
+
+We pay : 45.55 for each option
+
+Breakeven : Strick price (1215 + 45.55) = 1263.55
+
+From stock price of 1218 it has to go below Breakeven price which is 1263.55 after which only we get profit before Expiry day which is (34 days)
+
+What factors are against us
+
+Undefined Loss if price goes below breakeven price
 
 
