@@ -1,5 +1,28 @@
 Batch processor is taken here: 
 
+Arch points 
+
+1. Shared dB ms.
+
+2. Hazel cast client server for caching data / Multi map impl.
+
+3. Configurable application via config tables
+
+4. Asynchronous microservices via solace and Kafka message broker
+
+5. Elimination of dB access in happy flow
+
+6. Digital signature for client auth and data security.
+
+7. Same base code but can be configured for specific country. This act as single tenant application where same code base shared across several clients where based on client configuration application performs.
+
+8. Openshift for on Prem where no fast country based rtgs,bt,imps apps all share same namespace and eks in aws env where product specific  fast code deployed under single namespace. 
+
+9. 2 code base fast and non fast maintained by single team here we have batch processor fast and non fast code. 
+
+
+
+
 1. Microservices architecture uses. Shared database model where all microservices uses same db. There is a seperate persistence microservices which alone will do db insert and update.
 
 2. In happy flow none of the system access database. 
@@ -86,6 +109,9 @@ Task done by me
 0. Foundation team where core components developed each country team customises accordingly with unique configuration at dB level. Req analysis and development, Juanita thru mockito, power mock.
 
 1. Digital signature implementation in router where it reads payload and digital signature applied and sends to batch reader component for further processing.
+
+http://tutorials.jenkov.com/java-cryptography/signature.html
+
 
 2. Code refactor - eliminate unnecessary code from loop, minimise number of statements, reusable methods.
 
