@@ -78,3 +78,22 @@ check sum (check no of transaction from header matches sum of all data amounts),
 
 
 control sum check no of transaction in header and data match. 
+
+
+
+Task done by me
+
+0. Foundation team where core components developed each country team customises accordingly with unique configuration at dB level. Req analysis and development, Juanita thru mockito, power mock.
+
+1. Digital signature implementation in router where it reads payload and digital signature applied and sends to batch reader component for further processing.
+
+2. Code refactor - eliminate unnecessary code from loop, minimise number of statements, reusable methods.
+
+3. Performance tuning - remove unnecessary object creation and use @Bean for object creation, use hazelcast where possible, avoid huge io.
+
+4. Sonar fix 
+
+5. Cloud migration Dev support.
+
+
+Springboot 2.0.4, hazelcast client server, Postgres jdbctemplate used.
