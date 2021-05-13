@@ -11,3 +11,6 @@ http://www.luv2code.com/download-full-stack-angular-and-springboot-pdf-slides
 
 Guide on angular file structure
 https://angular.io/guide/file-structure
+
+For example directives like ngfor,ngif etc
+https://angular.io/api/common-directives
