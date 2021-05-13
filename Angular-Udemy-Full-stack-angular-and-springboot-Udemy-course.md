@@ -8,3 +8,6 @@ git clone https://github.com/darbyluv2code/fullstack-angular-and-springboot.git
 
 Pdf slides
 http://www.luv2code.com/download-full-stack-angular-and-springboot-pdf-slides
+
+Guide on angular file structure
+https://angular.io/guide/file-structure
