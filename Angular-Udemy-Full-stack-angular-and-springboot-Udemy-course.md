@@ -273,6 +273,39 @@ Rest client provided by angular   HttpClient part of HttpClientModule
 
 6. Display html using *ngFor
 
+7.  In product.service.ts  add 
+
+import { HttpClient } from '@angular/common/http';
+import { Injectable } from '@angular/core';
+import { Observable } from 'rxjs';
+import { Product } from '../common/product';
+import {map} from 'rxjs/operators'
+
+    @Injectable({
+        providedIn: 'root'
+    })
+   export class ProductService {
+
+  private baseUrl='http://localhost:8080/product';
+
+  constructor(private httpClient:HttpClient) { }    --  inject  HttpClient
+
+
+
+  getProductList(): Observable<Product[]>{
+
+    return this.httpClient.get<GetResponse>(this.baseUrl).pipe(
+      map(response => response._embedded.products)                      -- map is from rxjs/operator - javascript reactive
+    );
+  }
+}
+
+  interface GetResponse{        ----  To map 
+    _embedded:{
+      products: Product[];
+    }
+  }
+
 
 
 Application diagram
