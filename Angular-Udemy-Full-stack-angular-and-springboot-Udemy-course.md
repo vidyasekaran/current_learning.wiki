@@ -350,6 +350,13 @@ Getting below error
 
 Access to XMLHttpRequest at 'http://localhost:8080/product' from origin 'http://localhost:4200' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
 
+Reference : https://stackoverflow.com/questions/56328474/origin-http-localhost4200-has-been-blocked-by-cors-policy-in-angular7
+
+In SOAPUI Mock service in header we added below 2
+
+Access-Control-Allow-Origin  *
+Access-Control-Allow-Methods GET,POST,OPTIONS,DELETE,PUT
+
 
 In Angular service we used below recommendation - to fetch Non-Typed Response  and its invoked in product-list.component.ts
 
