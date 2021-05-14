@@ -192,3 +192,16 @@ Ram	Prabhu	vidguru@rediffmail.com	$600,000.00     Yes
 
 
 
+# Real Time ECommerece App
+
+1. Show List of Products
+
+2. Add products to shopping cart (CRUD)
+
+3. Shopping cart  check out
+
+4. user login/logout security
+
+5. Track previous orders for logged in users.
+
+
