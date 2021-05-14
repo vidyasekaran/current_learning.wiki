@@ -344,6 +344,40 @@ export class ProductListComponent implements OnInit {
     {{prd.name}} : {{prd.price | currency: 'USD'}}
 </p>
 
+> ng serve --open
+
+Getting below error
+
+Access to XMLHttpRequest at 'http://localhost:8080/product' from origin 'http://localhost:4200' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+
+
+In Angular service we used below recommendation - to fetch Non-Typed Response  and its invoked in product-list.component.ts
+
+
+
+https://www.djamware.com/post/5b87894280aca74669894414/angular-httpclient-678910-consume-rest-api-example#:~:text=in%20your%20application.-,Create%20Angular%20Service%20for%20consuming%20REST%20API%20using%20Angular%20HttpClient,press%20%60CTRL%2BC%60.&text=Next%2C%20open%20and%20edit%20%60src%2Fapp%2Frest.
+
+
+
+getProducts(): Observable<any> {
+    return this.http.get(endpoint + 'products').pipe(
+      map(this.extractData),
+      catchError(this.handleError)
+    );
+  }
+
+
+ private extractData(res: Response): any {
+    const body = res;
+    return body || { };
+  }
+
+
+
+If you have written spring boot you need to enable  @CrossOrigin support for spring boot applicatin.
+
+----------------------------
+
 Application diagram
 
 Browser - sevices  -----------Rest API ---------->  SOAP UI 
