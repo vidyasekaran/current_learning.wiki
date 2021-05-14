@@ -360,7 +360,7 @@ Access-Control-Allow-Methods GET,POST,OPTIONS,DELETE,PUT
 
 In Angular service we used below recommendation - to fetch Non-Typed Response  and its invoked in product-list.component.ts
 
-
+For Product CRUD we need to use below url
 
 https://www.djamware.com/post/5b87894280aca74669894414/angular-httpclient-678910-consume-rest-api-example#:~:text=in%20your%20application.-,Create%20Angular%20Service%20for%20consuming%20REST%20API%20using%20Angular%20HttpClient,press%20%60CTRL%2BC%60.&text=Next%2C%20open%20and%20edit%20%60src%2Fapp%2Frest.
 
