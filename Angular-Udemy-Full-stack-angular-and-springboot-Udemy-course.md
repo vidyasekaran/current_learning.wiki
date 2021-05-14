@@ -24,7 +24,7 @@ https://iteritory.com/how-to-mock-rest-service-or-soap-web-service-using-soapui/
 
 https://github.com/mstrutt/product-list/blob/master/products.json
 
-1. # Steps to create angular project and display table data
+# Steps to create angular project and display table data
 
 mkdir sales-project
 
@@ -33,16 +33,16 @@ cd sales-project
 PS E:\udemy-angular-chad\sales-project> ng new sales-project  (Generate Angular sales-project) 
 
 
-2. **Generate a New Component sales-person-list**
+1. **Generate a New Component sales-person-list**
 
 PS E:\udemy-angular-chad\sales-project>ng generate component sales-person-list    (Generate sales-person-list component)
 
-3. **Generate a class SalesPerson with in sales-person-list component **
+2. **Generate a class SalesPerson with in sales-person-list component **
 
 PS E:\udemy-angular-chad\sales-project>ng generate class sales-person-list/SalesPerson  (Generate SalesPerson class inside sales-person-list component)
 
 
-4. **Write a constructor and populate SalesPerson**
+3. **Write a constructor and populate SalesPerson**
 
 sales-person.ts
 
@@ -55,7 +55,7 @@ export class SalesPerson {
 }
 
 
-5. **Populate salesPersonList of SalesPerson with data in sales-person-list.component.ts  **
+4. **Populate salesPersonList of SalesPerson with data in sales-person-list.component.ts  **
 
 salesPersonList: SalesPerson[] =[
     new SalesPerson("Vidya","Sekaran","vidguru@rediffmail.com",500000),
@@ -65,7 +65,7 @@ salesPersonList: SalesPerson[] =[
     new SalesPerson("Keera","Sekaran","vidguru@rediffmail.com",320000)
   ]
 
-7. Display the salesPersonList in **sales-person-list.component.html** (Access the  salesPersonList  object present   in sales-person-list.component.ts) 
+5. Display the salesPersonList in **sales-person-list.component.html** (Access the  salesPersonList  object present   in sales-person-list.component.ts) 
 populated in  sales-person-list.component.ts  - 
 
 <table border="1">
