@@ -179,7 +179,7 @@ on "tmpsalesperson.salesvolume >500000;
     </tbody>
 </table>
 
-Formatting sales volume  with  $   
+Formatting sales volume  with  Angular Pipes - CurrencyPipe, DatePipe, DecimalPipe etc   
 
  <td>{{tmpsalesperson.salesvolume | currency: 'USD'}}</td>
 
@@ -187,6 +187,7 @@ Formatting sales volume  with  $
 **FirstName	LastName	Email	sales volume	Met Quoto**
 
 Vidya	Sekaran	vidguru@rediffmail.com	$500,000.00	No
+
 Ram	Prabhu	vidguru@rediffmail.com	$600,000.00     Yes
 
 
