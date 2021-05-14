@@ -178,3 +178,16 @@ on "tmpsalesperson.salesvolume >500000;
         </tr>
     </tbody>
 </table>
+
+Formatting sales volume  with  $   
+
+ <td>{{tmpsalesperson.salesvolume | currency: 'USD'}}</td>
+
+
+**FirstName	LastName	Email	sales volume	Met Quoto**
+
+Vidya	Sekaran	vidguru@rediffmail.com	$500,000.00	No
+Ram	Prabhu	vidguru@rediffmail.com	$600,000.00     Yes
+
+
+
