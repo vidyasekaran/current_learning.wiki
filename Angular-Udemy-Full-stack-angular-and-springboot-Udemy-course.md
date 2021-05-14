@@ -205,3 +205,76 @@ Ram	Prabhu	vidguru@rediffmail.com	$600,000.00     Yes
 5. Track previous orders for logged in users.
 
 
+Steps
+
+1. Create New Project and add bootstrap syling by adding boostrap links  in index.html
+
+PS E:\udemy-angular-chad> ng new angular-ecommerce
+
+2. Generate Angular Component for  product-list 
+
+PS E:\udemy-angular-chad>ng generate component components/product-list  (generate files kept in sub-directory components)
+
+NOTE: you need to copy the selector : app-product-list  from   product-list.component.ts to   app.component.html -- <app-product-list></app-product-list>
+
+3. Develop TypeScript class for Product
+
+PS E:\udemy-angular-chad>ng generate class common/product
+
+We have  SoapMock REST Service which returns below list of json tags for product service 
+
+SoapMock Project is present in E:\udemy-angular-chad\Ecommerce_Udemy_Chad   if you want to import run this project and hit
+http://localhost:8080/product  which returns list of product.
+
+Soap project refer - https://iteritory.com/how-to-mock-rest-service-or-soap-web-service-using-soapui/
+
+for product json refer: https://github.com/mstrutt/product-list/blob/master/products.json
+
+
+export class Product
+{
+  name: string;
+  detail: string;
+  price: string;
+  hero: string;
+  image: string;
+}
+
+
+4. Create Angular service to call Rest API
+
+> ng generate service services/product
+
+service is typescript, its a helper class which provides desired functionality and its part of angular application which runs in the 
+web browser client side.
+
+Rest client provided by angular   HttpClient part of HttpClientModule
+
+5. Now Add support in the application module   src/app/app.module.ts  
+
+   a. In imports  -- add   HttpClientModule 
+
+     imports: [
+       BrowserModule,
+       HttpClientModule
+     ],
+
+  b. In provider add
+
+     providers: [ProductService]  
+
+  c. manually add 
+
+     import {HttpClientModule} from '@angular/common/http';
+     import {ProductService} from './services/product.service';
+
+
+5. Develop angular to subscribe to data  in   .ts  file u do this
+
+6. Display html using *ngFor
+
+
+
+Application diagram
+
+Browser - sevices  -----------Rest API ---------->  SOAP UI 
