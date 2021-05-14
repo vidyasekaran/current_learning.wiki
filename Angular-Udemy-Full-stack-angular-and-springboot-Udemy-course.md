@@ -119,13 +119,62 @@ index.html head section
 <app-sales-person-list></app-sales-person-list>
 </div>
 
-3. Create a bootstrap html file by copy sales-person-list.component.html and paste as sales-person-list.bootstrap.component.html below mentioned
+3. Create a bootstrap html file by copy sales-person-list.component.html and paste as sales-person-list-bootstrap.component.html below mentioned
+
 bootstrap class="table table hover"  and class="thead-dark"  added...
 
-<table class="table table hover">
+<table class="table table-success table-hover">
     <thead class="thead-dark">
 
 4. update typescript component to reference bootstrap html template - sales-person-list.component.ts  modify 
 
 Old : templateUrl: './sales-person-list.component.html',
-New :  templateUrl: './sales-person-list.bootstrap.component.html'
+New :  templateUrl: './sales-person-list-bootstrap.component.html'
+
+
+
+# Angular for Conditionals and Formatting
+
+ngIf -  show content based on conditional /boolean expression
+
+<div  *ngIf="some boolean expression">
+      show data
+</div>
+
+
+Modify sales-person-list-bootstrap.component.html  to include below added header <th>Met Quoto</th>  and MetQuoto value part which is based
+on "tmpsalesperson.salesvolume >500000;
+
+
+ <td>
+                <div *ngIf="tmpsalesperson.salesvolume >500000; else myelseblock"> Yes</div>
+                <ng-template #myelseblock>No</ng-template>
+            </td>
+
+
+
+<table class="table table-success table-hover">
+    <thead class="thead-dark">
+
+        <tr>
+            <th>FirstName</th>
+            <th>LastName</th>
+            <th>Email</th>
+            <th>sales volume</th>
+          **  <th>Met Quoto</th>**
+ 
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let tmpsalesperson of salesPersonList">
+            <td>{{tmpsalesperson.firstName}}</td>
+            <td>{{tmpsalesperson.lastName}}</td>
+            <td>{{tmpsalesperson.email}}</td>
+            <td>{{tmpsalesperson.salesvolume}}</td>
+            <td>
+                <div *ngIf="tmpsalesperson.salesvolume >500000; else myelseblock"> Yes</div>
+                <ng-template #myelseblock>No</ng-template>
+            </td>
+        </tr>
+    </tbody>
+</table>
