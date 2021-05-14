@@ -306,7 +306,43 @@ import {map} from 'rxjs/operators'
     }
   }
 
+8. Inject ProductService  written in 7   into product-list.component.ts
 
+import { Component, OnInit } from '@angular/core';
+import { Product } from 'src/app/common/product';
+import { ProductService } from 'src/app/services/product.service';
+
+@Component({
+  selector: 'app-product-list',
+  templateUrl: './product-list.component.html',
+  styleUrls: ['./product-list.component.css']
+})
+export class ProductListComponent implements OnInit {
+
+  products:Product[];
+
+  constructor(private productListService:ProductService) { }
+
+  ngOnInit() {
+    this.listProduct();
+    }
+
+    listProduct(){
+      this.productListService.getProductList().subscribe(
+        data=>{
+          this.products=data;
+        }
+      )
+    }
+
+}
+
+9.Display  data in HTML  product-list.component.html 
+
+
+<p *ngFor="let prd of products">
+    {{prd.name}} : {{prd.price | currency: 'USD'}}
+</p>
 
 Application diagram
 
