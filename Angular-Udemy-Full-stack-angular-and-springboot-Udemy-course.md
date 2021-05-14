@@ -14,3 +14,12 @@ https://angular.io/guide/file-structure
 
 For example directives like ngfor,ngif etc
 https://angular.io/api/common-directives
+
+
+
+
+Mock a Rest Service using SoapUI followed below and created a productMockService that listens @ http://localhost:8080/product/ and lists all products
+
+https://iteritory.com/how-to-mock-rest-service-or-soap-web-service-using-soapui/
+
+https://github.com/mstrutt/product-list/blob/master/products.json
