@@ -54,8 +54,11 @@ export class SalesPerson {
     }
 }
 
+4. take  **selector**: 'app-sales-person-list' from sales-person-list.component.ts  and put it in app.component.html 
 
-4. **Populate salesPersonList of SalesPerson with data in sales-person-list.component.ts  **
+<app-sales-person-list></app-sales-person-list>
+
+5. **Populate salesPersonList of SalesPerson with data in sales-person-list.component.ts  **
 
 salesPersonList: SalesPerson[] =[
     new SalesPerson("Vidya","Sekaran","vidguru@rediffmail.com",500000),
@@ -65,7 +68,7 @@ salesPersonList: SalesPerson[] =[
     new SalesPerson("Keera","Sekaran","vidguru@rediffmail.com",320000)
   ]
 
-5. Display the salesPersonList in **sales-person-list.component.html** (Access the  salesPersonList  object present   in sales-person-list.component.ts) 
+6. Display the salesPersonList in **sales-person-list.component.html** (Access the  salesPersonList  object present   in sales-person-list.component.ts) 
 populated in  sales-person-list.component.ts  - 
 
 <table border="1">
@@ -89,3 +92,40 @@ populated in  sales-person-list.component.ts  -
     </tbody>
 </table>
 
+# Integrate angular with bootstap
+
+1. Apply bootstrap to the html table
+
+Go to https://getbootstrap.com/docs/5.0/getting-started/introduction/ copy bolded 2 lines meta and link from Starter template and add it in our project
+index.html head section 
+
+<head>
+  <meta charset="utf-8">
+
+ ** <meta name="viewport" content="width=device-width, initial-scale=1">**
+    **<!-- Bootstrap CSS -->**
+  **<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">**
+
+
+  <title>SalesProject</title>
+  <base href="/">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+2. app.component.html add bootstrap class such as  "container" in div,   mt-3 and mb-3  in h1
+
+<div class="container">
+<h1 class="mt-3 mb-3">Sales Data</h1>
+<app-sales-person-list></app-sales-person-list>
+</div>
+
+3. Create a bootstrap html file by copy sales-person-list.component.html and paste as sales-person-list.bootstrap.component.html below mentioned
+bootstrap class="table table hover"  and class="thead-dark"  added...
+
+<table class="table table hover">
+    <thead class="thead-dark">
+
+4. update typescript component to reference bootstrap html template - sales-person-list.component.ts  modify 
+
+Old : templateUrl: './sales-person-list.component.html',
+New :  templateUrl: './sales-person-list.bootstrap.component.html'
