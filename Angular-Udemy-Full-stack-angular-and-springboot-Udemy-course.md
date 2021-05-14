@@ -24,7 +24,7 @@ https://iteritory.com/how-to-mock-rest-service-or-soap-web-service-using-soapui/
 
 https://github.com/mstrutt/product-list/blob/master/products.json
 
-1. Steps to create angular project and display table data
+1. # Steps to create angular project and display table data
 
 mkdir sales-project
 
