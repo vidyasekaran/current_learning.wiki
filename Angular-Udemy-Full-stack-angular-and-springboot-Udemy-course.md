@@ -23,3 +23,69 @@ Mock a Rest Service using SoapUI followed below and created a productMockService
 https://iteritory.com/how-to-mock-rest-service-or-soap-web-service-using-soapui/
 
 https://github.com/mstrutt/product-list/blob/master/products.json
+
+1. Steps to create angular project and display table data
+
+mkdir sales-project
+
+cd sales-project
+
+PS E:\udemy-angular-chad\sales-project> ng new sales-project  (Generate Angular sales-project) 
+
+
+2. **Generate a New Component sales-person-list**
+
+PS E:\udemy-angular-chad\sales-project>ng generate component sales-person-list    (Generate sales-person-list component)
+
+3. **Generate a class SalesPerson with in sales-person-list component **
+
+PS E:\udemy-angular-chad\sales-project>ng generate class sales-person-list/SalesPerson  (Generate SalesPerson class inside sales-person-list component)
+
+
+4. **Write a constructor and populate SalesPerson**
+
+sales-person.ts
+
+export class SalesPerson {
+
+    constructor(public firstName:string, public lastName:string, public email:string, public salesvolume:number)
+    {
+
+    }
+}
+
+
+5. **Populate salesPersonList of SalesPerson with data in sales-person-list.component.ts  **
+
+salesPersonList: SalesPerson[] =[
+    new SalesPerson("Vidya","Sekaran","vidguru@rediffmail.com",500000),
+    new SalesPerson("Ram","Prabhu","vidguru@rediffmail.com",600000),
+    new SalesPerson("pinky","doo","vidguru@rediffmail.com",750000),
+    new SalesPerson("doora","Sekaran","vidguru@rediffmail.com",560000),
+    new SalesPerson("Keera","Sekaran","vidguru@rediffmail.com",320000)
+  ]
+
+7. Display the salesPersonList in **sales-person-list.component.html** (Access the  salesPersonList  object present   in sales-person-list.component.ts) 
+populated in  sales-person-list.component.ts  - 
+
+<table border="1">
+    <thead>
+
+        <tr>
+            <th>FirstName</th>
+            <th>LastName</th>
+            <th>Email</th>
+            <th>sales volume</th>
+ 
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let tmpsalesperson of salesPersonList">
+            <td>{{tmpsalesperson.firstName}}</td>
+            <td>{{tmpsalesperson.lastName}}</td>
+            <td>{{tmpsalesperson.email}}</td>
+            <td>{{tmpsalesperson.salesvolume}}</td>
+        </tr>
+    </tbody>
+</table>
+
