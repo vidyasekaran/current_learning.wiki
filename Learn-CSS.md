@@ -102,5 +102,12 @@ and in .css add below font-family: 'Send Flowers', cursive;
 ul.nav{
     font-family: 'Send Flowers', cursive;
   }
-  
+ 
+
+16. To combine selectors and add  same style do like below
+
+ul.nav,.jumbotron h1{
+    font-family: 'Send Flowers', cursive;
+  }
+
 
