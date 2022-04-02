@@ -77,6 +77,8 @@ c. add <div class="jumbotron" style="text-align:center;">
 can use the 
 
 14. To change the font of below to some cursive writing go to http://google.com/fonts select font and in the right hand side  take link and add in header
+You will always need to inspect the page to find where to modify what?
+
 
 <div class="jumbotron">
 <div class="container">
@@ -88,5 +90,17 @@ and in .css add below font-family: 'Send Flowers', cursive;
     font-family: 'Send Flowers', cursive;
   }
 
+15. To change font for  -  ul.nav  add below mentioned  ul.nav { font-family: 'Send Flowers', cursive; }
 
+          <ul class="nav navbar-nav navbar-right">
+            <li class="active"><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+
+
+ul.nav{
+    font-family: 'Send Flowers', cursive;
+  }
+  
 
