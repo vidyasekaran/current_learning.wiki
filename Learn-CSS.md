@@ -14,3 +14,11 @@ Click the link and view source and you can copy it and save is as index.html (cr
 point to it <link href="css/custom.css" rel="stylesheet">)
 
 4. You can check other Templates  see the view source and add it in your styles - custom.css. Cool..
+
+5. From boot starter template - view source copied nav bar and reused in my index.html and then to move the navbar to right do next step 6.
+]NOTE: Click on Inspect to see which component maps to which in the index.html by moving cursor
+
+6. Goto https://getbootstrap.com/docs/3.3/getting-started/  and Click on Components on top - find example Nav Bar component and you click
+on component alignment if you want the alignment. I have used navbar-right  to move the menu component to the right.
+
+can use the 
