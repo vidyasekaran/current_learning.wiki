@@ -111,3 +111,15 @@ ul.nav,.jumbotron h1{
   }
 
 
+17. Each div  is kind of a box  where  for each element we can add margin , border and padding. Padding is within border where we can add some space
+between  margin and element.
+
+<h1 style="
+    padding: 10px;    -->  you can add 4 here like  10px 20px 30px 40px  - acts like padding in clockwise direction.
+    border: 5px solid;
+    margin: 10px;
+    background-color: grey;"</h1>
+
+
+or
+
