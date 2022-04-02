@@ -13,3 +13,4 @@ Lessons Learnt
 Click the link and view source and you can copy it and save is as index.html (create custom.css and modify index.html to 
 point to it <link href="css/custom.css" rel="stylesheet">)
 
+4. You can check other Templates  see the view source and add it in your styles - custom.css. Cool..
