@@ -29,4 +29,19 @@ text.
 
 8. In inspect you can right click each element and change the style and modify and see result.
 
+9. You may check css  to change styles for example from blue to red button use btn-danger  instead of btn-primary
+
+<a class="btn btn-danger btn-lg" href="#" role="button">
+
+https://getbootstrap.com/docs/3.3/getting-started/
+
+10. To apply text alignment to all jumbotron class elements add below in .css file 
+
+<div class="jumbotron">
+
+.jumbotron{
+    text-align: center;
+  }
+
+
 can use the 
