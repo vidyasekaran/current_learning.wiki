@@ -43,5 +43,12 @@ https://getbootstrap.com/docs/3.3/getting-started/
     text-align: center;
   }
 
+11. 3 different ways to implement css are 
+
+a. Add it in .css file like .jumbotron{ text-align: center; }
+
+b. add <style> </style>  in header.
+
+c. add <div class="jumbotron" style="text-align:center;">
 
 can use the 
