@@ -21,6 +21,7 @@ point to it <link href="css/custom.css" rel="stylesheet">)
 6. Goto https://getbootstrap.com/docs/3.3/getting-started/  and Click on Components on top - find example Nav Bar component and you click
 on component alignment if you want the alignment. I have used navbar-right  to move the menu component to the right.
 
-7. Right click and Inspect  to see from where the style comes from the .css file and modify it and see the result in output.
+7. Right click and Inspect  to see from where the style comes from the .css file and modify it and see the result in output. 
+You can click on different part of html to see where to change.
 
 can use the 
