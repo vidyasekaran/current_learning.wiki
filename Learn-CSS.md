@@ -57,7 +57,10 @@ c. add <div class="jumbotron" style="text-align:center;">
     font-size: 24px;
   }
 
-13. To change the color of text for class - jumbotron  p   to blue add  like below in custom.css
+13. To change the color of text for class - jumbotron  p   to blue add  like below in custom.css  (OR) you can specifically add like below
+
+<p style ="color: green">
+
 
 .jumbotron p{
     color:blue;
@@ -72,3 +75,18 @@ c. add <div class="jumbotron" style="text-align:center;">
     </div>
 
 can use the 
+
+14. To change the font of below to some cursive writing go to http://google.com/fonts select font and in the right hand side  take link and add in header
+
+<div class="jumbotron">
+<div class="container">
+<h1>Hello, world!</h1>
+
+and in .css add below font-family: 'Send Flowers', cursive;
+
+.jumbotron h1{
+    font-family: 'Send Flowers', cursive;
+  }
+
+
+
