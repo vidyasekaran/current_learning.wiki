@@ -51,4 +51,12 @@ b. add <style> </style>  in header.
 
 c. add <div class="jumbotron" style="text-align:center;">
 
+12. If you want to change the font text size of a button  inspect that element and check the font size in bootstrap css file and then override it by modify it by putting it in .css file example:
+
+.btn-lg{
+    font-size: 24px;
+  }
+
+
+
 can use the 
