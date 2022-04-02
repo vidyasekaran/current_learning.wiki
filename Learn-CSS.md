@@ -26,4 +26,6 @@ You can click on different part of html to see where to change.
 
 Example : you can modify styles while inspecting  -  add    border: 1px solid; to see it puts a border
 
+8. In inspect you can right click each element and change the style and modify and see result.
+
 can use the 
