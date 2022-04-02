@@ -24,7 +24,8 @@ on component alignment if you want the alignment. I have used navbar-right  to m
 7. Right click and Inspect  to see from where the style comes from the .css file and modify it and see the result in output. 
 You can click on different part of html to see where to change. 
 
-Example : you can modify styles while inspecting  -  add    border: 1px solid; to see it puts a border
+Example : you can modify styles while inspecting  -  add    border: 1px solid; to see it puts a border and text-align : center to center
+text. 
 
 8. In inspect you can right click each element and change the style and modify and see result.
 
