@@ -120,5 +120,6 @@ between  margin and element.
     margin: 10px;
     background-color: grey;"</h1>
 
-you can also use  margin-top:10px  for top space and  margin-bottom : 20 px  for space beyond border.
+you can also use  margin-top:10px  for top space and  margin-bottom : 20 px  for bottom space beyond border.
 
+18. 
