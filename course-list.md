@@ -1,5 +1,7 @@
 Best Freelancer course
 
+Freelance Work From Home: Top 5 Freelancing Skills - Petko Zhivkov Aleksandrov
+
 1. Docker and kubernetes complete guide - stephen grinder
 
 2. aws cloudformation simplified - stack simplify/ kalyan reddy
