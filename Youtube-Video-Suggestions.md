@@ -62,7 +62,8 @@ Todo
 
    c. Add Image from +  or right click on black screen and add image - right click - Transform -> Stretch to Screen 
    
-   d. To change background of your self - Right click - select filters - change custom colors
+   d. Modify presenter video - select "Video Capture Device" from sources - right click and select Filters - select + - crop/pad add values 
+      you can do same for other properties also such as color correction 
    
 2. You show up and tell introduction and then show only the powerpoint and explain everything...thats all where ever you need to show  STS configure it
 and show it. 
