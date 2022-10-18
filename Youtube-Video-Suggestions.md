@@ -1,11 +1,11 @@
-How do we present the content in youtube video 
+### How do we present the content in youtube video 
 
-Checked Telusko and found
+### Checked Telusko and found
 
 1. Guy sitting in sofa and explaining and the details are shown in the video - added while editing.
 2. Coding is done using STS and it is shared in screen.
 
-Topics covered are 
+### Topics covered are 
 
 What is Java Spring Framework?
 How to Implement Dependency Injection in Spring?
@@ -23,3 +23,8 @@ Introduction - [00:00](https://www.youtube.com/watch?v=If1Lw4pLLEo&t=0s)
 11. Configuration | Bean – [01:05:36](https://www.youtube.com/watch?v=If1Lw4pLLEo&t=3936s)
 12. Annotation Component AutoWired Primary Qualifier – [01:21:28](https://www.youtube.com/watch?v=If1Lw4pLLEo&t=4888s)
 
+### Channel Name suggestion
+
+1. Ariya Virumbu - AV Creations
+2. Learn Code With Vidya 
+3. 
