@@ -52,9 +52,16 @@ Todo
 
    How to just show Powerpoint alone in OBS - 
 
-   OBS - Tools Menu - Optimize for recording - (some test gets complete) - press Next - then in Sources - press 
+   a. OBS - Tools Menu - Optimize for recording - (some test gets complete) - press Next - then in Sources - press 
    + and add  Window capture (select powerpoint) - within OBS adjust powerpoint screen (Using ALT key and adjust) - Right clik on powerpoint - select
    transform - Fit to screen.
+
+   Add Audio Input Capture - 
+
+   b. Add Video capture device 
+
+   c. Add Image from +  or right click on black screen and add image - right click - Transform -> Stretch to Screen 
+   
 
    
 2. You show up and tell introduction and then show only the powerpoint and explain everything...thats all where ever you need to show  STS configure it
@@ -64,5 +71,5 @@ and show it.
 2. You can show some webpage and also STS through OBS
 3. You can show topic and play music for 5 seconds.. 
 4. Learn how to show different screen background using OBS and also learn how to change background behind the guy.
-5. Intro we can use is  Hello Friends Welcome 
+5. Intro we can use is  Hello Friends, Welcome, Today am going to explain you what is spring framework...
 6. In the description you can put some details and also topics covered...
