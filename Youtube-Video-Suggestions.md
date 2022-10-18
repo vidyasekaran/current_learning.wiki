@@ -70,7 +70,10 @@ and show it.
 
 ### 3. Change background image in OBS by exploiting Skype (https://www.youtube.com/watch?v=nIiQNwiry-I )
 
-Install skype and set background in skype as Green and don't close or minimize it.
+Install skype and set background in skype as Green and don't close or minimize it. 
+
+From Skype main screen click on 3 dots and click on settings and in audio & Video change background choose the green background if you dont see
+green download and you can add it here in skype.
 
 a. In OBS you don't need to add Video Capture but add Window Capture and choose Skype in it.
 b. Now right click on Window Capture - choose filter such as Crop/Pad (modify value in top, right, bottom etc to fit) 
