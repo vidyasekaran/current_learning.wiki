@@ -12,6 +12,11 @@
 3. one introductory video done and explained advantage of using this channel and the link for all other videos shared...
 4. some places sharing webpage alone and in some both web page and command line shown ex : reactjs.org  
 
+5. Just showing the course name with some background music playing it for 5 seconds then guy appears with actual background and then showing guy with some computer background in screen.  (https://www.youtube.com/watch?v=lZbl7Q21t4s&t=0s) - guy tells Hello Friends welcome all - 
+
+6. Initially guy provide intro where he is shown along with some background - after which uses Powerpoint to show all content also shared  (https://www.youtube.com/watch?v=lZbl7Q21t4s&t=0s)
+
+
 How to show content in block one by one example Block diagram or showing table of contents one by one.
 
 
@@ -39,3 +44,13 @@ Introduction - [00:00](https://www.youtube.com/watch?v=If1Lw4pLLEo&t=0s)
 1. Ariya Virumbu - AV Creations
 2. Learn Code With Vidya 
 3. 
+
+
+Todo
+
+1. Find how to display content - you can use powerpoint with diagrams to show everything... (simple) and you can show your face in the corner using obs
+2. You can show some webpage and also STS through OBS
+3. You can show topic and play music for 5 seconds.. 
+4. Learn how to show different screen background using OBS and also learn how to change background behind the guy.
+5. Intro we can use is  Hello Friends Welcome 
+6. In the description you can put some details and also topics covered...
