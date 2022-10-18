@@ -16,7 +16,7 @@
 
 6. Initially guy provide intro where he is shown along with some background - after which uses Powerpoint to show all content also shared  (https://www.youtube.com/watch?v=lZbl7Q21t4s&t=0s)
 
-
+7. Guy talks few mins where background shows up and he just shares screen and explains..
 How to show content in block one by one example Block diagram or showing table of contents one by one.
 
 
@@ -53,9 +53,12 @@ Todo
    How to just show Powerpoint alone in OBS - 
 
    OBS - Tools Menu - Optimize for recording - (some test gets complete) - press Next - then in Sources - press 
-   + and add  Window capture (select powerpoint) - Adjust powerpoint screen to fit the OBS Screen and show only the presentation and not side stuff.
+   + and add  Window capture (select powerpoint) - within OBS adjust powerpoint screen (Using ALT key and adjust) - Right clik on powerpoint - select
+   transform - Fit to screen.
 
    
+2. You show up and tell introduction and then show only the powerpoint and explain everything...thats all where ever you need to show  STS configure it
+and show it. 
 
 
 2. You can show some webpage and also STS through OBS
