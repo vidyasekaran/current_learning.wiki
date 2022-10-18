@@ -49,6 +49,15 @@ Introduction - [00:00](https://www.youtube.com/watch?v=If1Lw4pLLEo&t=0s)
 Todo
 
 1. Find how to display content - you can use powerpoint with diagrams to show everything... (simple) and you can show your face in the corner using obs
+
+   How to just show Powerpoint alone in OBS - 
+
+   OBS - Tools Menu - Optimize for recording - (some test gets complete) - press Next - then in Sources - press 
+   + and add  Window capture (select powerpoint) - Adjust powerpoint screen to fit the OBS Screen and show only the presentation and not side stuff.
+
+   
+
+
 2. You can show some webpage and also STS through OBS
 3. You can show topic and play music for 5 seconds.. 
 4. Learn how to show different screen background using OBS and also learn how to change background behind the guy.
