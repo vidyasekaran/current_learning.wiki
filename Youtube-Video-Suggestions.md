@@ -5,6 +5,17 @@
 1. Guy sitting in sofa and explaining and the details are shown in the video - added while editing.
 2. Coding is done using STS and it is shared in screen.
 
+### Learn Code With Durgesh ( https://www.youtube.com/watch?v=KRMNTudb0AY&list=PL0zysOflRCekeiERASkpi-crREVensZGS )
+
+1. Guy hideen but Sharing details in video - example : Showing Contents in a box one by one. 
+2. Guy appears in right corner and screen is displayed with contents such as blocks - https://www.youtube.com/watch?v=TjnWtDWFZFc
+3. one introductory video done and explained advantage of using this channel and the link for all other videos shared...
+4. some places sharing webpage alone and in some both web page and command line shown ex : reactjs.org  
+
+How to show content in block one by one example Block diagram or showing table of contents one by one.
+
+
+
 ### Topics covered are 
 
 What is Java Spring Framework?
