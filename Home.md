@@ -1,5 +1,23 @@
 New Learning today
 -------------------
+The Secret to Getting Rich with ChatGPT on YouTube!
+
+1. How to create a faceless videos on youtube -  Inspiration - [Ishan Sharma](https://www.youtube.com/@IshanSharma7390)
+
+2. Create video ideas and scripts using ChatGPT
+
+3. Use Veed.io to convert the script to audio using AI voiceover and then use stock footage and generate text using Veed itself and hit export: 
+
+4. Make the thumbnail using Canva: 
+
+5. Use VidIQ and TubeBuddy to find long tail keywords and optimise the videos for search
+
+6. Use VidIQ and TubeBuddy to find long tail keywords and optimise the videos for search
+
+
+
+
+
 
 How To Create YouTube Videos Within Minutes Using AI Content Creation Tools
 https://www.youtube.com/watch?v=sZHbKIDYyHI
