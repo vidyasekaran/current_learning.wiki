@@ -1,3 +1,10 @@
+New Learning today
+-------------------
+
+How To Create YouTube Videos Within Minutes Using AI Content Creation Tools
+https://www.youtube.com/watch?v=sZHbKIDYyHI
+
+
 https://www.youtube.com/watch?v=bduWjKNrnAg
 Domain Modelling
 
