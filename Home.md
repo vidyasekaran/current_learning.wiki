@@ -12,12 +12,6 @@ The Secret to Getting Rich with ChatGPT on YouTube!
 
 5. Use VidIQ and TubeBuddy to find long tail keywords and optimise the videos for search
 
-6. Use VidIQ and TubeBuddy to find long tail keywords and optimise the videos for search
-
-
-
-
-
 
 How To Create YouTube Videos Within Minutes Using AI Content Creation Tools
 https://www.youtube.com/watch?v=sZHbKIDYyHI
