@@ -1,3 +1,23 @@
+Amazon Product Selection Criteria below to be done in Jungle Scout
+------------------------------------------------------------------
+
+1. choose simple products only 
+
+2. choose standard size
+
+3. Seller type : Fullfiled by amazon, fullfilled by fba, fullfilement by merchant.
+
+4. Filters  - max price to be not less than 18 dollars .., max sales per month - 300, choose min reviews - 50 , min rating, max rating,
+   
+
+
+Products to keep away for begineers
+-----------------------------------
+
+1. Electronics, computer, clothes, shooes, jewelery, camera and photo, grocery and gourmet
+ 
+
+
 New Learning today
 -------------------
 The Secret to Getting Rich with ChatGPT on YouTube!
