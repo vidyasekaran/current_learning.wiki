@@ -18,9 +18,8 @@ Products to keep away for begineers
  
 
 
-New Learning today
--------------------
-The Secret to Getting Rich with ChatGPT on YouTube!
+# Tools to create youtube videos
+
 
 1. How to create a faceless videos on youtube -  Inspiration - [Ishan Sharma](https://www.youtube.com/@IshanSharma7390)
 
@@ -31,6 +30,23 @@ The Secret to Getting Rich with ChatGPT on YouTube!
 4. Make the thumbnail using Canva: 
 
 5. Use VidIQ and TubeBuddy to find long tail keywords and optimise the videos for search
+
+
+Tools
+-----
+
+1. ChatGPT - content
+
+2. Veed.io - convert script to audio, generate text for captions
+
+3. Canva - Thumbnail, presentation, videos 
+
+4. VidIQ / TubeBuddy - optimise the videos for search
+
+5. unsplash for photos used as thumbnails ( thumbnail is a still image that acts as the preview image for your video)
+
+6. 
+
 
 
 How To Create YouTube Videos Within Minutes Using AI Content Creation Tools
