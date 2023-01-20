@@ -1,3 +1,27 @@
+
+
+# 7 AI Tools
+
+1. runway  -  to video / image edits / remove some of the images from a video
+
+2. Pictory - create videos by uploading text - you can create voice over, replace videos
+in background etc..
+
+3. tome  (beta.tome.app) - story telling app --> Story telling application
+
+   example : How to create a presentation for my udemy course..
+             How to make make online...
+
+4. Browse ai - extract any informaton from any site...
+
+5. Midjourney - generate image by putting text.
+
+6. Jasper - create social media content in minutes like catch tiktop video, youtube, 
+optimize blog spots, emails, create website copy, create art or images.
+
+7. openai - 
+
+
 # Create Udemy Courses for passive income steps
 
   https://www.youtube.com/watch?v=wv9lzxBHmeM
