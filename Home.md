@@ -1,20 +1,22 @@
-Amazon Product Selection Criteria below to be done in Jungle Scout
-------------------------------------------------------------------
+# Create Udemy Courses for passive income steps
 
-1. choose simple products only 
+  https://www.youtube.com/watch?v=wv9lzxBHmeM
 
-2. choose standard size
+Idea picked up from - Brko Banks youtube channel (Build Passive Income With ChatGPT OpenAI - $5000 A MONTH *FULL COURSE*)
 
-3. Seller type : Fullfiled by amazon, fullfilled by fba, fullfilement by merchant.
+1. Do a research in udemy to find which course sell better
 
-4. Filters  - max price to be not less than 18 dollars .., max sales per month - 300, choose min reviews - 50 , min rating, max rating,
-   
+   https://www.udemy.com/instructor/marketplace-insights/
+
+2. Once you find the course to create you can then use 3 tools
+
+   a. ChatGPT to write the course outline and also content
+ 
+   b. Google Slides to make presentation
+
+   c. OBS Studio to record screen.
 
 
-Products to keep away for begineers
------------------------------------
-
-1. Electronics, computer, clothes, shooes, jewelery, camera and photo, grocery and gourmet
  
 
 
