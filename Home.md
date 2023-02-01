@@ -1,4 +1,19 @@
+# Top 3 Priorities
 
+1. Write e book on meditation practises and its benefits.
+Title - a meditators guide 
+
+whatever you talk or think on these lines capture it diary - 
+
+
+
+2. Create a udemy course on meditation - prepare course content
+
+3. complete python udemy course
+
+4. Complete learnings in selling in amazon.
+
+  
 
 # 7 AI Tools
 
