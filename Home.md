@@ -9,10 +9,17 @@ whatever you talk or think on these lines capture it diary -
 
 2. Create a udemy course on meditation - prepare course content
 
-3. complete python udemy course
+3. Complete python udemy course
 
 4. Complete learnings in selling in amazon.
 
+5. Can create website (interview prep) and get google ads 
+
+6. Write document in medium.
+
+7. Write stories in https://vocal.media/
+
+8. sell service  in gumroad
   
 
 # 7 AI Tools
