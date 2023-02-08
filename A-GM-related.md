@@ -35,3 +35,11 @@ Parthasarathi Puram, T Nagar, Chennai, Tamil Nadu 600017
 9444013999
 
 Ravishankar - 6383536912
+
+## Supreme richness book dimension
+
+230 mm length
+
+150 mm breadth
+
+20 mm depth
