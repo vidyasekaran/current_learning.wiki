@@ -43,3 +43,5 @@ Ravishankar - 6383536912
 150 mm breadth
 
 20 mm depth
+
+A4 size  -  210 * 297 -  70 GSM
