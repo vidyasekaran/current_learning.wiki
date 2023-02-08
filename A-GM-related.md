@@ -21,3 +21,17 @@ Telegram
 
 https://t.me/+bF7PWql-CB8zZjBl
 
+
+Printing Press details
+
+Kumaran Publication
+
+Kumaran Pathippakam
+Parthasarathi Puram, T Nagar, Chennai, Tamil Nadu 600017
+
+04424353742
+9790843299
+04424312559
+9444013999
+
+Ravishankar - 6383536912
