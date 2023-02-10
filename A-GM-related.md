@@ -48,3 +48,12 @@ A4 size  -  210 * 297 -  70 GSM
 
 https://printster.in/pricecalculator  - 306
 
+
+### Working with Audio
+
+convert MPEG to Mp3 - https://cloudconvert.com/mpeg-to-mp3
+
+M4A to MP3 - https://cloudconvert.com/m4a-to-mp3
+
+merge 2 audio files - https://www.happyscribe.com/audio-tools/mp3-joiner
+
