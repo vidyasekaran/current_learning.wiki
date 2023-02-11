@@ -57,3 +57,8 @@ M4A to MP3 - https://cloudconvert.com/m4a-to-mp3
 
 merge 2 audio files - https://www.happyscribe.com/audio-tools/mp3-joiner
 
+
+Tambura music
+
+https://ragajunglism.org/tunings/tanpuras/
+
