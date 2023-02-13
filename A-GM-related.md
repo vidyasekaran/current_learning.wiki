@@ -55,7 +55,12 @@ convert MPEG to Mp3 - https://cloudconvert.com/mpeg-to-mp3
 
 M4A to MP3 - https://cloudconvert.com/m4a-to-mp3
 
-merge 2 audio files - https://www.happyscribe.com/audio-tools/mp3-joiner
+merge 2 audio files - 
+
+https://clideo.com/editor/merge-audio (Many formats support and good UI)
+
+https://www.happyscribe.com/audio-tools/mp3-joiner
+
 
 
 Tambura music
