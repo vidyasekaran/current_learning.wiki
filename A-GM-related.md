@@ -92,7 +92,8 @@ spotify and much such...
 Hosting platorms free and help u publish audio books to many
 
 1. Anchor 
-
+2. buzzsprout
+3.hubhopper
 
 Difference b/w podcast and audiobook
 
