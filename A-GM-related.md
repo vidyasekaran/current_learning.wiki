@@ -122,9 +122,11 @@ how to start podcasting journey - https://www.theshanman.com/quickstart-guide-to
 
 https://www.theshanman.com/6-clever-strategies-to-monetize-your-podcast?
 
-For youtube last page show design refer this video : 
+For youtube last page show design refer this video : 8.7 - (https://www.youtube.com/watch?v=NpwXpCPeG4Q)
+
+POD cast gettting started : https://anchor.fm/ (create profile and go ahead)
 
 
-2. register, create profile and  read out audio books 
+2. register, create profile and  read out audio books 8
 https://www.acx.com/as?ref_=acx_an_hp_as_b&keyword=
 
