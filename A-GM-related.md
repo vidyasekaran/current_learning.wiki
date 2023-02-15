@@ -95,16 +95,29 @@ Hosting platorms free and help u publish audio books to many
 2. buzzsprout
 3.hubhopper
 
-Difference b/w podcast and audiobook
+Difference b/w podcast and audiobook (https://www.youtube.com/watch?v=NpwXpCPeG4Q)
 
 Podcast vs Audiobook Recordings
 
-https://www.youtube.com/watch?v=NpwXpCPeG4Q
+Podcast is like formal talking about any subject - example - nonduality, meditation etc..no script kinda involved.
+Example of podcast its Story telling podcast (read like audiobook, scripted)
+
+Listen to some podcast then you can create and publish it.
+
+In podcast dont edit minor ah yoo but if u say go to this time in listening to you need to edit and fix it so it works
+
+Example of audiobook
+
+You will get book from publisher and read it out in certain pace and publish it via hosting platforms like anchor, buzzsprout to audible, 
+spotify etc  its not direct publishing into spotify but thru hosting platform.
+
+For audio book you need to check out the standards and requirements to submit audito book in  www.acx.com (apple podcast has little diff requirment)
+
+how to start podcasting journey - https://www.theshanman.com/quickstart-guide-to-podcasting?
+
+https://www.theshanman.com/6-clever-strategies-to-monetize-your-podcast?
 
 
-
-
-register, create profile and  read out audio books 
-
+2. register, create profile and  read out audio books 
 https://www.acx.com/as?ref_=acx_an_hp_as_b&keyword=
 
