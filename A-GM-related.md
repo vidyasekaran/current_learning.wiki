@@ -81,3 +81,29 @@ https://www.udemy.com/share/106hJY3@u-XD8uzAkWYPwgEP2x6NxkEnpew-IA0ZfkwFTwlXxe-5
 
 
 
+PODCAST publishing
+
+360 gadgets - https://www.youtube.com/watch?v=r6mQ_8-hSTg
+
+Find hosting platforms and upload audios there and they will inturn publish your audio books to 
+
+spotify and much such...
+
+Hosting platorms free and help u publish audio books to many
+
+1. Anchor 
+
+
+Difference b/w podcast and audiobook
+
+Podcast vs Audiobook Recordings
+
+https://www.youtube.com/watch?v=NpwXpCPeG4Q
+
+
+
+
+register, create profile and  read out audio books 
+
+https://www.acx.com/as?ref_=acx_an_hp_as_b&keyword=
+
