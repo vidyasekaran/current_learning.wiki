@@ -130,3 +130,17 @@ POD cast gettting started : https://anchor.fm/ (create profile and go ahead)
 2. register, create profile and  read out audio books 8
 https://www.acx.com/as?ref_=acx_an_hp_as_b&keyword=
 
+
+### Vimeo 
+----------
+https://www.youtube.com/watch?v=3LU9HtAZmr0
+
+3 biz model - 
+
+Subscription video on demand - SVOD (like Netflix)
+
+Transactional Video on demand - TVOD (pay per video content)
+
+Ad-Supported Video on demand - AVOD (ad supported video on demand)
+
+
