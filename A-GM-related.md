@@ -95,7 +95,12 @@ Hosting platorms free and help u publish audio books to many
 2. buzzsprout
 3.hubhopper
 
-Difference b/w podcast and audiobook (https://www.youtube.com/watch?v=NpwXpCPeG4Q)
+-----
+
+[Shannon Hernandez](https://www.youtube.com/@ShannonHernandez)
+
+
+### Difference b/w podcast and audiobook (https://www.youtube.com/watch?v=NpwXpCPeG4Q)
 
 Podcast vs Audiobook Recordings
 
@@ -116,6 +121,8 @@ For audio book you need to check out the standards and requirements to submit au
 how to start podcasting journey - https://www.theshanman.com/quickstart-guide-to-podcasting?
 
 https://www.theshanman.com/6-clever-strategies-to-monetize-your-podcast?
+
+For youtube last page show design refer this video : 
 
 
 2. register, create profile and  read out audio books 
