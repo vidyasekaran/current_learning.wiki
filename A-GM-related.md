@@ -143,4 +143,9 @@ Transactional Video on demand - TVOD (pay per video content)
 
 Ad-Supported Video on demand - AVOD (ad supported video on demand)
 
+### Create canva template and sell
+
+https://www.youtube.com/watch?v=FvdGrfA6S9Q
+
+
 
