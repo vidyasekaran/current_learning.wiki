@@ -78,6 +78,12 @@ https://www.youtube.com/watch?v=sP3lTgz2HkI
 
 https://www.udemy.com/share/106hJY3@u-XD8uzAkWYPwgEP2x6NxkEnpew-IA0ZfkwFTwlXxe-50MaQoi5Ti0h9ncyWCjMU/
 
+### Audacity tutorial
+
+https://www.youtube.com/watch?v=yzJ2VyYkmaA
+
+
+
 
 
 
