@@ -106,10 +106,6 @@ Clck on Selection Tool -
 
 3. after selecting use delete button to delete the track.
 
-
-
-
-
 PODCAST publishing
 
 360 gadgets - https://www.youtube.com/watch?v=r6mQ_8-hSTg
@@ -125,6 +121,17 @@ Hosting platorms free and help u publish audio books to many
 3.hubhopper
 
 -----
+
+## Steps to upload our audios on spotify
+
+login https://anchor.fm/dashboard/episodes  using teachingsofgm Deathless
+
+Click on https://anchor.fm/dashboard/episodes
+click on New Episodes 
+Click Create Episode or quick upload
+on right hand side you can drag/drop the audio files here and click on save changes.
+
+
 
 [Shannon Hernandez](https://www.youtube.com/@ShannonHernandez)
 
