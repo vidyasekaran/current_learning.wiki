@@ -82,6 +82,29 @@ https://www.udemy.com/share/106hJY3@u-XD8uzAkWYPwgEP2x6NxkEnpew-IA0ZfkwFTwlXxe-5
 
 https://www.youtube.com/watch?v=yzJ2VyYkmaA
 
+### Audacity 
+
+Add files to merge
+
+1. Drag and Drop each file one by one.
+
+2. menu-select - All (file)
+
+3. Tracs- align tracks - align end to end
+
+4. Tracks - Mix - Mix and render
+
+
+To delete some portion of track
+
+
+Clck on Selection Tool - 
+
+1. then click from where to cut it
+
+2. use hand movement to select part of the track to delete
+
+3. after selecting use delete button to delete the track.
 
 
 
