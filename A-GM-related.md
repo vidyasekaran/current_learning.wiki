@@ -131,6 +131,17 @@ click on New Episodes
 Click Create Episode or quick upload
 on right hand side you can drag/drop the audio files here and click on save changes.
 
+----------------
+
+### To Create clickable link in canva
+
+put a image example spotify image in youtube video or pinterest pin - select the image and click on link icon in ... near image or link in the right
+hand side corner of the screen and press done. 
+
+You need to download it as pdf and only then this link would work.
+
+
+
 
 
 [Shannon Hernandez](https://www.youtube.com/@ShannonHernandez)
