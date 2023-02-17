@@ -141,6 +141,11 @@ hand side corner of the screen and press done.
 You need to download it as pdf and only then this link would work.
 
 
+### Online Image Editor
+--------------------
+https://pixlr.com/x/#template&category=youtube-channel-art
+
+
 
 
 
