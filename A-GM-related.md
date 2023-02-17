@@ -1,3 +1,23 @@
+[09:45, 09/02/2023] Satheesh Kumar Gm: https://twitter.com/TeachingsGM
+[09:45, 09/02/2023] Satheesh Kumar Gm: https://www.youtube.com/channel/UCb39vWhKL75EPZswdfTc9Wg
+[09:45, 09/02/2023] Satheesh Kumar Gm: https://www.instagram.com/
+[09:46, 09/02/2023] Satheesh Kumar Gm: https://pin.it/68gB5Q1
+[09:55, 09/02/2023] Satheesh Kumar Gm: https://twitter.com/TeachingsGM
+https://www.facebook.com/groups/663276298756255/permalink/729687995448418/?mibextid=Nif5oz
+https://www.youtube.com/channel/UCb39vWhKL75EPZswdfTc9Wg
+https://www.instagram.com/
+https://pin.it/68gB5Q1
+
+**Facebook**
+
+https://www.facebook.com/groups/663276298756255/permalink/729687995448418/?mibextid=Nif5oz
+
+**Twitter**
+
+https://twitter.com/TeachingsGM
+
+
+
 **Pinterest**
 
 Supremerichness-youarealreadythat@gmail.com
