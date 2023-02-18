@@ -126,6 +126,17 @@ Clck on Selection Tool -
 
 3. after selecting use delete button to delete the track.
 
+remove background noise
+
+find and write down where exactly noise was present in track - 04 m 35 sec
+1. select area where a background noise is present - select Effect and noise reduction - click on "Get Noise Profile"
+
+2. now select whole area
+
+3. select Effect and noise reduction - click on ok  
+
+
+
 PODCAST publishing
 
 360 gadgets - https://www.youtube.com/watch?v=r6mQ_8-hSTg
