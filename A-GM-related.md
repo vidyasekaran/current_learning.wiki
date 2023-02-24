@@ -1,3 +1,8 @@
+Create a poster for multpile socical medias in canva
+
+create design - click social media - quick create collection - click on get started - and select all platforms where you need to create
+- 
+
 [09:45, 09/02/2023] Satheesh Kumar Gm: https://twitter.com/TeachingsGM
 [09:45, 09/02/2023] Satheesh Kumar Gm: https://www.youtube.com/channel/UCb39vWhKL75EPZswdfTc9Wg
 [09:45, 09/02/2023] Satheesh Kumar Gm: https://www.instagram.com/
